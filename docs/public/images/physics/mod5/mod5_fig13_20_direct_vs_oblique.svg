@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 420" width="980" height="420" role="img" aria-label="Fig. 13.20: Comparison of (a) Direct central impact and (b) Oblique central impact along the Line of impact">
+  <defs>
+    <marker id="arr-green" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#0f9d58"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="980" height="420" fill="#ffffff"/>
+  <rect x="28" y="28" width="446" height="364" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <line x1="313.0" y1="298.2" x2="179.0" y2="113.8" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="10,4,2,4"/>
+  <line x1="90.7" y1="318.9" x2="395.7" y2="97.3" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="9,5"/>
+  <polyline points="254.09,200.12 248.21,192.03 240.12,197.91" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="203.93" cy="236.56" r="52.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="189.37" cy="220.96" rx="11.44" ry="7.28" fill="#ffffff" opacity="0.38" transform="rotate(-30 189.37 220.96)"/>
+  <circle cx="288.07" cy="175.44" r="52.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="273.51" cy="159.84" rx="11.44" ry="7.28" fill="#ffffff" opacity="0.38" transform="rotate(-30 273.51 159.84)"/>
+  <circle cx="246.0" cy="206.0" r="3.2" fill="#1e293b"/>
+  <line x1="187.8" y1="248.3" x2="304.2" y2="163.7" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.65"/>
+  <text x="355.7" y="105.3" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0284c7" transform="rotate(-36 355.7 105.3)" paint-order="stroke" stroke="#f8fafc" stroke-width="3.5" stroke-linejoin="round">Line of impact</text>
+  <text x="179.0" y="103.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" paint-order="stroke" stroke="#f8fafc" stroke-width="3.0" stroke-linejoin="round">Plane of contact</text>
+  <line x1="110.89" y1="304.16" x2="198.27" y2="240.68" stroke="#0f9d58" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="364.93" y1="119.60" x2="293.73" y2="171.32" stroke="#0f9d58" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="216.86" y="259.36" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#d6b385" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">A</tspan></text>
+  <text x="301.00" y="198.23" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#d6b385" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">B</tspan></text>
+  <text x="158.17" y="305.48" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <text x="364.84" y="159.80" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan></text>
+  <text x="251.0" y="366" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17" font-weight="700" fill="#1e293b">(a) Direct central impact</text>
+  <rect x="506" y="28" width="446" height="364" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <line x1="791.0" y1="298.2" x2="657.0" y2="113.8" stroke="#1e293b" stroke-width="1.8" stroke-dasharray="10,4,2,4"/>
+  <line x1="568.7" y1="318.9" x2="873.7" y2="97.3" stroke="#0284c7" stroke-width="2.2" stroke-dasharray="9,5"/>
+  <polyline points="732.09,200.12 726.21,192.03 718.12,197.91" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="681.93" cy="236.56" r="52.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="667.37" cy="220.96" rx="11.44" ry="7.28" fill="#ffffff" opacity="0.38" transform="rotate(-30 667.37 220.96)"/>
+  <circle cx="766.07" cy="175.44" r="52.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="751.51" cy="159.84" rx="11.44" ry="7.28" fill="#ffffff" opacity="0.38" transform="rotate(-30 751.51 159.84)"/>
+  <circle cx="724.0" cy="206.0" r="3.2" fill="#1e293b"/>
+  <line x1="665.8" y1="248.3" x2="782.2" y2="163.7" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="6,4" opacity="0.65"/>
+  <text x="833.7" y="105.3" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0284c7" transform="rotate(-36 833.7 105.3)" paint-order="stroke" stroke="#f8fafc" stroke-width="3.5" stroke-linejoin="round">Line of impact</text>
+  <text x="657.0" y="103.8" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" paint-order="stroke" stroke="#f8fafc" stroke-width="3.0" stroke-linejoin="round">Plane of contact</text>
+  <line x1="633.94" y1="344.36" x2="679.08" y2="242.96" stroke="#0f9d58" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="867.51" y1="186.10" x2="773.03" y2="176.17" stroke="#0f9d58" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="670.18" y="225.38" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#e2c39a" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">A</tspan></text>
+  <text x="755.49" y="165.87" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#e2c39a" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">B</tspan></text>
+  <text x="672.58" y="319.48" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <text x="845.61" y="210.22" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan></text>
+  <text x="729.0" y="366" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17" font-weight="700" fill="#1e293b">(b) Oblique central impact</text>
+</svg>

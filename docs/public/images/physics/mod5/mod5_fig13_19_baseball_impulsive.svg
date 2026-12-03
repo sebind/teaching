@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" width="960" height="340" role="img" aria-label="Fig. 13.19: Impulsive motion of a struck baseball showing mv1 + F_avg Δt = mv2 with negligible weight impulse W Δt ≈ 0">
+  <defs>
+    <marker id="arr-red" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-muted" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#f87171"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+    <radialGradient id="grad-ball" cx="35%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="85%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="340" fill="#ffffff"/>
+  <rect x="28" y="28" width="256" height="284" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="156.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em" fill="#475569">BEFORE STRIKE (t₁)</text>
+  <rect x="338" y="28" width="274" height="284" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="475.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em" fill="#475569">DURING IMPACT (Δt ≈ 1 ms)</text>
+  <rect x="666" y="28" width="266" height="284" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="799.0" y="54" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.06em" fill="#475569">AFTER STRIKE (t₂)</text>
+  <circle cx="224.0" cy="152.0" r="36.0" fill="url(#grad-ball)" stroke="#64748b" stroke-width="1.7" filter="url(#soft-shadow)"/>
+  <path d="M 206.0 121.8 Q 222.6 152.0 206.0 182.2" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+  <path d="M 242.0 121.8 Q 225.4 152.0 242.0 182.2" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="206.4" y1="127.3" x2="212.8" y2="131.3" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="209.0" y1="134.9" x2="215.4" y2="138.9" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="210.6" y1="142.4" x2="217.0" y2="146.4" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="211.1" y1="150.0" x2="217.5" y2="154.0" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="210.6" y1="157.6" x2="217.0" y2="161.6" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="209.0" y1="165.1" x2="215.4" y2="169.1" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="206.4" y1="172.7" x2="212.8" y2="176.7" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="235.2" y1="127.3" x2="241.6" y2="131.3" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="232.6" y1="134.9" x2="239.0" y2="138.9" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="231.0" y1="142.4" x2="237.4" y2="146.4" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="230.5" y1="150.0" x2="236.9" y2="154.0" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="231.0" y1="157.6" x2="237.4" y2="161.6" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="232.6" y1="165.1" x2="239.0" y2="169.1" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="235.2" y1="172.7" x2="241.6" y2="176.7" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="184.00" y1="152.00" x2="63.00" y2="152.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="120.00" y="132.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan dx="0.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="normal" dy="4.5" font-size="72%">1</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="296.00" y1="152.00" x2="326.00" y2="152.00"/>
+    <line x1="311.00" y1="137.00" x2="311.00" y2="167.00"/>
+  </g>
+  <line x1="364.00" y1="152.00" x2="501.00" y2="152.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="436.00" y="132.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">F</tspan><tspan font-style="normal" font-weight="600" dy="4.5" font-size="68%">avg</tspan><tspan dy="-4.5" dx="2">Δ</tspan><tspan font-style="italic">t</tspan></text>
+  <circle cx="548.0" cy="152.0" r="36.0" fill="url(#grad-ball)" stroke="#64748b" stroke-width="1.7" filter="url(#soft-shadow)"/>
+  <path d="M 530.0 121.8 Q 546.6 152.0 530.0 182.2" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+  <path d="M 566.0 121.8 Q 549.4 152.0 566.0 182.2" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="530.4" y1="127.3" x2="536.8" y2="131.3" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="533.0" y1="134.9" x2="539.4" y2="138.9" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="534.6" y1="142.4" x2="541.0" y2="146.4" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="535.1" y1="150.0" x2="541.5" y2="154.0" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="534.6" y1="157.6" x2="541.0" y2="161.6" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="533.0" y1="165.1" x2="539.4" y2="169.1" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="530.4" y1="172.7" x2="536.8" y2="176.7" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="559.2" y1="127.3" x2="565.6" y2="131.3" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="556.6" y1="134.9" x2="563.0" y2="138.9" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="555.0" y1="142.4" x2="561.4" y2="146.4" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="554.5" y1="150.0" x2="560.9" y2="154.0" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="555.0" y1="157.6" x2="561.4" y2="161.6" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="556.6" y1="165.1" x2="563.0" y2="169.1" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="559.2" y1="172.7" x2="565.6" y2="176.7" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="548.00" y1="156.00" x2="548.00" y2="239.00" stroke="#f87171" stroke-width="3.4" stroke-linecap="butt" marker-end="url(#arr-muted)" stroke-dasharray="6,4" opacity="0.90"/>
+  <text x="548.00" y="270.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#e11d48" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">W</tspan><tspan dx="1">Δ</tspan><tspan font-style="italic">t</tspan><tspan> ≈ 0</tspan></text>
+  <text x="548.0" y="290.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-style="italic" fill="#64748b">(non-impulsive weight)</text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="624.00" y1="145.50" x2="654.00" y2="145.50"/>
+    <line x1="624.00" y1="158.50" x2="654.00" y2="158.50"/>
+  </g>
+  <circle cx="730.0" cy="152.0" r="36.0" fill="url(#grad-ball)" stroke="#64748b" stroke-width="1.7" filter="url(#soft-shadow)"/>
+  <path d="M 712.0 121.8 Q 728.6 152.0 712.0 182.2" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+  <path d="M 748.0 121.8 Q 731.4 152.0 748.0 182.2" fill="none" stroke="#dc2626" stroke-width="2.0" stroke-linecap="round"/>
+  <line x1="712.4" y1="127.3" x2="718.8" y2="131.3" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="715.0" y1="134.9" x2="721.4" y2="138.9" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="716.6" y1="142.4" x2="723.0" y2="146.4" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="717.1" y1="150.0" x2="723.5" y2="154.0" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="716.6" y1="157.6" x2="723.0" y2="161.6" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="715.0" y1="165.1" x2="721.4" y2="169.1" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="712.4" y1="172.7" x2="718.8" y2="176.7" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="741.2" y1="127.3" x2="747.6" y2="131.3" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="738.6" y1="134.9" x2="745.0" y2="138.9" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="737.0" y1="142.4" x2="743.4" y2="146.4" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="736.5" y1="150.0" x2="742.9" y2="154.0" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="737.0" y1="157.6" x2="743.4" y2="161.6" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="738.6" y1="165.1" x2="745.0" y2="169.1" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="741.2" y1="172.7" x2="747.6" y2="176.7" stroke="#dc2626" stroke-width="1.2" stroke-linecap="round"/>
+  <line x1="770.00" y1="152.00" x2="899.00" y2="152.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="838.00" y="132.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan dx="0.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="normal" dy="4.5" font-size="72%">2</tspan></text>
+</svg>

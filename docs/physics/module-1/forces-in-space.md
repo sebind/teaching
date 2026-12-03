@@ -1,3 +1,8 @@
+---
+title: 1.3 Forces & Equilibrium in 3D Space
+description: 3D rectangular components, two-stage spherical cuboid projections, direction cosines, line-of-action unit vectors, 3D particle equilibrium, and Physics-Informed Neural Networks.
+---
+
 # 1.3 Forces & Equilibrium in 3D Space
 
 The physical world does not exist on a blackboard. Cables in suspension bridges, guy wires bracing offshore wind turbines, and robotic arms manipulating surgery tools all operate in **three-dimensional Euclidean space ($\mathbb{R}^3$)**.
@@ -11,10 +16,10 @@ In this chapter, we extend vector statics from the 2D plane to three dimensions,
 To analyze a force $\mathbf{F}$ in space, consider a rectangular prism (cuboid) whose diagonal represents the force vector $\mathbf{F}$ originating from the origin $O(0, 0, 0)$:
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_3d_projections.png"
-  caption="Two-stage projection of a 3D force F onto the vertical axis (Fy = F cos θy) and horizontal xz-plane (Fh = F sin θy), followed by planar components Fx and Fz."
+  src="/images/physics/mod1/mod1_3d_projections.svg"
+  caption="Two-stage projection of a 3D force F onto the vertical axis (Fᵧ = F cos θᵧ) and horizontal xz-plane (Fₕ = F sin θᵧ), followed by planar components Fₓ and Fz via azimuth φ."
   slide="Mod 1 Part 2 · Slide 25"
-  max-width="700px"
+  maxWidth="840px"
 />
 
 A force $\mathbf{F}$ in $\mathbb{R}^3$ decomposes into three mutually perpendicular Cartesian components:
@@ -74,10 +79,10 @@ F_z = F \cos\theta_z
 $$
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_3d_direction_angles.png"
-  caption="Coordinate direction angles θx, θy, and θz defining the spatial orientation of force F within its 3D rectangular bounding box."
+  src="/images/physics/mod1/mod1_3d_direction_angles.svg"
+  caption="Coordinate direction angles θₓ, θᵧ, and θz defining the spatial orientation of force F within its 3D rectangular cuboid OABCDE."
   slide="Mod 1 Part 2 · Slide 26"
-  max-width="720px"
+  maxWidth="840px"
 />
 
 The quantities $\cos\theta_x$, $\cos\theta_y$, and $\cos\theta_z$ are the **Direction Cosines** of the force vector.
@@ -156,7 +161,7 @@ If a 3D joint connects four or more cables, the system is **statically indetermi
 
 ---
 
-## 4. Worked Numerical Problem: 200-kg Cylinder Suspended in Space
+## 4. Worked Problem Q6 (3D): 200-kg Cylinder Suspended in Space
 
 This problem represents the benchmark spatial equilibrium calculation from Beer & Johnston and Dr. Sebin Devasia's PSG IAS mechanics syllabus.
 
@@ -174,10 +179,10 @@ Determine:
 3. The required horizontal stabilizing force $P$.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q5_cylinder_3d.png"
-  caption="Worked Problem Q5: (Left) 200-kg cylinder suspended at ring A by wall cables AB and AC and stabilized by horizontal force P; (Right) 3D Free-Body Diagram showing unit vectors λAB, λAC, weight W, and force P."
+  src="/images/physics/mod1/mod1_q5_cylinder_3d.svg"
+  caption="Worked Problem Q6 (3D): (a) 200-kg cylinder suspended at ring A by wall cables AB and AC and stabilized by horizontal force P; (b) 3D Free-Body Diagram showing unit vectors λ(AB), λ(AC), weight W = 1962 N, and force P."
   slide="Mod 1 Part 2 · Slide 28"
-  max-width="760px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -328,7 +333,7 @@ $$
 $$
 where:
 $$
-\mathcal{L}_{\text{physics}} = \left\|\sum F_x\right\|^2 + \left\|\sum F_y\right\|^2 + \left\|\sum F_z\right\|^2
+\mathcal{L}_{\text{physics}} = \left(\sum F_x\right)^2 + \left(\sum F_y\right)^2 + \left(\sum F_z\right)^2
 $$
 
 By computing spatial derivatives via automatic differentiation, the AI optimizer penalizes any weight configuration that violates $\sum \mathbf{F} = \mathbf{0}$. As a result:

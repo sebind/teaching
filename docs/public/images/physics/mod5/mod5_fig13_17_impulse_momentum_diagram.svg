@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 360" width="980" height="360" role="img" aria-label="Fig. 13.17: Three-state graphical impulse-momentum vector diagram mv1 + Imp(1-&gt;2) = mv2">
+  <defs>
+    <marker id="arr-red" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-red-soft" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#f87171"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="980" height="360" fill="#ffffff"/>
+  <rect x="28" y="28" width="266" height="304" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="161.0" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.05em" fill="#475569">1. INITIAL MOMENTUM (t₁)</text>
+  <rect x="344" y="28" width="224" height="304" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="456.0" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.05em" fill="#475569">2. LINEAR IMPULSE (t₁ → t₂)</text>
+  <rect x="618" y="28" width="334" height="304" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="785.0" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" letter-spacing="0.05em" fill="#475569">3. FINAL MOMENTUM (t₂)</text>
+  <circle cx="96.00" cy="224.00" r="36.00" fill="url(#grad-blue)" stroke="#1d4ed8" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="85.92" cy="213.20" rx="7.92" ry="5.04" fill="#ffffff" opacity="0.38" transform="rotate(-30 85.92 213.20)"/>
+  <line x1="134.00" y1="224.00" x2="253.00" y2="224.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="197.00" y="206.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan dx="0.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="normal" dy="4.5" font-size="72%">1</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="304.00" y1="224.00" x2="334.00" y2="224.00"/>
+    <line x1="319.00" y1="209.00" x2="319.00" y2="239.00"/>
+  </g>
+  <circle cx="412.00" cy="224.00" r="36.00" fill="url(#grad-blue)" stroke="#1d4ed8" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="401.92" cy="213.20" rx="7.92" ry="5.04" fill="#ffffff" opacity="0.38" transform="rotate(-30 401.92 213.20)"/>
+  <line x1="437.36" y1="195.70" x2="518.68" y2="104.91" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="450.0" y="74.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700">Imp</tspan><tspan dy="5" font-size="68%">1→2</tspan><tspan dy="-5" dx="3"> =</tspan><tspan dx="28" font-weight="700">F</tspan><tspan dx="3" font-style="italic">dt</tspan></text>
+  <text x="471.0" y="80.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="31" fill="#dc2626">∫</text>
+  <text x="480.00" y="58.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="12.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">t</tspan><tspan font-style="normal" font-weight="400" dy="4.5" font-size="72%">2</tspan></text>
+  <text x="477.00" y="92.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="12.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">t</tspan><tspan font-style="normal" font-weight="400" dy="4.5" font-size="72%">1</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="578.00" y1="217.50" x2="608.00" y2="217.50"/>
+    <line x1="578.00" y1="230.50" x2="608.00" y2="230.50"/>
+  </g>
+  <polygon points="714.0,224.0 840.0,224.0 926.0,128.0" fill="#fee2e2" opacity="0.45"/>
+  <line x1="714.00" y1="224.00" x2="833.00" y2="224.00" stroke="#f87171" stroke-width="3.2" stroke-linecap="butt" marker-end="url(#arr-red-soft)" stroke-dasharray="7,4" opacity="0.85"/>
+  <line x1="840.00" y1="224.00" x2="921.33" y2="133.21" stroke="#f87171" stroke-width="3.2" stroke-linecap="butt" marker-end="url(#arr-red-soft)" stroke-dasharray="7,4" opacity="0.85"/>
+  <text x="777.00" y="248.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="15.5" fill="#e11d48" paint-order="stroke" stroke="#f8fafc" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan dx="0.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="normal" dy="4.5" font-size="72%">1</tspan></text>
+  <text x="913.00" y="190.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="14.5" fill="#e11d48" paint-order="stroke" stroke="#f8fafc" stroke-width="2.5" stroke-linejoin="round"><tspan font-weight="700">Imp</tspan><tspan dy="4" font-size="72%">1→2</tspan></text>
+  <circle cx="676.00" cy="224.00" r="36.00" fill="url(#grad-blue)" stroke="#1d4ed8" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="665.92" cy="213.20" rx="7.92" ry="5.04" fill="#ffffff" opacity="0.38" transform="rotate(-30 665.92 213.20)"/>
+  <line x1="714.00" y1="224.00" x2="919.62" y2="130.89" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="804.00" y="156.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="22" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan dx="0.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="normal" dy="4.5" font-size="72%">2</tspan></text>
+</svg>

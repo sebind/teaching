@@ -49,7 +49,7 @@
             <span class="badge-stage2">Stage 2</span>
           </div>
           <div class="course-name">Basics of Electronics</div>
-          <div class="course-meta">5 Modules Roadmap</div>
+          <div class="course-meta">5 Modules · Schematics &amp; Quizzes</div>
         </div>
         <div v-if="isElectronicsActive" class="active-indicator">
           <span class="dot"></span>
@@ -58,7 +58,10 @@
     </div>
 
     <div class="instructor-tag">
-      <span class="inst-icon">👨‍🏫</span>
+      <svg class="inst-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
+        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
+      </svg>
       <span class="inst-name">Dr. Sebin Devasia · Dept. of Physics</span>
     </div>
   </div>
@@ -99,21 +102,24 @@ const isPhysicsActive = computed(() => {
 }
 
 .switcher-label {
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.06em;
   color: var(--vp-c-text-3);
   text-transform: uppercase;
+  white-space: nowrap;
 }
 
 .institution-pill {
-  font-size: 0.68rem;
+  font-size: 0.66rem;
   font-weight: 500;
-  padding: 0.16rem 0.55rem;
+  padding: 0.16rem 0.52rem;
   background: var(--vp-c-brand-soft);
   color: var(--vp-c-brand-2);
   border-radius: 999px;
   letter-spacing: 0.04em;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .course-list {
@@ -195,21 +201,25 @@ const isPhysicsActive = computed(() => {
 }
 
 .badge-active {
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   font-weight: 500;
   color: #137333;
   background: #e6f4ea;
-  padding: 0.12rem 0.48rem;
+  padding: 0.12rem 0.44rem;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .badge-stage2 {
-  font-size: 0.62rem;
+  font-size: 0.6rem;
   font-weight: 500;
   color: #ea8600;
   background: #fef7e0;
-  padding: 0.12rem 0.48rem;
+  padding: 0.12rem 0.44rem;
   border-radius: 999px;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 .course-name {

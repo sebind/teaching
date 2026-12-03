@@ -1,7 +1,38 @@
-# PSG Institute of Advanced Studies
-### Department of Physics — Engineering Courseware Portal
+---
+title: PSG IAS Engineering Courseware Portal
+description: Interactive Engineering Mechanics (23IM102) & Basics of Electronics (23IR202) courseware portal by Dr. Sebin Devasia at PSG Institute of Advanced Studies.
+---
 
-Welcome to the interactive courseware portal developed by **Dr. Sebin Devasia** for students at **PSG Institute of Advanced Studies (PSG IAS)**. This platform combines rigorous theoretical foundations, step-by-step analytical derivations, interactive computational labs (Three.js, Canvas & SVG), and self-assessment modules designed for engineering undergraduates.
+<script setup>
+import { withBase } from 'vitepress'
+</script>
+
+<div class="portal-hero">
+  <div class="portal-hero-eyebrow">Department of Physics · PSG Institute of Advanced Studies</div>
+  <h1>PSG IAS Engineering Courseware Portal</h1>
+  <p class="portal-hero-lead">
+    Interactive university courseware developed by <strong>Dr. Sebin Devasia</strong>, uniting rigorous analytical derivations, resolution-independent vector engineering diagrams, 10 bespoke computational laboratories (Three.js, Canvas &amp; SVG), worked S-M-A-R&amp;T numericals, and instant mastery assessments.
+  </p>
+
+  <div class="portal-stats-grid">
+    <div class="portal-stat-card">
+      <span class="portal-stat-num">2</span>
+      <span class="portal-stat-label">Engineering Courses</span>
+    </div>
+    <div class="portal-stat-card">
+      <span class="portal-stat-num">10</span>
+      <span class="portal-stat-label">Structured Modules</span>
+    </div>
+    <div class="portal-stat-card">
+      <span class="portal-stat-num">92</span>
+      <span class="portal-stat-label">HD Vector &amp; Photo Figures</span>
+    </div>
+    <div class="portal-stat-card">
+      <span class="portal-stat-num">10</span>
+      <span class="portal-stat-label">Interactive Simulation Labs</span>
+    </div>
+  </div>
+</div>
 
 <div class="instructor-profile-card">
   <div class="instructor-avatar">SD</div>
@@ -16,20 +47,16 @@ Welcome to the interactive courseware portal developed by **Dr. Sebin Devasia** 
 
 ## Academic Courses
 
-<script setup>
-import { withBase } from 'vitepress'
-</script>
-
 <div class="portal-grid">
   <!-- Course 1 -->
   <a :href="withBase('/physics/')" class="portal-card">
     <div class="portal-card-header">
       <span class="portal-card-badge physics">Active · Full Course</span>
-      <span style="font-size: 0.8rem; font-weight: 700; color: var(--vp-c-brand-1); font-weight: 500;">23IM102</span>
+      <span class="portal-code-pill">23IM102</span>
     </div>
     <h3 class="portal-card-title">Physics (Engineering Mechanics)</h3>
     <p class="portal-card-desc">
-      Comprehensive coverage of Newtonian statics, 2D/3D force systems, particle kinematics, Newton's 2nd law, Coulomb friction, work-energy principles, impulse-momentum, and impact mechanics. Includes 87 lecture & textbook figures, 10 interactive simulation labs, and complete numerical solutions.
+      Comprehensive coverage of Newtonian statics, 2D/3D force systems, particle kinematics, Newton's 2nd law, Coulomb friction, work-energy principles, impulse-momentum, and impact mechanics. Features 87 crisp vector &amp; HD textbook figures, 10 interactive simulation labs, and complete S-M-A-R&amp;T numerical solutions.
     </p>
     <div class="portal-card-footer">
       <span>5 Modules · 10 Interactive Labs</span>
@@ -40,16 +67,16 @@ import { withBase } from 'vitepress'
   <!-- Course 2 -->
   <a :href="withBase('/electronics/')" class="portal-card">
     <div class="portal-card-header">
-      <span class="portal-card-badge stage2">Stage 2 · Syllabus Roadmap</span>
-      <span style="font-size: 0.8rem; font-weight: 700; color: #ea8600; font-weight: 500;">23IR202</span>
+      <span class="portal-card-badge stage2">Stage 2 · Schematics &amp; Quizzes</span>
+      <span class="portal-code-pill stage2">23IR202</span>
     </div>
     <h3 class="portal-card-title">Basics of Electronics</h3>
     <p class="portal-card-desc">
-      Fundamental circuit theory and solid-state devices: PN junctions and Zener diodes, Bipolar Junction Transistors (BJT), multi-stage amplifiers, Barkhausen oscillators, operational amplifiers (741), and IC voltage regulators.
+      Fundamental circuit theory and solid-state devices: PN junctions and Zener regulators, Bipolar Junction Transistors (BJT), Class AB amplifiers, Barkhausen oscillators, 741 operational amplifiers, active filters, LM317 regulators, and 555 timing circuits—complete with vector schematics, worked designs, and concept checks.
     </p>
     <div class="portal-card-footer">
-      <span>5 Modules Blueprint</span>
-      <span>View Syllabus →</span>
+      <span>5 Modules · 5 Circuit Schematics</span>
+      <span>Explore Course →</span>
     </div>
   </a>
 </div>
@@ -69,7 +96,7 @@ Every analytical example and textbook numerical in this portal is structured fol
 
 ### Interactive Computational Laboratories
 
-This portal incorporates 10 bespoke interactive engineering laboratories built natively with Vue 3, HTML5 Canvas, SVG, and Three.js, modeled directly on the official lecture slide and Beer & Johnston textbook diagrams:
+This portal incorporates 10 bespoke interactive engineering laboratories built natively with Vue 3, HTML5 Canvas, SVG, and Three.js, modeled directly on the official lecture and Beer &amp; Johnston textbook diagrams. Click any figure across the site to open the **interactive zoom-and-pan inspector**:
 
 | Module | Lab Component | Key Interactive Concepts |
 | :--- | :--- | :--- |
@@ -81,11 +108,11 @@ This portal incorporates 10 bespoke interactive engineering laboratories built n
 | **Module 3** | `<InclinedFrictionAndBeltLab />` | Coulomb dry friction, impending slip vs tipping, Capstan exponential belt tension bollard. |
 | **Module 4** | `<EnergyCollarAndDumbwaiterSim />` | Spring-collar mechanical energy exchange ($T, V_g, V_e$) and dumbwaiter hoist motor power. |
 | **Module 5** | `<ImpulseAndBoatsLab />` | Two-boat rope tug momentum conservation (mass center $G$) and impulsive baseball bat strike ($F\text{–}t$ area). |
-| **Module 5** | `<ImpactCollisionLab />` | Direct, oblique, constrained rolling wedge-block & ball impact, and stroboscopic tennis ball bounce. |
+| **Module 5** | `<ImpactCollisionLab />` | Direct, oblique, constrained rolling wedge-block &amp; ball impact, and stroboscopic tennis ball bounce. |
 | **Module 5** | `<PendulumImpactEnergySim />` | Multi-principle two-pendulum collision combining energy conservation, restitution $e$, and cord tension. |
 
 ---
 
 ## Course Navigation
 
-Select a course from the cards above or use the **Academic Program switcher** at the top of the left sidebar to access full lecture modules, interactive simulations, and question banks.
+Select a course from the cards above or use the **Academic Program switcher** at the top of the left sidebar to access full lecture modules, interactive simulations, high-definition vector diagrams, and question banks.

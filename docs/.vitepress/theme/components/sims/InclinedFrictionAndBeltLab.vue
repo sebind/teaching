@@ -20,7 +20,7 @@
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
-          :src="withBase(activeTab === 'incline' ? '/images/physics/mod3/mod3_incline_repose.png' : '/images/physics/mod3/mod3_belt_drive_example.png')"
+          :src="withBase(activeTab === 'incline' ? '/images/physics/mod3/mod3_incline_repose.svg' : '/images/physics/mod3/mod3_belt_drive_example.svg')"
           :alt="activeTab === 'incline' ? 'Slide 23 Inclined Plane Angle of Repose' : 'Slide 28 Capstan Rope Wrap Figure'"
         />
       </div>

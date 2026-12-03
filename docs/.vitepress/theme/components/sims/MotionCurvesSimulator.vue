@@ -167,25 +167,25 @@ const presets = [
 const activeMotionSlide = computed(() => {
   if (currentPresetId.value === 'subway') {
     return {
-      src: '/images/physics/mod2/mod2_subway_diagram.png',
+      src: '/images/physics/mod2/mod2_subway_diagram.svg',
       tag: 'Original PDF · Mod 2 Part 2, Slide 6',
       desc: 'Subway car leaves Station A (+4 ft/s² for 6s, then +6 ft/s² to 48 ft/s), cruises until t = 34s, and brakes (−8 ft/s²) to stop at Station B at d = 1512 ft.'
     }
   } else if (currentPresetId.value === 'poly') {
     return {
-      src: '/images/physics/mod2/mod2_poly_motion_curves.png',
+      src: '/images/physics/mod2/mod2_poly_motion_curves.svg',
       tag: 'Original PDF · Mod 2 Part 2, Slide 8',
       desc: 'Particle position x = 6t² − t³ (m): velocity v = 12t − 3t² peaks at t = 2s (v = 12 m/s) and reverses at t = 4s (x_max = 32 m).'
     }
   } else if (currentPresetId.value === 'cubic') {
     return {
-      src: '/images/physics/mod2/mod2_cubic_track.png',
+      src: '/images/physics/mod2/mod2_cubic_track.svg',
       tag: 'Original PDF · Mod 2 Part 1, Slide 16',
       desc: 'Cubic motion x = t³ − 6t² − 15t + 40 (ft): particle reverses direction at t = 5s (x = −60 ft) where v(5) = 0 and a(5) = +18 ft/s².'
     }
   }
   return {
-    src: '/images/physics/mod2/mod2_graphical_areas.png',
+    src: '/images/physics/mod2/mod2_graphical_areas.svg',
     tag: 'Original PDF · Mod 2 Part 2, Slide 10',
     desc: 'Graphical calculus laws: area under a–t equals Δv, and area under v–t equals net displacement Δx.'
   }

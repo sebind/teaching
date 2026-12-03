@@ -50,12 +50,12 @@ In full-scale crash engineering—such as Sandia National Laboratories propellin
 :::
 
 <LectureFigure
-  src="/images/physics/mod5/fig5_1.png"
+  src="/images/physics/mod5/fig5_1.jpg"
   alt="Sandia National Laboratories impact test of an F-4 Phantom jet against a rigid reinforced target"
-  caption="Fig. 5.1: Full-scale impact test of an F-4 Phantom jet against a rigid reinforced target at Sandia National Laboratories, performed to determine the impulsive structural force F(t) as a function of time from the rate of momentum transfer."
+  caption="Photo 13.4 (Fig. 5.1): Full-scale impact test of an F-4 Phantom jet against a rigid reinforced target at Sandia National Laboratories, performed to determine the impulsive structural force F(t) as a function of time from the rate of momentum transfer."
   slide="Sec. 13.3 · Photo 13.4 (p. 858)"
   badge="📖 Textbook Figure"
-  maxWidth="360px"
+  maxWidth="840px"
 />
 
 ---
@@ -65,12 +65,12 @@ In full-scale crash engineering—such as Sandia National Laboratories propellin
 Just as Newton's Second Law problems pair a Free-Body Diagram with a Kinetic Diagram, impulse–momentum problems are systematically formulated by drawing a **three-sketch Impulse–Momentum Diagram** representing the vector addition $m\mathbf{v}_1 + \mathbf{Imp}_{1\to 2} = m\mathbf{v}_2$:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_17_impulse_momentum_diagram.png"
+  src="/images/physics/mod5/mod5_fig13_17_impulse_momentum_diagram.svg"
   alt="Graphical impulse-momentum diagram showing mv1 + Imp(1->2) = mv2"
   caption="Fig. 13.17: Graphical three-state impulse–momentum diagram along a particle's trajectory: Initial Momentum (m v₁ at t₁) + External Impulse (Imp₁→₂ from t₁ to t₂) = Final Momentum (m v₂ at t₂)."
   slide="Sec. 13.3A · Fig. 13.17 (p. 859)"
   badge="📖 Textbook Figure"
-  maxWidth="620px"
+  maxWidth="800px"
 />
 
 ---
@@ -84,12 +84,12 @@ $$\mathbf{Imp}_{1\to 2} = \mathbf{i}\int_{t_1}^{t_2} F_x\,dt + \mathbf{j}\int_{t
 Geometrically, each scalar component $(\text{Imp}_{1\to 2})_x$, $(\text{Imp}_{1\to 2})_y$, and $(\text{Imp}_{1\to 2})_z$ equals the **signed area under the corresponding force–time ($F\text{–}t$) curve** from $t_1$ to $t_2$:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_16_impulse_components.png"
+  src="/images/physics/mod5/mod5_fig13_16_impulse_components.svg"
   alt="Rectangular components Fx, Fy, Fz of the impulse of a force F as areas under force-time curves"
   caption="Fig. 13.16: The rectangular scalar components of the linear impulse Imp₁→₂ of a force F are measured geometrically by the shaded areas under the Fx–t, Fy–t, and Fz–t curves between t₁ and t₂."
   slide="Sec. 13.3A · Fig. 13.16 (p. 859)"
   badge="📖 Textbook Figure"
-  maxWidth="300px"
+  maxWidth="840px"
 />
 
 Equating matching $x, y, z$ components across the vector impulse–momentum relation gives three independent scalar equations (Eq. 13.32):
@@ -111,12 +111,12 @@ $$\mathbf{Imp}_{1\to 2} = \int_{t_1}^{t_2} \mathbf{F}(t)\,dt = \mathbf{F}_{\text
 A force acting on a particle during a very short time interval $\Delta t$ that is yet large enough to produce a **definite, finite change in momentum** is called an **impulsive force**, and the resulting motion is called **impulsive motion** (Section 13.3B). For example, when a baseball is struck, the contact between bat and ball lasts only $\Delta t \approx 10^{-3}\text{ s}$, yet the average force $\mathbf{F}_{\text{avg}}$ exerted by the bat is many thousands of Newtons—large enough to reverse and redirect the momentum of the ball!
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_19_baseball_impulsive.png"
+  src="/images/physics/mod5/mod5_fig13_19_baseball_impulsive.svg"
   alt="Impulsive motion of a struck baseball neglecting non-impulsive weight"
-  caption="Fig. 13.19: Impulsive motion of a struck baseball: m v₁ + F_avg Δt = m v₂. Because Δt is extremely brief, the impulse of the ball's weight (W Δt ≈ 0) is negligible compared to the bat's impulse F_avg Δt."
+  caption="Fig. 13.19: Impulsive motion of a struck baseball: m v₁ + Favg Δt = m v₂. Because Δt is extremely brief, the impulse of the ball's weight (W Δt ≈ 0) is negligible compared to the bat's average impulse Favg Δt."
   slide="Sec. 13.3B · Fig. 13.19 (p. 860)"
   badge="📖 Textbook Figure"
-  maxWidth="520px"
+  maxWidth="780px"
 />
 
 Whenever impulsive forces act on a particle over a brief interval $\Delta t = t_2 - t_1$, acting forces separate cleanly into two regimes:
@@ -177,21 +177,21 @@ When no external forces act on the particles—or, more generally, when the **su
 $$\sum m\mathbf{v}_1 = \sum m\mathbf{v}_2$$
 
 #### Classic Textbook Case: Two Boats Pulled Together (Fig. 13.18)
-Consider two boats of masses $m_A$ and $m_B$, initially **at rest** ($\mathbf{v}_A = \mathbf{v}_B = \mathbf{0}$) on calm, resistance-free water, while a fisherman in boat $B$ pulls on a rope attached to boat $A$:
+Consider two boats of masses $m_A$ and $m_B$, initially **at rest** ($\mathbf{v}_A = \mathbf{v}_B = \mathbf{0}$) on calm, resistance-free water, while a fisherman in **boat $A$** pulls on a rope attached to **boat $B$**:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_18_two_boats_momentum.png"
+  src="/images/physics/mod5/mod5_fig13_18_two_boats_momentum.svg"
   alt="Conservation of linear momentum for two boats initially at rest being pulled together"
-  caption="Fig. 13.18: Two boats A and B initially at rest are pulled toward each other by an internal rope tension. External vertical weights and buoyancy forces balance, so total horizontal linear momentum remains identically zero: 0 = m_A v'_A + m_B v'_B."
+  caption="Fig. 13.18: Two boats A and B initially at rest are pulled toward each other by an internal rope tension as a person in Boat A pulls Boat B. External vertical weights and buoyancy forces balance, so total horizontal linear momentum remains identically zero (0 = mA v′A + mB v′B) and the center of mass G stays fixed."
   slide="Sec. 13.3A · Fig. 13.18 (p. 860)"
   badge="📖 Textbook Figure"
-  maxWidth="660px"
+  maxWidth="840px"
 />
 
 - **System Analysis:** Define the system as **Boat $A$ + Boat $B$ + Rope**. The vertical weights $\mathbf{W}_A, \mathbf{W}_B$ are balanced by upward buoyancy forces; water drag is negligible; and the rope tension $\mathbf{T}$ is purely **internal** to the two-boat system ($\mathbf{T}\Delta t - \mathbf{T}\Delta t = \mathbf{0}$).
 - **Vector Momentum Balance:** Since both boats start from rest, total initial momentum is zero:
 
-$$0 = m_A \mathbf{v}'_A + m_B \mathbf{v}'_B$$
+$$\mathbf{0} = m_A \mathbf{v}'_A + m_B \mathbf{v}'_B$$
 
 - **Scalar Speed Ratio:** Taking $+x$ to the right ($\mathbf{v}'_A = +v'_A\mathbf{i}$ and $\mathbf{v}'_B = -v'_B\mathbf{i}$):
 
@@ -212,7 +212,7 @@ Experiment interactively with both textbook benchmarks—adjust boat masses and 
 ## 4. Comprehensive Step-by-Step Worked Problems
 
 ### Worked Problem 5.1: 2D Impulsive Bat-Ball Strike
-A baseball of mass $m = 0.15\text{ kg}$ is thrown horizontally toward a batter at an initial speed of $v_1 = 40\text{ m/s}$ (in the $-x$ direction). The batter strikes the ball, sending it off with a speed of $v_2 = 50\text{ m/s}$ at an angle of $\theta = 35^\circ$ above the horizontal (as in **Fig. 13.19**). The contact between the bat and the ball lasts for $\Delta t = 1.5\text{ ms} = 0.0015\text{ s}$.
+A baseball of mass $m = 0.15\text{ kg}$ is thrown horizontally toward a batter at an initial speed of $v_1 = 40\text{ m/s}$ (in the $-x$ direction). The batter strikes the ball, sending it off with a speed of $v_2 = 50\text{ m/s}$ at an angle of $\theta = 35^\circ$ above the horizontal (a 2D extension of the 1D impulsive strike in **Fig. 13.19**). The contact between the bat and the ball lasts for $\Delta t = 1.5\text{ ms} = 0.0015\text{ s}$.
 1. Determine the linear impulse $\mathbf{Imp}_{\text{bat}}$ exerted by the bat on the ball.
 2. Determine the magnitude and direction of the average impulsive force $\mathbf{F}_{\text{avg}}$.
 3. Compare the average force with the ball's weight to verify why weight can be neglected.
@@ -243,14 +243,14 @@ Total Impulse Vector:
 $$\mathbf{Imp}_{\text{bat}} = (12.14\mathbf{i} + 4.30\mathbf{j})\,\text{N}\cdot\text{s}$$
 
 - **Magnitude of Impulse:**
-  $$|\mathbf{Imp}_{\text{bat}}| = \sqrt{(12.144)^2 + (4.302)^2} = \sqrt{147.48 + 18.51} = \sqrt{165.99} = 12.88\text{ N}\cdot\text{s}$$
+  $$|\mathbf{Imp}_{\text{bat}}| = \sqrt{(12.144)^2 + (4.302)^2} = \sqrt{147.48 + 18.51} = \sqrt{165.98} = 12.884\text{ N}\cdot\text{s} \approx 12.88\text{ N}\cdot\text{s}$$
 - **Direction of Impulse:**
   $$\theta_{\text{imp}} = \tan^{-1}\left(\frac{4.302}{12.144}\right) = \tan^{-1}(0.3542) = 19.50^\circ \text{ above }+x\text{ axis}$$
 
 ---
 
 #### Step 3: Average Impulsive Force $\mathbf{F}_{\text{avg}}$
-$$F_{\text{avg}} = \frac{|\mathbf{Imp}_{\text{bat}}|}{\Delta t} = \frac{12.88\text{ N}\cdot\text{s}}{0.0015\text{ s}} = 8589\text{ N} \approx 8.59\text{ kN} \text{ at } 19.5^\circ \text{ above horizontal}$$
+$$F_{\text{avg}} = \frac{|\mathbf{Imp}_{\text{bat}}|}{\Delta t} = \frac{12.884\text{ N}\cdot\text{s}}{0.0015\text{ s}} = 8589\text{ N} \approx 8.59\text{ kN} \text{ at } 19.5^\circ \text{ above horizontal}$$
 Component forces:
 $$F_{\text{avg}, x} = \frac{12.144}{0.0015} = 8096\text{ N}, \quad F_{\text{avg}, y} = \frac{4.302}{0.0015} = 2868\text{ N}$$
 
@@ -260,22 +260,22 @@ $$F_{\text{avg}, x} = \frac{12.144}{0.0015} = 8096\text{ N}, \quad F_{\text{avg}
 - Weight of the baseball:
   $$W = m g = 0.15 \times 9.81 = 1.47\text{ N}$$
 - Ratio of average bat impact force to weight:
-  $$\frac{F_{\text{avg}}}{W} = \frac{8589\text{ N}}{1.47\text{ N}} \approx 5843$$
+  $$\frac{F_{\text{avg}}}{W} = \frac{8589\text{ N}}{1.47\text{ N}} \approx 5843 \approx 5840$$
 
-The bat's impact force is **$5840$ times larger** than the ball's weight! Over the $1.5\text{ ms}$ interval, the impulse of weight is $W\,\Delta t = 1.47 \times 0.0015 = 0.0022\text{ N}\cdot\text{s}$, which is only $0.017\%$ of the bat's impulse. This provides complete mathematical justification for treating gravity as non-impulsive.
+The bat's impact force is **$5843 \approx 5840$ times larger** than the ball's weight! Over the $1.5\text{ ms}$ interval, the impulse of weight is $W\,\Delta t = 1.47 \times 0.0015 = 0.0022\text{ N}\cdot\text{s}$, which is only $0.017\%$ of the bat's impulse. This provides complete mathematical justification for treating gravity as non-impulsive.
 :::
 
 ---
 
 ### Worked Problem 5.2: Railway Car Plastic Coupling & Bumper Spring Compression
-A freight car $A$ of mass $m_A = 20,000\text{ kg}$ rolls along a horizontal track at $v_A = 3.0\text{ m/s}$. It collides with and couples automatically to a stationary freight car $B$ of mass $m_B = 30,000\text{ kg}$. Car $B$ is connected to a spring bumper of stiffness $k = 80\text{ kN/m} = 80,000\text{ N/m}$ fixed to a rigid end buffer.
+A freight car $A$ of mass $m_A = 20{,}000\text{ kg}$ rolls along a horizontal track at $v_A = 3.0\text{ m/s}$. It collides with and couples automatically to a stationary freight car $B$ of mass $m_B = 30{,}000\text{ kg}$. Car $B$ is connected to a spring bumper of stiffness $k = 80\text{ kN/m} = 80{,}000\text{ N/m}$ fixed to a rigid end buffer.
 1. Determine the common velocity $V$ of the coupled cars immediately after the impact.
 2. Determine the loss of mechanical kinetic energy $\Delta T$ dissipated during the coupling.
 3. Using the Principle of Work and Energy, determine the maximum compression $x_{\max}$ of the spring bumper as the coupled cars come to a momentary stop.
 
 ::: info System Configuration
-- **Freight Car $A$:** $m_A = 20,000\text{ kg}$, initial velocity $v_A = 3.0\text{ m/s}\to$
-- **Freight Car $B$:** $m_B = 30,000\text{ kg}$, initially at rest ($v_B = 0$), attached to rigid end buffer via bumper spring $k = 80\text{ kN/m}$
+- **Freight Car $A$:** $m_A = 20{,}000\text{ kg}$, initial velocity $v_A = 3.0\text{ m/s}\to$
+- **Freight Car $B$:** $m_B = 30{,}000\text{ kg}$, initially at rest ($v_B = 0$), attached to rigid end buffer via bumper spring $k = 80\text{ kN/m}$
 - **Interaction Sequence:** Automatic plastic coupling ($e = 0$, momentum conserved) $\longrightarrow$ elastic spring compression ($T_2 + V_{e2} = T_3 + V_{e3}$)
 :::
 
@@ -284,9 +284,9 @@ A freight car $A$ of mass $m_A = 20,000\text{ kg}$ rolls along a horizontal trac
 #### Step 1: Conservation of Linear Momentum During Coupling
 The coupling impact occurs over a fraction of a second. External forces along the track (spring force, rolling friction) are non-impulsive during this brief latching. Total linear momentum is conserved:
 $$m_A v_A + m_B v_B = (m_A + m_B) V$$
-$$(20,000)(3.0) + (30,000)(0) = (20,000 + 30,000) V$$
-$$60,000 = 50,000 V$$
-$$V = \frac{60,000}{50,000} = 1.20\text{ m/s}$$
+$$(20{,}000)(3.0) + (30{,}000)(0) = (20{,}000 + 30{,}000) V$$
+$$60{,}000 = 50{,}000 V$$
+$$V = \frac{60{,}000}{50{,}000} = 1.20\text{ m/s}$$
 
 Immediately after coupling, the combined $50$-ton unit rolls forward at **$1.20\text{ m/s}$**.
 
@@ -294,9 +294,9 @@ Immediately after coupling, the combined $50$-ton unit rolls forward at **$1.20\
 
 #### Step 2: Loss of Kinetic Energy During Plastic Impact
 - **Initial Kinetic Energy before collision ($T_1$):**
-  $$T_1 = \frac{1}{2} m_A v_A^2 + \frac{1}{2} m_B v_B^2 = \frac{1}{2}(20,000)(3.0)^2 + 0 = 90,000\text{ J} = 90\text{ kJ}$$
+  $$T_1 = \frac{1}{2} m_A v_A^2 + \frac{1}{2} m_B v_B^2 = \frac{1}{2}(20{,}000)(3.0)^2 + 0 = 90{,}000\text{ J} = 90\text{ kJ}$$
 - **Final Kinetic Energy after coupling ($T_2$):**
-  $$T_2 = \frac{1}{2}(m_A + m_B) V^2 = \frac{1}{2}(50,000)(1.20)^2 = 25,000 \times 1.44 = 36,000\text{ J} = 36\text{ kJ}$$
+  $$T_2 = \frac{1}{2}(m_A + m_B) V^2 = \frac{1}{2}(50{,}000)(1.20)^2 = 25{,}000 \times 1.44 = 36{,}000\text{ J} = 36\text{ kJ}$$
 - **Kinetic Energy Dissipated ($\Delta T$):**
   $$\Delta T = T_1 - T_2 = 90\text{ kJ} - 36\text{ kJ} = 54\text{ kJ}$$
 - **Percentage Loss:**
@@ -310,13 +310,13 @@ $60\%$ of the initial mechanical energy is irreversibly dissipated into metal de
 Now we analyze the subsequent post-impact deceleration from state 2 (coupled cars moving at $V = 1.20\text{ m/s}$) to state 3 (cars brought to rest by the spring, $v_3 = 0$).
 During this finite-displacement stage, the spring exerts a conservative restoring force:
 $$T_2 + V_{e2} = T_3 + V_{e3}$$
-- Initial state 2: Spring unstretched ($x_2 = 0 \implies V_{e2} = 0$), $T_2 = 36,000\text{ J}$.
+- Initial state 2: Spring unstretched ($x_2 = 0 \implies V_{e2} = 0$), $T_2 = 36{,}000\text{ J}$.
 - Final state 3: Momentary stop ($v_3 = 0 \implies T_3 = 0$), spring compressed by $x_{\max}$:
   $$V_{e3} = \frac{1}{2} k x_{\max}^2$$
 
 Applying conservation of mechanical energy:
-$$36,000 + 0 = 0 + \frac{1}{2}(80,000) x_{\max}^2$$
-$$36,000 = 40,000 x_{\max}^2 \implies x_{\max}^2 = 0.90$$
+$$36{,}000 + 0 = 0 + \frac{1}{2}(80{,}000) x_{\max}^2$$
+$$36{,}000 = 40{,}000 x_{\max}^2 \implies x_{\max}^2 = 0.90$$
 $$x_{\max} = \sqrt{0.90} = 0.9487\text{ m} \approx 0.949\text{ m} = 94.9\text{ cm}$$
 
 The spring bumper undergoes a maximum compression of **$94.9\text{ cm}$**.
@@ -326,7 +326,7 @@ The spring bumper undergoes a maximum compression of **$94.9\text{ cm}$**.
 
 ### Worked Problem 5.3: Block Subjected to Time-Varying Force
 A block of mass $m = 10\text{ kg}$ is initially at rest ($v_0 = 0$) on a rough horizontal surface with coefficient of kinetic friction $\mu_k = 0.20$. At time $t = 0$, a horizontal time-dependent pushing force is applied:
-$$F(t) = 60 - 5t\text{ N} \quad (t \text{ in seconds})$$
+$$F(t) = (60 - 5t)\text{ N} \quad (t \text{ in seconds})$$
 This force acts for $6\text{ s}$ ($0 \le t \le 6\text{ s}$), after which $F(t) = 0$.
 1. Using the Principle of Linear Impulse and Momentum, determine the velocity of the block at $t = 6\text{ s}$.
 2. Determine the total time $t_{\text{stop}}$ at which the block comes to rest. Take $g = 9.81\text{ m/s}^2$.
@@ -346,7 +346,7 @@ At $t = 6\text{ s}$, $F(6) = 60 - 5(6) = 30\text{ N} > 19.62\text{ N}$, meaning 
 
 #### Step 2: Velocity at $t = 6\text{ s}$ via Impulse-Momentum
 The resultant horizontal force acting on the block between $t = 0$ and $t = 6\text{ s}$ is:
-$$\sum F_x(t) = F(t) - F_k = (60 - 5t) - 19.62 = 40.38 - 5t\text{ N}$$
+$$\sum F_x(t) = F(t) - F_k = (60 - 5t) - 19.62 = (40.38 - 5t)\text{ N}$$
 
 Applying the Principle of Linear Impulse and Momentum:
 $$m v_0 + \int_0^6 \sum F_x(t)\,dt = m v_6$$

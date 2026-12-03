@@ -29,7 +29,7 @@ Mechanics is structured into two fundamental pillars:
 
 Sir Isaac Newton stated in his *Philosophiae Naturalis Principia Mathematica* (1687) that the rate of change of linear momentum of a body is directly proportional to the net external force impressed upon it and takes place in the direction of the straight line in which that force acts:
 
-$$\sum \mathbf{F} = \frac{d\mathbf{p}}{dt} = \frac{d}{dt}(m\mathbf{v})$$
+$$\sum \mathbf{F} = \frac{d\mathbf{L}}{dt} = \frac{d}{dt}(m\mathbf{v})$$
 
 For systems of constant mass ($m = \text{const.}$), the time derivative operates solely on velocity:
 
@@ -41,15 +41,15 @@ Where:
 - $\mathbf{a}$ is the absolute linear acceleration vector ($\text{m/s}^2$).
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_statics_vs_kinetics.png"
-  caption="Statics (ΣF = 0 equilibrium at rest or constant velocity) vs. Kinetics (ΣF = ma unbalanced forces driving accelerated motion)."
+  src="/images/physics/mod3/mod3_statics_vs_kinetics.svg"
+  caption="Statics (ΣF = 0 equilibrium at rest or constant velocity) vs. Kinetics (ΣF = ma unbalanced forces driving accelerated motion, with kinetic friction Fₖ opposing the direction of motion)."
   slide="Mod 3 · Slide 3"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 ::: warning Crucial Axiom: Inertial (Newtonian) Reference Frames
 Newton's Second Law $\sum \mathbf{F} = m\mathbf{a}$ is valid **only** when acceleration $\mathbf{a}$ is measured with respect to an **inertial reference frame** (also termed a Newtonian or Galilean frame).
-- An inertial frame is one that is either fixed in space or translating with a strictly constant velocity ($\mathbf{a}_{frame} = \mathbf{0}$).
+- An inertial frame is one that is either fixed in space or translating with a strictly constant velocity ($\mathbf{a}_{\text{frame}} = \mathbf{0}$).
 - For engineering problems on the surface of the Earth, a coordinate system fixed to the ground is assumed to be inertial. The Earth's rotation ($7.29 \times 10^{-5}\text{ rad/s}$) causes Coriolis and centripetal accelerations that are negligible for everyday machinery, vehicles, and structures, though essential in long-range ballistics, oceanography, and satellite trajectories.
 - In an accelerating or rotating vehicle (non-inertial frame), fictitious inertial forces (such as centrifugal or Coriolis forces) must be artificially added if observers evaluate motion relative to that frame.
 :::
@@ -89,10 +89,10 @@ The **moment of momentum**, or **angular momentum**, of a particle about a fixed
 $$\mathbf{H}_O = \mathbf{r} \times m\mathbf{v}$$
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_angular_momentum.png"
-  src2="/images/physics/mod3/mod3_central_force.png"
-  caption="(Left) Angular momentum H_O = r × mv in 3D space and plane polar coordinates (H_O = m r² θ̇); (Right) Motion of a particle under a central force directed toward fixed center O with conserved angular momentum."
-  slide="Mod 3 · Slides 8–9"
+  src="/images/physics/mod3/mod3_angular_momentum.svg"
+  caption="Angular momentum about origin O: (a) 3D vector cross-product definition H = r × mv perpendicular to the r–mv plane; (b) plane polar resolution showing H = m r vθ = m r² θ̇."
+  slide="Mod 3 · Slide 8"
+  maxWidth="840px"
 />
 
 The magnitude of $\mathbf{H}_O$ is:
@@ -132,6 +132,13 @@ A **central force** is a force whose line of action passes through a single fixe
 
 $$\mathbf{F} = F(r)\,\mathbf{e}_r$$
 
+<LectureFigure
+  src="/images/physics/mod3/mod3_central_force.svg"
+  caption="Particle moving along a curved orbit under a central force F directed strictly toward fixed force center O, yielding zero moment about O and conserved angular momentum."
+  slide="Mod 3 · Slide 9"
+  maxWidth="580px"
+/>
+
 Examples include gravitational attraction ($\mathbf{F} = -G\frac{M m}{r^2}\mathbf{e}_r$) and electrostatic Coulomb forces.
 
 Because $\mathbf{F}$ is collinear with position vector $\mathbf{r}$:
@@ -158,17 +165,17 @@ The radius vector sweeps out **equal areas in equal intervals of time**. When an
 The most common error in student dynamics is treating acceleration as an external force and haphazardly drawing it on the Free-Body Diagram. To prevent this, professional engineers enforce the **Free-Body Diagram $\equiv$ Kinetic Diagram** method.
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_fbd_kinetic_diagram.png"
-  caption="Dynamic equivalence between the Free-Body Diagram (all external forces ΣF) and the Kinetic Diagram (resultant inertial/effective vector ma)."
+  src="/images/physics/mod3/mod3_fbd_kinetic_diagram.svg"
+  caption="Dynamic equivalence between the Free-Body Diagram (all external forces ΣF) and the Kinetic Diagram (resultant inertial/effective vector ma) for an 80 kg block."
   slide="Mod 3 · Slide 10"
-  max-width="640px"
+  maxWidth="840px"
 />
 
 ### The S-M-A-R&T Protocol:
 1. **Strategy:** Identify the physical system, degrees of freedom, and constraints. Select the most natural coordinate system (Cartesian for linear motion, Path coordinates for curved trajectories of known radius, Polar for radial arms or central fields).
 2. **Modeling (FBD):** Isolate the particle with an imaginary boundary. Draw all active applied forces and passive constraint forces (normal support, tension, friction opposing relative slip).
 3. **Kinetic Modeling (KD):** Draw a separate diagram showing the particle with its inertial vector $m\mathbf{a}$ resolved into matching coordinate components.
-4. **Analysis ($\sum \mathbf{F} = m\mathbf{a}$):** Formulate the scalar scalar equations of motion along each coordinate axis. Combine with kinematic relations ($a_t = v\,dv/ds$, $a_n = v^2/\rho$, etc.).
+4. **Analysis ($\sum \mathbf{F} = m\mathbf{a}$):** Formulate the scalar equations of motion along each coordinate axis. Combine with kinematic relations ($a_t = v\,dv/ds$, $a_n = v^2/\rho$, etc.).
 5. **Reflect & Think:** Check units, examine limiting cases (e.g., if $\mu \to 0$ or $a \to 0$, does the static equilibrium equation emerge?), and confirm vector signs.
 
 ---
@@ -217,10 +224,10 @@ Where $\rho$ is the radius of curvature:
 $$\rho = \frac{\left[1 + (dy/dx)^2\right]^{3/2}}{\left|\frac{d^2y}{dx^2}\right|}$$
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_path_coordinates_car.png"
-  caption="Navigating curved trajectories using Normal-Tangential path coordinates: tangential acceleration (a_t = dv/dt) changes speed, while normal acceleration (a_n = v²/ρ) points toward the center of curvature."
+  src="/images/physics/mod3/mod3_path_coordinates_car.svg"
+  caption="Navigating curved trajectories using Normal–Tangential path coordinates: tangential acceleration (aₜ = dv/dt) changes speed, while normal acceleration (aₙ = v²/ρ) points toward the center of curvature C."
   slide="Mod 3 · Slide 12"
-  max-width="740px"
+  maxWidth="860px"
 />
 
 #### Physical Application: Roller-Coaster Loop-the-Loop
@@ -229,7 +236,7 @@ Consider a cart of mass $m$ traversing a circular loop of radius $R$ in a vertic
    Both gravity $W = mg$ and normal track reaction $N$ act vertically downward (inward along $\mathbf{e}_n$):
    $$\sum F_n = N + mg = m \frac{v^2}{R} \implies N = m\left(\frac{v^2}{R} - g\right)$$
    For the cart to maintain contact without dropping off, the normal force must be non-negative ($N \ge 0$). The **critical minimum speed** at the apex is:
-   $$v_{crit} = \sqrt{g R}$$
+   $$v_{\text{crit}} = \sqrt{g R}$$
    If $v < \sqrt{g R}$, $N$ would have to be negative (inward tension), which a free track cannot supply; the cart leaves the track and enters free-fall projectile motion.
 
 2. **At the Bottom of the Loop:**
@@ -262,10 +269,10 @@ When an automobile of mass $m$ travels around a horizontal circular curve of rad
    At speed $v_0$ (rated design speed), the vehicle requires zero lateral friction from tires.
 
 2. **With Friction ($\mu_s > 0$): Safe Speed Window:**
-   - **Maximum Speed $v_{max}$ (Impending slip up the bank):** Friction $F_f = \mu_s N$ acts down the incline:
-     $$v_{max} = \sqrt{g \rho \frac{\sin\theta + \mu_s \cos\theta}{\cos\theta - \mu_s \sin\theta}} = \sqrt{g \rho \tan(\theta + \phi_s)}$$
-   - **Minimum Speed $v_{min}$ (Impending slip down the bank):** Friction $F_f = \mu_s N$ acts up the incline:
-     $$v_{min} = \sqrt{g \rho \frac{\sin\theta - \mu_s \cos\theta}{\cos\theta + \mu_s \sin\theta}} = \sqrt{g \rho \tan(\theta - \phi_s)}$$
+   - **Maximum Speed $v_{\text{max}}$ (Impending slip up the bank):** Friction $F_f = \mu_s N$ acts down the incline (valid for $\theta + \phi_s < 90^\circ$):
+     $$v_{\text{max}} = \sqrt{g \rho \frac{\sin\theta + \mu_s \cos\theta}{\cos\theta - \mu_s \sin\theta}} = \sqrt{g \rho \tan(\theta + \phi_s)}$$
+   - **Minimum Speed $v_{\text{min}}$ (Impending slip down the bank):** Friction $F_f = \mu_s N$ acts up the incline (valid when $\theta > \phi_s$; if $\theta \le \phi_s$, static friction holds the vehicle even at rest, so $v_{\text{min}} = 0$):
+     $$v_{\text{min}} = \begin{cases} \sqrt{g \rho \dfrac{\sin\theta - \mu_s \cos\theta}{\cos\theta + \mu_s \sin\theta}} = \sqrt{g \rho \tan(\theta - \phi_s)}, & \theta > \phi_s \\[8pt] 0, & \theta \le \phi_s \end{cases}$$
    Where $\phi_s = \tan^{-1}\mu_s$ is the angle of static friction.
 
 ---
@@ -300,9 +307,9 @@ $$\underbrace{\sum \mathbf{F}_{\text{ext}}}_{\text{Real External Forces}} + \und
 ### Engineering Power of D'Alembert's Principle:
 1. **Statics Toolset Becomes Available:** Once in dynamic equilibrium, all familiar static equations apply:
    $$\sum F_x = 0, \quad \sum F_y = 0, \quad \sum F_z = 0$$
-2. **Arbitrary Moment Centers:** You may take moments about **any arbitrary point $P$** (even a point that is moving or not the center of mass), provided the moment of the inertia vector $-m\mathbf{a}$ about $P$ is included:
-   $$\sum \mathbf{M}_P = \sum \mathbf{M}_{P, ext} + \mathbf{r}_{G/P} \times (-m\mathbf{a}) = \mathbf{0}$$
-   This simplifies rigid body problems where taking moments about a tipping corner or instant center eliminates unknown support reactions!
+2. **Arbitrary Moment Centers:** For a particle or a rigid body in **pure translation** ($\boldsymbol{\alpha} = \mathbf{0}$), you may take moments about **any arbitrary point $P$** (even a point that is moving or not the center of mass), provided the moment of the inertia vector $-m\mathbf{a}$ about $P$ is included:
+   $$\sum \mathbf{M}_P = \sum \mathbf{M}_{P,\text{ext}} + \mathbf{r}_{G/P} \times (-m\mathbf{a}) = \mathbf{0}$$
+   *(For general planar rigid-body motion with angular acceleration $\boldsymbol{\alpha} \ne \mathbf{0}$, the rotational inertia couple $-I_G\boldsymbol{\alpha}$ must also be included.)* This simplifies translation problems where taking moments about a tipping corner eliminates unknown support reactions!
 
 ---
 
@@ -334,10 +341,10 @@ A block of mass $m = 200\text{ kg}$ rests on a rough horizontal surface. A pushi
 *(Also evaluate the classic US Customary textbook variant: $W = 200\text{ lb}, a = 10\text{ ft/s}^2, \mu_k = 0.25$ to verify consistency).*
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_block_200kg_pull.png"
-  caption="Block on a rough horizontal surface acted upon by force P at 30° showing Free-Body Diagram = Kinetic Diagram (Slide 13's textbook figure illustrates the 200 lb / 200 kg 30° inclined force FBD = Kinetic Diagram geometry)."
+  src="/images/physics/mod3/mod3_block_200kg_pull.svg"
+  caption="SI-unit setup and Free-Body Diagram = Kinetic Diagram for a 200 kg block pushed at 30° below the horizontal on a rough floor (μₖ = 0.25, a = 3.0 m/s²)."
   slide="Mod 3 · Slide 13"
-  max-width="660px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -385,8 +392,8 @@ The SI solution ($1472\text{ N}$) and imperial benchmark ($151\text{ lb}$) match
 ### Worked Problem 3.2: Banked Curve Design and Speed Limits
 A passenger car of mass $m = 1200\text{ kg}$ negotiates a circular highway curve of radius $\rho = 150\text{ m}$. The roadway is banked at an angle of $\theta = 15^\circ$. The coefficient of static friction between tires and pavement is $\mu_s = 0.30$.
 1. Determine the rated design speed $v_0$ (at which no lateral friction is needed).
-2. Determine the maximum safe speed $v_{max}$ before the car slips up the bank.
-3. Determine the minimum speed $v_{min}$ below which the car slides down the bank.
+2. Determine the maximum safe speed $v_{\text{max}}$ before the car slips up the bank.
+3. Determine the minimum speed $v_{\text{min}}$ below which the car slides down the bank.
 
 ::: details Click to view Step-by-Step Solution
 
@@ -396,22 +403,21 @@ $$v_0 = \sqrt{(9.81)(150)\tan(15^\circ)} = \sqrt{1471.5 \times 0.2679} = \sqrt{3
 In $\text{km/h}$:
 $$v_0 = 19.86 \times 3.6 = 71.48\text{ km/h}$$
 
-#### Part 2: Maximum Speed $v_{max}$ (Impending Slip Upward)
+#### Part 2: Maximum Speed $v_{\text{max}}$ (Impending Slip Upward)
 At maximum speed, the car tends to skid outwards up the incline, so friction $F_f = \mu_s N$ acts down the incline:
 $$\phi_s = \tan^{-1}(\mu_s) = \tan^{-1}(0.30) = 16.70^\circ$$
-$$v_{max} = \sqrt{g \rho \tan(\theta + \phi_s)}$$
+$$v_{\text{max}} = \sqrt{g \rho \tan(\theta + \phi_s)}$$
 $$\theta + \phi_s = 15^\circ + 16.70^\circ = 31.70^\circ$$
-$$v_{max} = \sqrt{(9.81)(150)\tan(31.70^\circ)} = \sqrt{1471.5 \times 0.6176} = \sqrt{908.79} = 30.15\text{ m/s}$$
+$$v_{\text{max}} = \sqrt{(9.81)(150)\tan(31.70^\circ)} = \sqrt{1471.5 \times 0.6176} = \sqrt{908.79} = 30.15\text{ m/s}$$
 In $\text{km/h}$:
-$$v_{max} = 30.15 \times 3.6 = 108.53\text{ km/h}$$
+$$v_{\text{max}} = 30.15 \times 3.6 = 108.53\text{ km/h}$$
 
-#### Part 3: Minimum Speed $v_{min}$ (Impending Slip Downward)
-At very low speeds, gravity pulls the car down the incline, so friction $F_f = \mu_s N$ acts up the incline:
-$$v_{min} = \sqrt{g \rho \tan(\theta - \phi_s)}$$
+#### Part 3: Minimum Speed $v_{\text{min}}$ (Impending Slip Downward)
+At very low speeds, gravity pulls the car down the incline, so friction $F_f = \mu_s N$ acts up the incline. Checking the domain condition $\theta > \phi_s$:
 Since $\phi_s = 16.70^\circ > \theta = 15^\circ$:
 $$\theta - \phi_s = 15^\circ - 16.70^\circ = -1.70^\circ < 0$$
 Because the friction angle exceeds the bank angle ($\phi_s > \theta$), the car **will not slip down even if it comes to a complete dead stop ($v = 0$)**!
-$$v_{min} = 0\text{ km/h}$$
+$$v_{\text{min}} = 0\text{ km/h}$$
 The vehicle is safely supported at rest on the $15^\circ$ bank because the slope is smaller than the angle of repose ($\theta < \phi_s$).
 :::
 
@@ -433,8 +439,9 @@ Solve using **D'Alembert's Dynamic Equilibrium**.
 ::: details Click to view Step-by-Step Solution
 
 #### Step 1: Kinematic Constraint
-Since the cable is inextensible:
-$$x_A + y_B = L \implies a_A = a_B = a$$
+Measuring $s_A$ from the fixed pulley leftward to block $A$ and $y_B$ downward from the pulley to block $B$, the inextensible cord length satisfies $s_A + y_B = L$:
+$$\ddot{s}_A + \ddot{y}_B = 0 \implies -\ddot{s}_A = \ddot{y}_B \implies |a_A| = |a_B| = a$$
+Thus block $A$ accelerates to the right and block $B$ accelerates downward with equal magnitude $a$.
 
 #### Step 2: Dynamic Equilibrium of Block $A$
 Real external forces:
@@ -442,20 +449,20 @@ Real external forces:
 - Normal reaction $N_A = 294.3\text{ N}\uparrow$
 - Kinetic friction $F_k = \mu_k N_A = 0.20 \times 294.3 = 58.86\text{ N}\leftarrow$
 - Cable tension $T\to$
-- D'Alembert inertia vector: $-m_A a = 30 a \leftarrow$
+- D'Alembert inertia force (opposing rightward acceleration): $m_A a = 30 a \leftarrow$
 
 Applying dynamic horizontal equilibrium:
-$$\sum F_x^{dyn} = T - F_k - m_A a = 0$$
+$$\sum F_x^{\text{dyn}} = T - F_k - m_A a = 0$$
 $$T - 58.86 - 30 a = 0 \implies T = 58.86 + 30 a \quad \text{--- (Eq. 1)}$$
 
 #### Step 3: Dynamic Equilibrium of Block $B$
 Real external forces:
 - Weight $W_B = m_B g = 20 \times 9.81 = 196.2\text{ N}\downarrow$
 - Cable tension $T\uparrow$
-- Acceleration is downward, so D'Alembert inertia vector acts **upward**: $-m_B a = 20 a \uparrow$
+- Acceleration is downward, so the D'Alembert inertia force acts **upward**: $m_B a = 20 a \uparrow$
 
 Applying dynamic vertical equilibrium:
-$$\sum F_y^{dyn} = T + m_B a - W_B = 0$$
+$$\sum F_y^{\text{dyn}} = T + m_B a - W_B = 0$$
 $$T + 20 a - 196.2 = 0 \implies T = 196.2 - 20 a \quad \text{--- (Eq. 2)}$$
 
 #### Step 4: Simultaneous Solution

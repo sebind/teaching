@@ -1,3 +1,8 @@
+---
+title: 1.2 Force Resolution, Concurrent Resultants & 2D Equilibrium
+description: 2D rectangular components, standard CCW angle rule, tabular resultant method, particle equilibrium, Free-Body Diagrams, S-M-A-R&T protocol, and worked problems.
+---
+
 # 1.2 Force Resolution, Concurrent Resultants & 2D Equilibrium
 
 In Chapter 1.1, we discovered that while the geometric Parallelogram Law provides visual intuition, calculating resultants of three, four, or dozens of forces using sequential triangles quickly becomes mathematically cumbersome. 
@@ -15,10 +20,10 @@ $$
 where $\mathbf{i}$ and $\mathbf{j}$ are dimensionless unit vectors directed along the positive $x$ and $y$ axes.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_force_resolution.png"
-  caption="Orthogonal decomposition of a planar force F into horizontal (Fx = F cos θ) and vertical (Fy = F sin θ) rectangular components."
+  src="/images/physics/mod1/mod1_force_resolution.svg"
+  caption="Orthogonal decomposition of a planar force F into horizontal (Fₓ = F cos θ) and vertical (Fᵧ = F sin θ) rectangular components with unit vectors i, j and right-triangle identities."
   slide="Mod 1 Part 1 · Slide 19"
-  max-width="680px"
+  maxWidth="800px"
 />
 
 ### The "Invisible Teammates" Analogy
@@ -81,13 +86,14 @@ $$
 R_x = \sum_{i=1}^n F_{ix}, \qquad R_y = \sum_{i=1}^n F_{iy}
 $$
 
-The magnitude and spatial direction of the resultant are given by:
+The magnitude and acute reference angle $\alpha_{\text{ref}}$ (measured relative to the $x$-axis) of the resultant are given by:
 $$
 R = \sqrt{R_x^2 + R_y^2}
 $$
 $$
-\theta = \tan^{-1}\left(\frac{|R_y|}{|R_x|}\right)
+\alpha_{\text{ref}} = \tan^{-1}\left(\frac{|R_y|}{|R_x|}\right)
 $$
+Because $\alpha_{\text{ref}}$ is always an acute angle ($0^\circ \le \alpha_{\text{ref}} \le 90^\circ$), you must inspect the signs of $(R_x, R_y)$ to map $\alpha_{\text{ref}}$ into the proper quadrant and obtain the standard CCW angle $\theta$ (e.g., $\theta = 180^\circ - \alpha_{\text{ref}}$ in Quadrant II, $\theta = 180^\circ + \alpha_{\text{ref}}$ in Quadrant III, and $\theta = 360^\circ - \alpha_{\text{ref}}$ in Quadrant IV).
 
 ### Engineering Case Study: The Tugboat Resultant
 A disabled container vessel in a harbor is steered by three tugboats applying cables to the bow eyelet $A$:
@@ -115,15 +121,15 @@ $$
 \mathbf{R} = -(5.95\text{ kN})\mathbf{i} + (8.68\text{ kN})\mathbf{j}
 $$
 $$
-R = \sqrt{(-5.947)^2 + (8.679)^2} = \sqrt{35.366 + 75.325} = \sqrt{110.691} \approx 10.52\text{ kN}
+R = \sqrt{(-5.947)^2 + (8.679)^2} = \sqrt{35.367 + 75.325} = \sqrt{110.692} \approx 10.52\text{ kN}
 $$
 
 Because $R_x < 0$ and $R_y > 0$, the resultant points into **Quadrant II**:
 $$
-\alpha_{ref} = \tan^{-1}\left(\frac{8.679}{5.947}\right) = \tan^{-1}(1.4594) \approx 55.58^\circ \text{ above the negative } x\text{-axis}
+\alpha_{\text{ref}} = \tan^{-1}\left(\frac{8.679}{5.947}\right) = \tan^{-1}(1.4594) \approx 55.58^\circ \text{ above the negative } x\text{-axis}
 $$
 $$
-\theta_{standard} = 180^\circ - 55.58^\circ = 124.42^\circ
+\theta_{\text{standard}} = 180^\circ - 55.58^\circ = 124.42^\circ
 $$
 
 The harbor pilot knows that the net towing action delivers $10.52\text{ kN}$ directed northwest at $124.42^\circ$.
@@ -165,10 +171,10 @@ These two independent scalar equations allow an engineer to solve for at most **
 Geometrically, if $\sum \mathbf{F} = \mathbf{0}$, drawing all force vectors tip-to-tail must form a **closed polygon** returning exactly to the starting origin.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_polygon_equilibrium.png"
-  caption="Equilibrium of a particle: four concurrent forces arranged tip-to-tail via the Polygon Law close back onto the starting origin O (ΣF = 0)."
+  src="/images/physics/mod1/mod1_polygon_equilibrium.svg"
+  caption="Equilibrium of a particle: four concurrent forces at A chained tip-to-tail via the Polygon Law close cleanly onto the starting origin O (R = ΣF = 0)."
   slide="Mod 1 Part 2 · Slide 12"
-  max-width="680px"
+  maxWidth="840px"
 />
 
 For a particle acted upon by exactly **three concurrent forces** ($\mathbf{F}_1 + \mathbf{F}_2 + \mathbf{F}_3 = \mathbf{0}$):
@@ -186,10 +192,10 @@ where each angle $\theta_i$ is the interior angle opposite force side $F_i$ in t
 A **Free-Body Diagram (FBD)** is a sketch of an isolated mechanical body or particle, freed from its physical surroundings, showing all external forces and moments exerted upon it. It is the single most critical engineering tool in mechanics.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_fbd_xray.png"
-  caption="The Engineer's X-Ray: isolating a suspended crate's Free-Body Diagram from its physical rigging cables and supports."
+  src="/images/physics/mod1/mod1_fbd_xray.svg"
+  caption="The Engineer's X-Ray: isolating ring A from its two angled ceiling rigging cables and suspended wooden crate to form a clean Free-Body Diagram."
   slide="Mod 1 Part 2 · Slide 14"
-  max-width="720px"
+  maxWidth="840px"
 />
 
 ### Dr. Sebin Devasia's Boundary Tracing Protocol
@@ -211,10 +217,10 @@ To construct an unassailable FBD every single time without missing or inventing 
 To develop professional engineering discipline, approach every problem using Dr. Sebin Devasia's **S-M-A-R&T Framework**:
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_smart_methodology.png"
-  caption="The S-M-A-R&T Mechanics Problem-Solving Framework: Strategy, Modeling, Analysis, Reflect, and Think."
+  src="/images/physics/mod1/mod1_smart_methodology.svg"
+  caption="The S-M-A-R&T Mechanics Problem-Solving Protocol: Strategy, Modeling, Analysis, and Reflect & Think."
   slide="Mod 1 Part 2 · Slide 17"
-  max-width="760px"
+  maxWidth="860px"
 />
 
 - **S (Strategy):** Identify which particle connects the unknown forces and count degrees of freedom ($2$ equations $\to$ $2$ unknowns).
@@ -229,7 +235,7 @@ To develop professional engineering discipline, approach every problem using Dr.
 
 ::: warning Three Traps That Destroy Exam Scores
 1. **The Velocity Trap:** Confusing *Zero Acceleration* with *Zero Velocity*. 
-   - Equilibrium means $\mathbf{a} = \mathbf{0}$, NOT necessarily $\mathbf{v} = \mathbf{0}$. An airplane cruising at steady speed $900\text{ km/h}$ in level flight is in perfect static equilibrium ($\sum \mathbf{F} = \mathbf{0}$)!
+   - Equilibrium means $\mathbf{a} = \mathbf{0}$, NOT necessarily $\mathbf{v} = \mathbf{0}$. An airplane cruising at steady speed $900\text{ km/h}$ in level flight is in perfect **dynamic equilibrium** (constant velocity, $\mathbf{a} = \mathbf{0}$, $\sum \mathbf{F} = \mathbf{0}$)!
 2. **The FBD Shortcut Trap:** Attempting to write $\sum F_x = 0$ directly from the problem diagram without drawing an isolated FBD. 
    - Over $80\%$ of sign errors occur because an engineer failed to draw an independent FBD.
 3. **The Mass vs. Weight Confusion:** Using mass in kilograms ($m = 75\text{ kg}$) directly in force balance equations.
@@ -251,10 +257,10 @@ The following five problems represent classic engineering benchmark cases from F
 **Statement:** A mechanical anchor bolt is embedded into a foundation wall. A cable pulls on the bolt head with a force of magnitude $F = 800\text{ N}$ oriented at an angle of $35^\circ$ above the negative $x$-axis (measured clockwise from $-x$). Determine the rectangular components $F_x$ and $F_y$, and express $\mathbf{F}$ in Cartesian vector form.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q1_bolt_800n.png"
-  caption="Worked Problem Q1: 800 N force acting on an anchor bolt at 35° above the negative x-axis (standard CCW angle θ = 145°)."
+  src="/images/physics/mod1/mod1_q1_bolt_800n.svg"
+  caption="Worked Problem Q1: 800 N force acting on anchor bolt A at 35° above the negative x-axis (standard CCW angle θ = 145°) resolved into Fₓ = −655 N and Fᵧ = +459 N."
   slide="Mod 1 Part 2 · Slide 20"
-  max-width="380px"
+  maxWidth="800px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -263,7 +269,7 @@ The force vector lies in **Quadrant II** (pointing left and up).
 - Rotating clockwise by $35^\circ$ from the negative $x$-axis ($180^\circ$) places the force above the $-x$ axis.
 - Using Dr. Sebin Devasia's CCW angle pro-tip:
   $$
-  \theta_{CCW} = 180^\circ - 35^\circ = 145^\circ
+  \theta_{\text{CCW}} = 180^\circ - 35^\circ = 145^\circ
   $$
   *(Alternatively, using the reference triangle in Quadrant II with $\alpha = 35^\circ$: $F_x$ is negative, $F_y$ is positive).*
 
@@ -277,7 +283,7 @@ The force vector lies in **Quadrant II** (pointing left and up).
   F_y = F \sin 145^\circ = 800 \sin(145^\circ) = 800(+0.57358) = +458.86\text{ N}
   $$
 
-*(Note: If the $35^\circ$ angle were instead measured counter-clockwise / below the negative $x$-axis into Quadrant III, $\theta_{CCW} = 180^\circ + 35^\circ = 215^\circ$, yielding $F_x = -655\text{ N}, F_y = -459\text{ N}$).*
+*(Note: If the $35^\circ$ angle were instead measured counter-clockwise / below the negative $x$-axis into Quadrant III, $\theta_{\text{CCW}} = 180^\circ + 35^\circ = 215^\circ$, yielding $F_x = -655\text{ N}, F_y = -459\text{ N}$).*
 
 #### 3. Cartesian Vector Representation:
 $$
@@ -296,10 +302,17 @@ $$
 Determine the tension in main cable $AB$ ($T_{AB}$) and in positioning rope $AC$ ($T_{AC}$).
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q2_auto_diagram.png"
-  src2="/images/physics/mod1/mod1_q2_fbd_triangle.png"
-  caption="Worked Problem Q2: (Left) 3500-lb automobile hoisted by ship cable AB (2° to vertical) and guided by rope AC (30° below horizontal); (Right) Free-Body Diagram at A and closed force triangle."
+  src="/images/physics/mod1/mod1_q2_auto_diagram.svg"
+  caption="Worked Problem Q2 (Physical Rigging): 3500-lb automobile hoisted by ship crane cable AB (2° from vertical) and positioned by rope AC (30° below horizontal)."
   slide="Mod 1 Part 2 · Slide 21"
+  maxWidth="580px"
+/>
+
+<LectureFigure
+  src="/images/physics/mod1/mod1_q2_fbd_triangle.svg"
+  caption="Worked Problem Q2 (Analysis): Free-Body Diagram at rigging ring A and closed equilibrium force triangle with interior angles 2°, 120°, and 58°."
+  slide="Mod 1 Part 2 · Slide 21"
+  maxWidth="660px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -310,29 +323,26 @@ Particle $A$ is subject to three concurrent coplanar forces in equilibrium:
 3. **Positioning Rope Tension $\mathbf{T}_{AC}$:** Pulling downward and to the right at $30^\circ$ below the horizontal.
 
 #### 2. Geometric Force Triangle Construction:
-Since exactly three forces are in static equilibrium ($\mathbf{T}_{AB} + \mathbf{T}_{AC} + \mathbf{W} = \mathbf{0}$), their tip-to-tail sum forms a closed triangle:
+Since exactly three forces are in static equilibrium ($\mathbf{W} + \mathbf{T}_{AC} + \mathbf{T}_{AB} = \mathbf{0}$), their tip-to-tail sum forms a closed triangle:
 - Vector $\mathbf{W}$ is drawn straight downward (length represents $3500\text{ lb}$).
-- From the bottom tip of $\mathbf{W}$, vector $\mathbf{T}_{AC}$ heads up and to the left (opposing its line of action) or from the top of $\mathbf{W}$, vector $\mathbf{T}_{AB}$ extends up and left at $2^\circ$ from vertical.
+- From the bottom tip of $\mathbf{W}$, vector $\mathbf{T}_{AC}$ extends downward and to the right at $30^\circ$ below the horizontal.
+- From the tip of $\mathbf{T}_{AC}$, vector $\mathbf{T}_{AB}$ extends upward and to the left at $2^\circ$ left of the vertical, closing cleanly back to the starting tail of $\mathbf{W}$.
 
-Let us determine the internal angles of the closed force triangle:
-- Angle between vertical line of $\mathbf{W}$ and cable $AB$:
+Let us determine the three interior angles of the closed force triangle:
+- **Angle opposite $T_{AC}$** (top apex between vertical $\mathbf{W}$ and cable $\mathbf{T}_{AB}$):
   $$
   \theta_1 = 2^\circ
   $$
-- The rope $AC$ is at $30^\circ$ to the horizontal, so its line makes an angle of $90^\circ - 30^\circ = 60^\circ$ with the vertical.
-- The angle between cable $AB$ ($2^\circ$ to vertical) and rope $AC$ ($30^\circ$ below horizontal):
+- **Angle opposite $T_{AB}$** (bottom-left corner between the vertical side $\mathbf{W}$ and rope $\mathbf{T}_{AC}$ inclined $30^\circ$ below the horizontal):
   $$
-  \theta_{between} = 180^\circ - (90^\circ - 2^\circ) - 30^\circ = 180^\circ - 88^\circ - 30^\circ = 62^\circ \quad \text{or via triangle interior:}
+  \theta_2 = 90^\circ + 30^\circ = 120^\circ
   $$
-  In the force triangle:
-  - Angle opposite $W$: Cable is at $2^\circ$ from vertical, rope is at $30^\circ$ from horizontal. The angle between $\mathbf{T}_{AB}$ and $\mathbf{T}_{AC}$ inside the triangle is:
-    $$
-    180^\circ - 120^\circ - 2^\circ = 58^\circ
-    $$
-  - Angle opposite $T_{AB}$: Rope $AC$ makes $30^\circ$ with horizontal, so with downward vertical it makes $90^\circ + 30^\circ = 120^\circ$.
-  - Angle opposite $T_{AC}$: The cable angle with vertical is $2^\circ$.
+- **Angle opposite $W$** (bottom-right corner between $\mathbf{T}_{AC}$ and $\mathbf{T}_{AB}$):
+  $$
+  \theta_3 = 180^\circ - 120^\circ - 2^\circ = 58^\circ
+  $$
 
-Sum of interior angles $= 2^\circ + 120^\circ + 58^\circ = 180^\circ$.
+Check sum of interior angles $= 2^\circ + 120^\circ + 58^\circ = 180^\circ \quad \checkmark$.
 
 #### 3. Analytical Solution via Law of Sines:
 $$
@@ -359,30 +369,30 @@ Because the crane cable is nearly vertical ($2^\circ$), it supports almost the e
 
 ---
 
-### Problem Q3: Vector Components of Guy Wire Pulling from Building
-**Statement:** A guy wire attached to the top corner of a transmission building at point $A$ exerts a tension force $F = 300\text{ N}$. The wire anchors to ground point $B$, spanning a horizontal distance of $8\text{ m}$ to the right and descending a vertical height of $6\text{ m}$. Determine the Cartesian vector representation of the tensile force acting at building point $A$.
+### Problem Q3: Vector Components of a Rope Pulling on a Building Bracket
+**Statement:** A worker at ground point $B$ pulls with a tension force $F = 300\text{ N}$ on a rope (or guy wire) attached to the top corner bracket of a building at point $A$. From bracket $A$ to point $B$, the rope spans a horizontal distance of $8\text{ m}$ to the right and descends a vertical height of $6\text{ m}$. Determine the Cartesian vector representation of the tensile force acting at building bracket $A$.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q3_man_rope.png"
-  caption="Worked Problem Q3: A man pulls with 300 N on a rope anchored to a building at point A across an 8 m horizontal by 6 m vertical span."
+  src="/images/physics/mod1/mod1_q3_man_rope.svg"
+  caption="Worked Problem Q3: A worker at B pulls with 300 N on a rope attached to building bracket A across an 8 m horizontal by 6 m vertical span (10 m hypotenuse), resolving into Fₓ = +240 N and Fᵧ = −180 N."
   slide="Mod 1 Part 2 · Slide 22"
-  max-width="620px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Step-by-Step Solution
 #### 1. Geometry & Unit Vector:
-The displacement vector from top attachment $A$ to ground anchor $B$ is:
+The displacement vector from top attachment $A$ to pulling point $B$ is:
 $$
 \mathbf{r}_{AB} = (8\text{ m})\mathbf{i} - (6\text{ m})\mathbf{j}
 $$
 
-The straight-line length of the guy wire is:
+The straight-line length of the rope is:
 $$
 AB = |\mathbf{r}_{AB}| = \sqrt{(8)^2 + (-6)^2} = \sqrt{64 + 36} = \sqrt{100} = 10\text{ m}
 $$
 
 #### 2. Direction Cosines:
-The wire forms a classic $3:4:5$ proportion triangle:
+The rope forms a classic $3:4:5$ proportion triangle:
 $$
 \cos\alpha_x = \frac{8}{10} = 0.8
 $$
@@ -391,7 +401,7 @@ $$
 $$
 
 #### 3. Force Vector:
-The tension force pulls along the wire from $A$ toward $B$:
+The tension force pulls along the rope from $A$ toward $B$:
 $$
 \mathbf{F} = F \boldsymbol{\lambda}_{AB} = F \left(\frac{\mathbf{r}_{AB}}{AB}\right) = 300\text{ N} \left(0.8\mathbf{i} - 0.6\mathbf{j}\right)
 $$
@@ -416,10 +426,10 @@ $$
 Calculate the magnitude $F$ of the total resultant load and its angle of inclination $\theta$ with respect to the horizontal.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q4_bolt_vector.png"
-  caption="Worked Problem Q4: Recombining orthogonal force components F = (700 lb)i + (1500 lb)j acting on bolt A into magnitude F and inclination θ."
+  src="/images/physics/mod1/mod1_q4_bolt_vector.svg"
+  caption="Worked Problem Q4: Recombining orthogonal force components Fₓ = (700 lb) i and Fᵧ = (1500 lb) j acting on anchor bolt A into resultant magnitude F ≈ 1655 lb and inclination θ ≈ 65.0°."
   slide="Mod 1 Part 2 · Slide 23"
-  max-width="340px"
+  maxWidth="560px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -446,14 +456,14 @@ The anchor bracket experiences a total tensile pull of **$1655\text{ lb}$** dire
 
 ---
 
-### Problem Q5: Heavy Crate Suspended Between Buildings
+### Problem Q5 (2D): Heavy Crate Suspended Between Buildings
 **Statement:** A heavy equipment crate having a mass of $m = 75\text{ kg}$ is suspended in mid-air between two municipal buildings by two steel cables tied to a central rigging ring $A$. Cable $AB$ rises toward the left at an angle of $50^\circ$ above the horizontal. Cable $AC$ rises toward the right at an angle of $30^\circ$ above the horizontal.
 Determine the tension in cable $AB$ ($T_{AB}$) and cable $AC$ ($T_{AC}$).
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_crate_fbd.png"
-  src2="/images/physics/mod1/mod1_crate_triangle.png"
-  caption="Worked Problem Q5: (Left) Free-Body Diagram of the 75-kg (736 N) suspended crate and ring A; (Right) Closed equilibrium force triangle solved via the Law of Sines."
+  src="/images/physics/mod1/mod1_crate_fbd.svg"
+  src2="/images/physics/mod1/mod1_crate_triangle.svg"
+  caption="Worked Problem Q5 (2D): (Left) Free-Body Diagram of the 75-kg (736 N) suspended crate at ring A; (Right) Closed equilibrium force triangle solved via the Law of Sines."
   slide="Mod 1 Part 2 · Slide 24"
 />
 

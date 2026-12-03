@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 660 500" width="660" height="500" role="img" aria-label="Fig. 13.23: Oblique central impact coordinate axes n and t with incoming and outgoing velocities">
+  <defs>
+    <marker id="arr-green" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-axis" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="660" height="500" fill="#ffffff"/>
+  <rect x="20" y="20" width="620" height="460" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <line x1="109.61" y1="403.76" x2="555.78" y2="79.60" stroke="#1e293b" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <line x1="435.68" y1="401.71" x2="199.68" y2="76.89" stroke="#1e293b" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <polyline points="332.90,241.53 326.43,232.64 317.53,239.10" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="272.22" cy="285.62" r="64.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="254.30" cy="266.42" rx="14.08" ry="8.96" fill="#ffffff" opacity="0.38" transform="rotate(-30 254.30 266.42)"/>
+  <circle cx="375.78" cy="210.38" r="64.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="357.86" cy="191.18" rx="14.08" ry="8.96" fill="#ffffff" opacity="0.38" transform="rotate(-30 357.86 191.18)"/>
+  <line x1="239.9" y1="309.1" x2="408.1" y2="186.9" stroke="#1e293b" stroke-width="1.6" opacity="0.72"/>
+  <line x1="368.1" y1="308.7" x2="279.9" y2="187.3" stroke="#1e293b" stroke-width="1.6" opacity="0.72"/>
+  <circle cx="324.0" cy="248.0" r="3.8" fill="#1e293b"/>
+  <line x1="212.61" y1="417.93" x2="269.35" y2="292.00" stroke="#0f9d58" stroke-width="4.6" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="508.25" y1="232.80" x2="382.68" y2="211.55" stroke="#0f9d58" stroke-width="4.6" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="272.22" y1="285.62" x2="157.62" y2="285.01" stroke="#1a73e8" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <line x1="375.78" y1="210.38" x2="374.45" y2="99.75" stroke="#1a73e8" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <text x="254.59" y="267.35" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#e2c39a" stroke-width="2.8" stroke-linejoin="round"><tspan font-style="italic">A</tspan></text>
+  <text x="348.97" y="194.49" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#e2c39a" stroke-width="2.8" stroke-linejoin="round"><tspan font-style="italic">B</tspan></text>
+  <text x="196.61" y="427.93" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="22" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <text x="520.25" y="242.80" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="22" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan></text>
+  <text x="140.62" y="268.97" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="23" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">A</tspan></text>
+  <text x="390.36" y="84.75" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="23" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">B</tspan></text>
+  <text x="560.14" y="100.24" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">n</tspan></text>
+  <text x="187.74" y="89.72" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">t</tspan></text>
+  <text x="468.8" y="115.6" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#1e293b" transform="rotate(-36 468.8 115.6)" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round">Line of impact</text>
+  <text x="449.4" y="342.3" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" paint-order="stroke" stroke="#f8fafc" stroke-width="3.5" stroke-linejoin="round">Plane of contact</text>
+  <rect x="434" y="408" width="188" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="448.00" y1="426.00" x2="473.50" y2="426.00" stroke="#0f9d58" stroke-width="3.4" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="490" y="431" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">Before impact (v)</text>
+  <line x1="448.00" y1="448.00" x2="473.50" y2="448.00" stroke="#1a73e8" stroke-width="3.4" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <text x="490" y="453" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">After impact (v′)</text>
+</svg>

@@ -27,10 +27,10 @@ A force $\mathbf{F}$ acting on a particle is defined as **conservative** if it s
    $$\nabla \times \mathbf{F} = \mathbf{0}$$
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_conservative_paths.png"
-  caption="Path independence of a conservative force between endpoints A_1 and A_2 across distinct trajectories, and zero total work around any closed loop (∮ F · dr = 0)."
+  src="/images/physics/mod4/mod4_conservative_paths.svg"
+  caption="Path independence of a conservative force between endpoints A₁ and A₂ across distinct trajectories, and zero total work around any closed loop (∮ F · dr = 0)."
   slide="Mod 4 · Slide 11"
-  max-width="620px"
+  maxWidth="800px"
 />
 
 ---
@@ -50,10 +50,10 @@ For a particle of mass $m$ and weight $W = mg$ located near the Earth's surface 
 $$V_g = W y = m g y$$
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_potential_energy_gravity.png"
-  caption="Gravitational potential energy V_g = Wy measured from a horizontal datum and path-independent work of weight U_{1→2} = W y_1 - W y_2."
+  src="/images/physics/mod4/mod4_potential_energy_gravity.svg"
+  caption="Gravitational potential energy Vg = mgy measured from a horizontal ground datum and path-independent work of weight U₁→₂ = −mg(y₂ − y₁) = Vg1 − Vg2."
   slide="Mod 4 · Slide 9"
-  max-width="400px"
+  maxWidth="640px"
 />
 
 - If the particle is **above** the datum: $V_g > 0$.
@@ -71,7 +71,7 @@ For a linear elastic spring of stiffness $k$ whose deformation from its unstretc
 $$V_e = \frac{1}{2} k x^2$$
 
 ::: info Key Property of Elastic Energy
-Because deformation $x$ is squared ($x^2$), the elastic potential energy $V_e$ is **always positive** ($V_e \ge 0$), regardless of whether the spring is elongated ($x > 0$) or compressed ($x < 0$). The reference datum ($V_e = 0$) is fixed at the unstretched position ($x = 0$).
+Because deformation $x$ is squared ($x^2$), the elastic potential energy $V_e$ is **always non-negative** ($V_e \ge 0$), regardless of whether the spring is elongated ($x > 0$) or compressed ($x < 0$). The reference datum ($V_e = 0$) is fixed at the unstretched position ($x = 0$).
 :::
 
 The work done by the spring on the particle during a displacement from deformation $x_1$ to $x_2$ is:
@@ -85,27 +85,27 @@ $$U_{1\to 2} = (V_e)_1 - (V_e)_2 = \frac{1}{2}kx_1^2 - \frac{1}{2}kx_2^2$$
 | Property | Conservative Forces | Non-Conservative Forces |
 | :--- | :--- | :--- |
 | **Path Dependence** | Work is strictly **path-independent** (depends only on endpoints $A_1, A_2$) | Work is **path-dependent** (depends on the exact trajectory traveled) |
-| **Closed-Loop Circulation** | Zero work around any closed path: $\oint \mathbf{F}\cdot d\mathbf{r} = 0$ | Non-zero loop work: $\oint \mathbf{F}_{nc}\cdot d\mathbf{r} \ne 0$ |
+| **Closed-Loop Circulation** | Zero work around any closed path: $\oint \mathbf{F}\cdot d\mathbf{r} = 0$ | Non-zero loop work: $\oint \mathbf{F}_{\text{nc}}\cdot d\mathbf{r} \ne 0$ |
 | **Potential Energy Function** | Derivable from a scalar potential: $\mathbf{F} = -\nabla V$ | Cannot be derived from a scalar potential function $V$ |
-| **Energy Reversibility** | Energy is stored reversibly ($T_1 + V_1 = T_2 + V_2$) | Friction/drag oppose motion ($U_{\text{friction}} = -\int F_k\,ds < 0$), dissipating mechanical energy into thermal heat |
-| **Engineering Examples** | Gravity ($\mathbf{W} = -mg\,\mathbf{j}$), linear springs ($F = -kx$), electrostatic Coulomb forces | Dry Coulomb friction ($F_k = \mu_k N$), viscous fluid drag, aerodynamic resistance |
+| **Energy Reversibility** | Energy is stored reversibly ($T_1 + V_1 = T_2 + V_2$) | Dissipative forces such as kinetic friction/drag oppose motion ($U_{\text{friction}} = -\int F_k\,ds < 0$), dissipating mechanical energy into thermal heat |
+| **Engineering Examples** | Gravity ($\mathbf{W} = -mg\,\mathbf{j}$), linear springs ($F = -kx$), electrostatic Coulomb forces | Dry Coulomb friction ($F_k = \mu_k N$), viscous fluid drag, aerodynamic resistance, external motor/propulsion forces |
 
 ### The First Law of Thermodynamics in Mechanics
-When non-conservative forces (like dry friction $F_k$ or viscous drag) act on a system, the Principle of Work and Energy states:
+When non-conservative forces act on a system, the generalized Principle of Work and Energy states:
 
-$$T_1 + V_1 + U_{1\to 2}^{nc} = T_2 + V_2$$
+$$T_1 + V_1 + U_{1\to 2}^{\text{nc}} = T_2 + V_2$$
 
-Since friction work is always negative ($U_{1\to 2}^{nc} = -E_{thermal}$):
+For **dissipative** non-conservative forces (such as kinetic friction or fluid drag, which always oppose motion), the non-conservative work is strictly negative ($U_{1\to 2}^{\text{nc}} = -E_{\text{thermal}} < 0$), yielding:
 
-$$E_{mech, 1} = E_{mech, 2} + E_{thermal}$$
+$$E_{\text{mech}, 1} = E_{\text{mech}, 2} + E_{\text{thermal}}$$
 
-Mechanical energy is not destroyed; it is converted at the molecular level into disordered thermal internal energy (heat).
+Mechanical energy is not destroyed; it is converted at the molecular level into disordered thermal internal energy (heat). *(By contrast, external driving or motor forces can perform positive non-conservative work $U_{1\to 2}^{\text{nc}} > 0$, increasing the system's mechanical energy.)*
 
 ---
 
 ## 3. Principle of Conservation of Mechanical Energy
 
-If **all forces doing work on the system are conservative** ($U_{1\to 2}^{nc} = 0$), then:
+If **all forces doing work on the system are conservative** ($U_{1\to 2}^{\text{nc}} = 0$), then:
 
 $$U_{1\to 2} = V_1 - V_2 = T_2 - T_1$$
 
@@ -122,10 +122,10 @@ When a particle moves under the action of conservative forces alone, the total m
 :::
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_pendulum_energy.png"
-  caption="Conservation of mechanical energy (T_1 + V_1 = T_2 + V_2) illustrated by the continuous exchange between potential and kinetic energy in a swinging pendulum."
+  src="/images/physics/mod4/mod4_pendulum_energy.svg"
+  caption="Conservation of mechanical energy (T₁ + V₁ = T₂ + V₂) illustrated by the continuous exchange between potential and kinetic energy in a swinging pendulum."
   slide="Mod 4 · Slide 13"
-  max-width="420px"
+  maxWidth="680px"
 />
 
 ---
@@ -150,7 +150,7 @@ Where:
 | :--- | :--- | :--- |
 | **SI Base Derived Unit** | Watt ($\text{W}$) | $1\text{ W} = 1\text{ J/s} = 1\text{ N}\cdot\text{m/s} = 1\text{ kg}\cdot\text{m}^2/\text{s}^3$ |
 | **Engineering SI Multiples** | Kilowatt ($\text{kW}$), Megawatt ($\text{MW}$) | $1\text{ kW} = 10^3\text{ W}$; $\quad 1\text{ MW} = 10^6\text{ W}$ |
-| **Imperial / US Customary** | Horsepower ($\text{hp}$) | $1\text{ hp} = 550\text{ ft}\cdot\text{lb/s} = 745.7\text{ W} \approx 746\text{ W} = 0.746\text{ kW}$ |
+| **Imperial / US Customary** | Horsepower ($\text{hp}$) | $1\text{ hp} = 550\text{ ft}\cdot\text{lb/s} \approx 745.7\text{ W} \approx 746\text{ W} \approx 0.746\text{ kW}$ |
 
 ---
 
@@ -158,13 +158,13 @@ Where:
 
 Real mechanical systems contain bearings, gears, and sliding joints that dissipate energy via friction. The **mechanical efficiency** $\eta$ is defined as the dimensionless ratio:
 
-$$\eta = \frac{\text{Power Output}}{\text{Power Input}} = \frac{P_{out}}{P_{in}} = \frac{\text{Useful Work Output}}{\text{Total Work Input}} = \frac{U_{out}}{U_{in}}$$
+$$\eta = \frac{\text{Power Output}}{\text{Power Input}} = \frac{P_{\text{out}}}{P_{\text{in}}} = \frac{\text{Useful Work Output}}{\text{Total Work Input}} = \frac{U_{\text{out}}}{U_{\text{in}}}$$
 
 Because energy dissipation cannot be eliminated in physical machines:
 
-$$P_{out} < P_{in} \iff \eta < 1 \quad (\text{or } \eta < 100\%)$$
+$$P_{\text{out}} < P_{\text{in}} \iff \eta < 1 \quad (\text{or } \eta < 100\%)$$
 
-$$P_{loss} = P_{in} - P_{out} = P_{in}(1 - \eta)$$
+$$P_{\text{loss}} = P_{\text{in}} - P_{\text{out}} = P_{\text{in}}(1 - \eta)$$
 
 ---
 
@@ -175,13 +175,13 @@ $$P_{loss} = P_{in} - P_{out} = P_{in}(1 - \eta)$$
 
 A collar of mass $m = 2\text{ kg}$ is constrained to slide along a smooth, frictionless vertical guide rod. A linear spring of stiffness $k = 3\text{ N/m}$ and undeformed free length $l_0 = 4\text{ m}$ is attached to the collar and anchored to a fixed pin $O$ located at a horizontal distance of $8\text{ m}$ from the rod.
 The collar is released from rest at **Position 1**, where it is horizontally aligned with the pin $O$.
-Using the Principle of Conservation of Mechanical Energy, calculate the velocity $v_2$ of the collar as it reaches **Position 2** after sliding vertically downward a distance of $h = 6\text{ m}$. Take $g = 9.81\text{ m/s}^2$ *(also verify with $g = 9.8\text{ m/s}^2$)*.
+Using the Principle of Conservation of Mechanical Energy, calculate the velocity $v_2$ of the collar as it reaches **Position 2** after sliding vertically downward a distance of $h = 6\text{ m}$. Take $g = 9.81\text{ m/s}^2$ *(also verify with $g = 9.80\text{ m/s}^2$)*.
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_collar_spring_rod.png"
-  caption="2 kg collar sliding down a smooth vertical guide rod from Position 1 to Position 2 (6 m vertical drop) while attached to a linear spring (l_0 = 4 m, k = 3 N/m, 8 m horizontal span), reaching v_2 = 9.36 m/s."
+  src="/images/physics/mod4/mod4_collar_spring_rod.svg"
+  caption="2 kg collar sliding down a smooth vertical guide rod from Position 1 to Position 2 (6 m vertical drop) while attached to a linear spring (l₀ = 4 m, k = 3 N/m, 8 m horizontal span), reaching v₂ = 9.37 m/s."
   slide="Mod 4 · Slide 14"
-  max-width="420px"
+  maxWidth="640px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -233,14 +233,12 @@ Since the guide rod is frictionless and the spring is elastic, only conservative
 $$E_1 = E_2$$
 $$24 = v_2^2 - 63.72$$
 $$v_2^2 = 24 + 63.72 = 87.72$$
-$$v_2 = \sqrt{87.72} = 9.366\text{ m/s} \approx 9.36\text{ m/s}$$
+$$v_2 = \sqrt{87.72} = 9.366\text{ m/s} \approx \mathbf{9.37\text{ m/s}}$$
 
-*Verification with $g = 9.8\text{ m/s}^2$:*
-
-$$24 = v_2^2 - 117.6 + 54 \implies v_2^2 = 24 + 63.6 = 87.6 \implies v_2 = \sqrt{87.6} = 9.359\text{ m/s} \approx 9.36\text{ m/s}$$
+*(Verification with $g = 9.80\text{ m/s}^2$: $24 = v_2^2 - 117.6 + 54 \implies v_2^2 = 87.6 \implies v_2 = \sqrt{87.6} = 9.359\text{ m/s} \approx 9.36\text{ m/s}$.)*
 
 #### Conclusion:
-The collar reaches Position 2 with a downward speed of **$9.36\text{ m/s}$**.
+The collar reaches Position 2 with a downward speed of **$9.37\text{ m/s}$** (at $g = 9.81\text{ m/s}^2$).
 :::
 
 ---
@@ -248,30 +246,29 @@ The collar reaches Position 2 with a downward speed of **$9.36\text{ m/s}$**.
 ### Worked Problem 4.4: Dumbwaiter and Counterweight Hoisting System
 *(From PSG IAS Lecture Slide 17 & Official Important Questions Q12)*
 
-A dumbwaiter $D$ of weight $W_D = 600\text{ N}$ is hoisted by a motor $M$. A counterweight $C$ of weight $W_C = 800\text{ N}$ is suspended by a cable wrapped around a movable pulley. 
-The dumbwaiter travels vertically upward at a constant instantaneous velocity of $v_D = 8\text{ m/s}$.
+A dumbwaiter $D$ of weight $W_D = 600\text{ N}$ is hoisted by a motor $M$. A counterweight $C$ of weight $W_C = 800\text{ N}$ is suspended by a cable wrapped around a movable pulley.
+At the instant considered, the dumbwaiter travels vertically upward at an instantaneous velocity of $v_D = 8\text{ m/s}$.
 Determine the power delivered by motor $M$ (in Watts and Horsepower):
 1. When the system moves with **uniform velocity** ($a_D = 0$).
 2. When the dumbwaiter has an **upward acceleration** of $a_D = 2.5\text{ m/s}^2$.
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_dumbwaiter_motor.png"
-  caption="Dumbwaiter D (600 N) and Counterweight C (800 N) hoisted by electric motor M, complete with Fig. 1 Free-Body Diagrams for uniform motion and Figs. 2–3 Free-Body and Kinetic Diagrams for accelerated motion."
+  src="/images/physics/mod4/mod4_dumbwaiter_motor.svg"
+  caption="Dumbwaiter D (600 N) and Counterweight C (800 N) hoisted by electric motor M: (a) system schematic, (b) uniform-motion kinematics & FBDs, and (c–d) Free-Body and Kinetic Diagrams (FBD = KD) for accelerated motion."
   slide="Mod 4 · Slide 17"
-  max-width="460px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Step-by-Step Solution
 
 #### Step 1: Kinematic Cable Constraint
-Let $y_D$ be the upward displacement coordinate of dumbwaiter $D$, and $y_C$ be the downward displacement coordinate of counterweight $C$.
-From the pulley arrangement, the counterweight is suspended by two cable segments:
-$$y_D + 2 y_C = L_{total}$$
+Measure **both** position coordinates $y_D$ (dumbwaiter $D$) and $y_C$ (counterweight $C$) **downward** from the fixed overhead ceiling datum. Because the counterweight hangs on a movable pulley supported by two vertical cable segments, the total constant cable length satisfies:
+$$y_D + 2 y_C = L_{\text{total}}$$
 Differentiating once and twice with respect to time:
-$$v_D = 2 v_C \iff v_C = \frac{v_D}{2}$$
-$$a_D = 2 a_C \iff a_C = \frac{a_D}{2}$$
-When the dumbwaiter ascends at $v_D = 8\text{ m/s}$, the counterweight descends at:
-$$v_C = \frac{8}{2} = 4\text{ m/s}$$
+$$v_D + 2 v_C = 0 \implies v_D = -2 v_C \iff v_C = -\frac{v_D}{2}$$
+$$a_D + 2 a_C = 0 \implies a_D = -2 a_C \iff a_C = -\frac{a_D}{2}$$
+The negative sign confirms that $D$ and $C$ always move in **opposite vertical senses**, with magnitudes $|v_D| = 2|v_C|$ and $|a_D| = 2|a_C|$. Thus, when dumbwaiter $D$ ascends at $8\text{ m/s}\uparrow$ ($v_D = -8\text{ m/s}$ in the downward datum), counterweight $C$ descends at:
+$$v_C = +4\text{ m/s} \quad (4\text{ m/s}\downarrow)$$
 
 ---
 
@@ -286,15 +283,15 @@ $$v_C = \frac{8}{2} = 4\text{ m/s}$$
 3. **Power Delivered by Motor:**
    The motor cable runs directly to dumbwaiter $D$, so the pulling speed is $v_D = 8\text{ m/s}$:
    $$P = F \cdot v_D = (200\text{ N})(8\text{ m/s}) = 1600\text{ W} = 1.60\text{ kW}$$
-   In horsepower ($1\text{ hp} = 746\text{ W}$):
-   $$P = \frac{1600}{746} = 2.145\text{ hp} \approx 2.14\text{ hp}$$
+   In horsepower ($1\text{ hp} \approx 746\text{ W}$):
+   $$P = \frac{1600}{746} = 2.1448\text{ hp} \approx \mathbf{2.14\text{ hp}}$$
 
 ---
 
 #### Step 3: Part (b) — Accelerated Motion ($a_D = 2.5\text{ m/s}^2 \uparrow$)
 1. **Kinematics:**
    $$a_D = 2.5\text{ m/s}^2 \uparrow \implies a_C = \frac{2.5}{2} = 1.25\text{ m/s}^2 \downarrow$$
-2. **Masses:**
+2. **Masses ($g = 9.81\text{ m/s}^2$):**
    $$m_C = \frac{W_C}{g} = \frac{800}{9.81} = 81.55\text{ kg}$$
    $$m_D = \frac{W_D}{g} = \frac{600}{9.81} = 61.16\text{ kg}$$
 3. **Kinetics of Counterweight $C$ (Taking downward positive):**
@@ -303,13 +300,14 @@ $$v_C = \frac{8}{2} = 4\text{ m/s}$$
    $$2T = 800 - 101.94 = 698.06\text{ N} \implies T = 349.03\text{ N}$$
 4. **Kinetics of Dumbwaiter $D$ (Taking upward positive):**
    $$\sum F_y = F + T - W_D = m_D a_D$$
-   $$F + 349.03 - 600 = (61.16)(2.5) = 152.90\text{ N}$$
-   $$F = 600 - 349.03 + 152.90 = 403.87\text{ N}$$
+   $$F + 349.03 - 600 = (61.16)(2.5) = 152.91\text{ N}$$
+   $$F = 600 - 349.03 + 152.91 = 403.88\text{ N}$$
 5. **Instantaneous Power at $v_D = 8\text{ m/s}$:**
-   $$P = F \cdot v_D = (403.87\text{ N})(8\text{ m/s}) = 3231.0\text{ W} = 3.23\text{ kW}$$
-   In horsepower ($1\text{ hp} = 746\text{ W}$):
-   $$P = \frac{3231.0}{746} = 4.331\text{ hp} \approx 4.33\text{ hp}$$
-   *(Verification using lecture slide $g = 9.8\text{ m/s}^2$: $T = 348.98\text{ N}$, $F = 404.08\text{ N}$, $P = 3232.64\text{ W} = 4.333\text{ hp} \approx 4.33\text{ hp}$).*
+   *(Using exact unrounded $F = 403.874\text{ N}$):*
+   $$P = F \cdot v_D = (403.874\text{ N})(8\text{ m/s}) = \mathbf{3231.0\text{ W}} = 3.23\text{ kW}$$
+   In horsepower ($1\text{ hp} \approx 746\text{ W}$):
+   $$P = \frac{3231.0}{746} = 4.331\text{ hp} \approx \mathbf{4.33\text{ hp}}$$
+   *(Verification using $g = 9.80\text{ m/s}^2$: $T = 348.98\text{ N}$, $F = 404.08\text{ N}$, $P = 3232.7\text{ W} \approx 4.33\text{ hp}$.)*
 
 #### Performance Comparison:
 Accelerating the load at $2.5\text{ m/s}^2$ more than **doubles** the required motor power from $2.14\text{ hp}$ to $4.33\text{ hp}$, demonstrating the critical influence of inertial loads in hoist motor sizing.
@@ -319,7 +317,7 @@ Accelerating the load at $2.5\text{ m/s}^2$ more than **doubles** the required m
 
 ## 6. Interactive Laboratory Simulation
 
-Visualize the real-time exchange between Kinetic Energy ($T$), Gravitational Potential Energy ($V_g$), Elastic Potential Energy ($V_e$), and non-conservative Thermal Dissipation ($E_{th}$) in the simulator below:
+Visualize the real-time exchange between Kinetic Energy ($T$), Gravitational Potential Energy ($V_g$), Elastic Potential Energy ($V_e$), and non-conservative Thermal Dissipation ($E_{\text{th}}$) in the simulator below:
 
 <EnergyCollarAndDumbwaiterSim />
 
@@ -332,5 +330,5 @@ Confirm your comprehension of Section 4.2 before testing your skills on the Modu
 - [x] Define Gravitational Potential Energy ($V_g = mgy$) and Elastic Potential Energy ($V_e = \frac{1}{2}kx^2$).
 - [x] Formulate the Principle of Conservation of Mechanical Energy ($T_1 + V_1 = T_2 + V_2$).
 - [x] Compute instantaneous mechanical power using the vector dot product $P = \mathbf{F}\cdot\mathbf{v}$.
-- [x] Evaluate mechanical efficiency $\eta = P_{out}/P_{in}$ and determine power losses.
+- [x] Evaluate mechanical efficiency $\eta = P_{\text{out}}/P_{\text{in}}$ and determine power losses.
 - [x] Solve coupled hoist problems with accelerating counterweights.

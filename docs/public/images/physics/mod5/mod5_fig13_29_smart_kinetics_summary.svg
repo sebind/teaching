@@ -1,0 +1,148 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 820" width="1100" height="820" role="img" aria-label="Fig. 13.29: S-M-A-R-T Kinetics Problem-Solving Matrix comparing Newton's Second Law, Work-Energy, and Impulse-Momentum">
+  <defs>
+    <marker id="arr-ink" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-green" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-red" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/>
+    </marker>
+  </defs>
+  <rect width="1100" height="820" fill="#ffffff"/>
+  <rect x="396" y="26" width="308" height="48" rx="12" fill="#1e293b"/>
+  <text x="550.0" y="57" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="0.03em" fill="#ffffff">Kinetics Principles</text>
+  <line x1="550.00" y1="74.00" x2="273.46" y2="115.48" stroke="#1a73e8" stroke-width="2.2" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <line x1="550.00" y1="74.00" x2="595.37" y2="113.70" stroke="#0f9d58" stroke-width="2.2" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="550.00" y1="74.00" x2="922.52" y2="115.61" stroke="#dc2626" stroke-width="2.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <rect x="24" y="118" width="76" height="156" rx="12" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.6"/>
+  <text x="62.0" y="198.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#1a73e8">S</text>
+  <text x="62.0" y="218.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Strategy</text>
+  <rect x="24" y="304" width="76" height="146" rx="12" fill="#dcfce7" stroke="#0f9d58" stroke-width="1.6"/>
+  <text x="62.0" y="379.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#0f9d58">M</text>
+  <text x="62.0" y="399.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Modeling</text>
+  <rect x="24" y="480" width="76" height="168" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.6"/>
+  <text x="62.0" y="566.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#dc2626">A</text>
+  <text x="62.0" y="586.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Analysis</text>
+  <rect x="24" y="678" width="76" height="114" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.6"/>
+  <text x="62.0" y="737.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="22" font-weight="800" fill="#7c3aed">R&amp;T</text>
+  <text x="62.0" y="757.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">Reflect</text>
+  <line x1="270.00" y1="274.00" x2="270.00" y2="298.50" stroke="#1a73e8" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <line x1="270.00" y1="450.00" x2="270.00" y2="474.50" stroke="#1a73e8" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <line x1="270.00" y1="648.00" x2="270.00" y2="672.50" stroke="#1a73e8" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <rect x="116" y="118" width="308" height="156" rx="12" fill="#ffffff" stroke="#1a73e8" stroke-width="1.6"/>
+  <path d="M 128 118 L 412 118 Q 424 118 424 130 L 424 152 L 116 152 L 116 130 Q 116 118 128 118 Z" fill="#1a73e8"/>
+  <text x="270.0" y="141" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Newton's Second Law</text>
+  <text x="130" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Use when:</text>
+  <circle cx="136" cy="191" r="2.6" fill="#1a73e8"/>
+  <text x="146" y="195" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Relating forces and accelerations</text>
+  <circle cx="136" cy="212" r="2.6" fill="#1a73e8"/>
+  <text x="146" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Finding velocity or distance traveled</text>
+  <text x="146" y="237" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">(by integrating a(t), a(v), or a(s))</text>
+  <circle cx="136" cy="253" r="2.6" fill="#1a73e8"/>
+  <text x="146" y="257" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Finding instantaneous normal reactions</text>
+  <rect x="116" y="304" width="308" height="146" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="116" y="316" width="4" height="122" rx="2" fill="#1a73e8"/>
+  <circle cx="136" cy="328" r="2.6" fill="#1a73e8"/>
+  <text x="146" y="332" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Define your particle or system</text>
+  <circle cx="136" cy="350" r="2.6" fill="#1a73e8"/>
+  <text x="146" y="354" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Draw Free-Body Diagram (FBD) &amp;</text>
+  <text x="146" y="376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Kinetic Diagram (ma)</text>
+  <circle cx="136" cy="393" r="2.6" fill="#1a73e8"/>
+  <text x="146" y="397" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Define your coordinate system</text>
+  <text x="146" y="419" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">(x–y, n–t, or r–θ)</text>
+  <rect x="116" y="480" width="308" height="168" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="130" y="494" width="280" height="42" rx="9" fill="#e8f0fe" stroke="#1a73e8" stroke-width="1.2"/>
+  <text x="270.00" y="522.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#1a73e8"><tspan font-weight="700" font-style="normal">ΣF</tspan><tspan> = </tspan><tspan font-style="italic">m</tspan><tspan font-weight="700" font-style="normal">a</tspan></text>
+  <text x="132" y="562" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Are there enough equations to solve for</text>
+  <text x="132" y="582" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">the unknowns? If not, obtain more from</text>
+  <text x="132" y="602" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">additional systems, kinematics, or</text>
+  <text x="132" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">geometric constraints in the problem.</text>
+  <rect x="116" y="678" width="308" height="114" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="116" y="690" width="4" height="90" rx="2" fill="#7c3aed"/>
+  <text x="132" y="706" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Does your answer seem reasonable?</text>
+  <text x="132" y="726" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Are vector directions consistent? Have you</text>
+  <text x="132" y="746" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">included all normal, tangential, radial,</text>
+  <text x="132" y="766" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">and transverse accelerations?</text>
+  <line x1="598.00" y1="274.00" x2="598.00" y2="298.50" stroke="#0f9d58" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="598.00" y1="450.00" x2="598.00" y2="474.50" stroke="#0f9d58" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="598.00" y1="648.00" x2="598.00" y2="672.50" stroke="#0f9d58" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <rect x="444" y="118" width="308" height="156" rx="12" fill="#ffffff" stroke="#0f9d58" stroke-width="1.6"/>
+  <path d="M 456 118 L 740 118 Q 752 118 752 130 L 752 152 L 444 152 L 444 130 Q 444 118 456 118 Z" fill="#0f9d58"/>
+  <text x="598.0" y="141" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Work–Energy</text>
+  <text x="458" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Use when:</text>
+  <circle cx="464" cy="191" r="2.6" fill="#0f9d58"/>
+  <text x="474" y="195" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Relating velocities, displacements,</text>
+  <text x="474" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">and active forces</text>
+  <circle cx="464" cy="232" r="2.6" fill="#0f9d58"/>
+  <text x="474" y="236" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Two positions &amp; speeds are involved</text>
+  <circle cx="464" cy="253" r="2.6" fill="#0f9d58"/>
+  <text x="474" y="257" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Given position force F = F(x) or springs</text>
+  <rect x="444" y="304" width="308" height="146" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="444" y="316" width="4" height="122" rx="2" fill="#0f9d58"/>
+  <circle cx="464" cy="328" r="2.6" fill="#0f9d58"/>
+  <text x="474" y="332" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Define your particle or system</text>
+  <circle cx="464" cy="350" r="2.6" fill="#0f9d58"/>
+  <text x="474" y="354" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Draw FBD to identify all active &amp;</text>
+  <text x="474" y="376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">non-conservative forces</text>
+  <circle cx="464" cy="393" r="2.6" fill="#0f9d58"/>
+  <text x="474" y="397" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Sketch positions 1 &amp; 2 with datum</text>
+  <circle cx="464" cy="415" r="2.6" fill="#0f9d58"/>
+  <text x="474" y="419" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Define your coordinate system</text>
+  <rect x="444" y="480" width="308" height="168" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="458" y="494" width="280" height="42" rx="9" fill="#dcfce7" stroke="#0f9d58" stroke-width="1.2"/>
+  <text x="598.00" y="522.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#0f9d58"><tspan font-style="italic">T</tspan><tspan font-style="normal" font-weight="400" dy="4.5" font-size="72%">1</tspan><tspan dy="-4.5"> + </tspan><tspan font-style="italic">V</tspan><tspan font-style="normal" font-weight="400" dy="4.5" font-size="72%">1</tspan><tspan dy="-4.5"> + </tspan><tspan font-style="italic">U</tspan><tspan font-style="normal" dy="-6.5" dx="1" font-size="64%">NC</tspan><tspan font-style="normal" dy="11.5" dx="-17" font-size="64%">1→2</tspan><tspan dy="-5" dx="4"> = </tspan><tspan font-style="italic">T</tspan><tspan font-style="normal" font-weight="400" dy="4.5" font-size="72%">2</tspan><tspan dy="-4.5"> + </tspan><tspan font-style="italic">V</tspan><tspan font-style="normal" font-weight="400" dy="4.5" font-size="72%">2</tspan></text>
+  <text x="460" y="562" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Are there enough equations? Usually</text>
+  <text x="460" y="582" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">only one scalar equation exists per</text>
+  <text x="460" y="602" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">system; add kinematics, another principle,</text>
+  <text x="460" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">or constraint relations as needed.</text>
+  <rect x="444" y="678" width="308" height="114" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="444" y="690" width="4" height="90" rx="2" fill="#7c3aed"/>
+  <text x="460" y="706" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Does your answer seem reasonable?</text>
+  <text x="460" y="726" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Did the system gain or lose kinetic</text>
+  <text x="460" y="746" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">energy? Did you account for every</text>
+  <text x="460" y="766" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">non-conservative work term?</text>
+  <line x1="926.00" y1="274.00" x2="926.00" y2="298.50" stroke="#dc2626" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <line x1="926.00" y1="450.00" x2="926.00" y2="474.50" stroke="#dc2626" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <line x1="926.00" y1="648.00" x2="926.00" y2="672.50" stroke="#dc2626" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <rect x="772" y="118" width="308" height="156" rx="12" fill="#ffffff" stroke="#dc2626" stroke-width="1.6"/>
+  <path d="M 784 118 L 1068 118 Q 1080 118 1080 130 L 1080 152 L 772 152 L 772 130 Q 772 118 784 118 Z" fill="#dc2626"/>
+  <text x="926.0" y="141" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#ffffff">Impulse–Momentum</text>
+  <text x="786" y="174" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Use when:</text>
+  <circle cx="792" cy="191" r="2.6" fill="#dc2626"/>
+  <text x="802" y="195" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">An impact or impulsive force occurs</text>
+  <circle cx="792" cy="212" r="2.6" fill="#dc2626"/>
+  <text x="802" y="216" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Relating forces, velocities, and time Δt</text>
+  <circle cx="792" cy="233" r="2.6" fill="#dc2626"/>
+  <text x="802" y="237" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Given time-varying force F = F(t)</text>
+  <circle cx="792" cy="254" r="2.6" fill="#dc2626"/>
+  <text x="802" y="258" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Conserving system linear momentum</text>
+  <rect x="772" y="304" width="308" height="146" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="772" y="316" width="4" height="122" rx="2" fill="#dc2626"/>
+  <circle cx="792" cy="328" r="2.6" fill="#dc2626"/>
+  <text x="802" y="332" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Define your particle or system</text>
+  <circle cx="792" cy="350" r="2.6" fill="#dc2626"/>
+  <text x="802" y="354" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Draw 3-state Impulse–Momentum</text>
+  <text x="802" y="376" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.8" fill="#475569">Diagram (mv₁ + Imp₁→₂ = mv₂)</text>
+  <circle cx="792" cy="393" r="2.6" fill="#dc2626"/>
+  <text x="802" y="397" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Retain unknown constrained reactions</text>
+  <circle cx="792" cy="415" r="2.6" fill="#dc2626"/>
+  <text x="802" y="419" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Define your coordinate system</text>
+  <rect x="772" y="480" width="308" height="168" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="786" y="494" width="280" height="42" rx="9" fill="#fee2e2" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="926.00" y="522.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#dc2626"><tspan font-style="italic">m</tspan><tspan dx="0.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="normal" dy="4.5" font-size="72%">1</tspan><tspan dy="-4.5"> + </tspan><tspan font-weight="700">Imp</tspan><tspan font-style="normal" font-weight="400" dy="4.5" font-size="72%">1→2</tspan><tspan dy="-4.5"> = </tspan><tspan font-style="italic">m</tspan><tspan dx="0.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="normal" dy="4.5" font-size="72%">2</tspan></text>
+  <text x="788" y="562" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Are there enough equations? Additional</text>
+  <text x="788" y="582" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">equations come from kinematics, the</text>
+  <text x="788" y="602" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">coefficient of restitution (e), isolated</text>
+  <text x="788" y="622" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">subsystems, or constraint directions.</text>
+  <rect x="772" y="678" width="308" height="114" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="772" y="690" width="4" height="90" rx="2" fill="#7c3aed"/>
+  <text x="788" y="706" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Does your answer seem reasonable?</text>
+  <text x="788" y="726" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">Remember: mechanical energy is always</text>
+  <text x="788" y="746" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">lost in an impact unless the collision is</text>
+  <text x="788" y="766" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.2" fill="#1e293b">perfectly elastic (e = 1).</text>
+</svg>

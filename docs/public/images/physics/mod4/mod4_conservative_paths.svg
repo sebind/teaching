@@ -1,0 +1,195 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 460" width="1040" height="460" role="img" aria-label="Conservative force field showing (a) path independence between A1 and A2 and (b) zero work around a closed path">
+  <defs>
+    <!-- Crisp tapered arrowheads (shaft never protrudes past tip) -->
+    <marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-slate" markerWidth="9" markerHeight="7" refX="7.8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.7 L8.5,3.5 L0,6.3 L2.0,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-slate-start" markerWidth="9" markerHeight="7" refX="1.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8.5,0.7 L0,3.5 L8.5,6.3 L6.5,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-red-sm" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-sky" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-green" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-amber-start" markerWidth="10" markerHeight="8" refX="1.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,0.8 L0,4 L9.5,7.2 L7.3,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-violet" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#7c3aed"/>
+    </marker>
+
+    <!-- Diagonal Hatching for fixed ground/walls -->
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="hatch-warm" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f8fafc"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#cbd5e1" stroke-width="1.8"/>
+    </pattern>
+
+    <!-- Metallic Steel Gradients -->
+    <linearGradient id="steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="28%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="85%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="steel-v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="rod-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="32%" stop-color="#eff6ff"/>
+      <stop offset="68%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="collar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="30%" stop-color="#6ee7b7"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="wood-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="car-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="glass-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="55%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="45%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+    <radialGradient id="sphere-cyan" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="38%" stop-color="#38bdf8"/>
+      <stop offset="85%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="pulley-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="coral-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1040" height="460" fill="#ffffff"/>
+  <!-- Panel (a): Path Independence -->
+  <rect x="24" y="20" width="484" height="420" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="42" y="34" width="212" height="28" rx="14" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="148" y="52.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e40af">(a) Path Independence</text>
+
+    <!-- 3D Coordinate Axes -->
+    <line x1="132" y1="318" x2="422" y2="318" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <line x1="132" y1="318" x2="132" y2="73" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <line x1="132" y1="318" x2="58" y2="392" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <circle cx="132" cy="318" r="3.8" fill="#1e293b"/>
+    <text x="112" y="322" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">O</text>
+    <text x="414" y="340" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">x</text>
+    <text x="112" y="83" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">y</text>
+    <text x="50" y="410" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">z</text>
+
+  <!-- Path 2 (dashed orange/amber curve) -->
+  <path d="M188,282 C245,264 344,284 366,222 C382,176 342,144 328,96" fill="none" stroke="#d97706" stroke-width="2.4" stroke-dasharray="7,5"/>
+  <!-- Small direction chevron on Path 2 -->
+  <path d="M359,233 L366,222 L372,235" fill="none" stroke="#d97706" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="380" y="226" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#b45309">Path 2</text>
+
+  <!-- Path 1 (solid blue curve passing through A) -->
+  <path d="M188,282 C192,240 218,220 248,200 C286,174 324,148 328,96" fill="none" stroke="#1a73e8" stroke-width="2.8"/>
+  <!-- Small direction chevron on Path 1 -->
+  <path d="M294,160 L306,151 L304,166" fill="none" stroke="#1a73e8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="172" y="204" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1d4ed8">Path 1</text>
+
+  <!-- Force Vector F at A(248,200) -->
+  <line x1="248" y1="200" x2="278" y2="116" stroke="#dc2626" stroke-width="4" marker-end="url(#arr-red)"/>
+  <text x="255" y="128" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#dc2626">F</text>
+
+  <!-- Points A1, A, A2 -->
+  <circle cx="188" cy="282" r="7.5" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.4"/>
+  <text x="200" y="302" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1e293b">A<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">(</tspan>x<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">, </tspan>y<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">, </tspan>z<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">)</tspan></text>
+
+  <circle cx="248" cy="200" r="7.5" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.4"/>
+  <text x="260" y="218" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">A<tspan font-style="normal">(</tspan>x<tspan font-style="normal">, </tspan>y<tspan font-style="normal">, </tspan>z<tspan font-style="normal">)</tspan></text>
+
+  <circle cx="328" cy="96" r="7.5" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.4"/>
+  <text x="342" y="102" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1e293b">A<tspan dy="4" font-size="72%" font-style="normal">2</tspan><tspan dy="-4" font-style="normal">(</tspan>x<tspan dy="4" font-size="72%" font-style="normal">2</tspan><tspan dy="-4" font-style="normal">, </tspan>y<tspan dy="4" font-size="72%" font-style="normal">2</tspan><tspan dy="-4" font-style="normal">, </tspan>z<tspan dy="4" font-size="72%" font-style="normal">2</tspan><tspan dy="-4" font-style="normal">)</tspan></text>
+
+  <!-- Formula pill (a) -->
+  <rect x="136" y="382" width="286" height="42" rx="10" fill="#ffffff" stroke="#bfdbfe" stroke-width="1.4"/>
+  <text x="279" y="408" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" fill="#1e293b">
+    <tspan font-style="italic" font-weight="700" fill="#1d4ed8">U</tspan><tspan dy="4" font-size="70%" fill="#1d4ed8">1→2</tspan><tspan dy="-4"> = </tspan><tspan font-style="italic" font-weight="700">V</tspan><tspan dy="4" font-size="70%">1</tspan><tspan dy="-4"> − </tspan><tspan font-style="italic" font-weight="700">V</tspan><tspan dy="4" font-size="70%">2</tspan><tspan dy="-4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">  (path-independent)</tspan>
+  </text>
+
+  <!-- Panel (b): Closed Path -->
+  <rect x="532" y="20" width="484" height="420" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="550" y="34" width="188" height="28" rx="14" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="644" y="52.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#065f46">(b) Closed Path</text>
+
+    <!-- 3D Coordinate Axes -->
+    <line x1="640" y1="318" x2="930" y2="318" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <line x1="640" y1="318" x2="640" y2="73" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <line x1="640" y1="318" x2="566" y2="392" stroke="#334155" stroke-width="1.8" marker-end="url(#arr-ink)"/>
+    <circle cx="640" cy="318" r="3.8" fill="#1e293b"/>
+    <text x="620" y="322" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">O</text>
+    <text x="922" y="340" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">x</text>
+    <text x="620" y="83" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">y</text>
+    <text x="558" y="410" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">z</text>
+
+  <!-- Closed Loop through A1(724, 272) and A(764, 184) -->
+  <path d="M724,272 C704,228 724,192 764,184 C802,176 810,124 838,100 C876,68 920,108 898,154 C878,196 878,248 842,268 C804,288 774,234 724,272 Z"
+        fill="#eff6ff" fill-opacity="0.38" stroke="#1a73e8" stroke-width="2.6"/>
+  <!-- Direction chevrons along closed loop -->
+  <path d="M845,89 L858,86 L851,99" fill="none" stroke="#1a73e8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M852,256 L840,268 L855,269" fill="none" stroke="#1a73e8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Force Vector F at A(764, 184) -->
+  <line x1="764" y1="184" x2="796" y2="96" stroke="#dc2626" stroke-width="4" marker-end="url(#arr-red)"/>
+  <text x="772" y="108" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#dc2626">F</text>
+
+  <!-- Points A1 and A -->
+  <circle cx="724" cy="272" r="7.5" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.4"/>
+  <text x="724" y="300" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1e293b">A<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">(</tspan>x<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">, </tspan>y<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">, </tspan>z<tspan dy="4" font-size="72%" font-style="normal">1</tspan><tspan dy="-4" font-style="normal">)</tspan></text>
+
+  <circle cx="764" cy="184" r="7.5" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.4"/>
+  <text x="778" y="205" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4">A<tspan font-style="normal">(</tspan>x<tspan font-style="normal">, </tspan>y<tspan font-style="normal">, </tspan>z<tspan font-style="normal">)</tspan></text>
+
+  <!-- Formula pill (b) -->
+  <rect x="650" y="382" width="278" height="42" rx="10" fill="#ffffff" stroke="#a7f3d0" stroke-width="1.4"/>
+  <text x="789" y="409" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1e293b">
+    <tspan font-size="22" fill="#065f46">∮</tspan> <tspan font-weight="700" fill="#dc2626">F</tspan> · <tspan font-style="italic">d</tspan><tspan font-weight="700" fill="#1a73e8">r</tspan> = <tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="18">0</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" fill="#64748b">  (closed loop)</tspan>
+  </text>
+</svg>

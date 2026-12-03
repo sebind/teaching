@@ -54,8 +54,8 @@ $$m(v_z)_1 + \sum \int_{t_1}^{t_2} F_z\,dt = m(v_z)_2$$
 
 #### 2. Why Weight is Neglected (and Why Unknown Support Reactions Are Retained)
 During an automobile collision lasting $\Delta t = 0.05\text{ s}$, a vehicle of mass $m = 1500\text{ kg}$ experiences:
-- Weight force: $W = mg = 1500 \times 9.81 = 14,715\text{ N} \implies \text{Imp}_g = W\,\Delta t = 735.8\text{ N}\cdot\text{s}$.
-- Crash impact force: Decelerating from $20\text{ m/s}$ to $0$ in $0.05\text{ s}$ requires $\text{Imp}_{\text{crash}} = m\Delta v = 30,000\text{ N}\cdot\text{s}$, corresponding to $F_{\text{crash}} = 600\text{ kN}$ (**$41\times$ greater** than weight!).
+- Weight force: $W = mg = 1500 \times 9.81 = 14{,}715\text{ N} \implies \text{Imp}_g = W\,\Delta t = 735.8\text{ N}\cdot\text{s}$.
+- Crash impact force: Decelerating from $20\text{ m/s}$ to $0$ in $0.05\text{ s}$ requires $\text{Imp}_{\text{crash}} = m\Delta v = 30{,}000\text{ N}\cdot\text{s}$, corresponding to $F_{\text{crash}} = 600\text{ kN}$ (**$41\times$ greater** than weight!).
 
 Hence, bounded forces like weight are safely treated as non-impulsive during brief impacts. By contrast, **unknown support reactions** (e.g., a batter's hands on an off-sweet-spot bat hit, pin joints, or floor rollers preventing vertical motion) may develop huge impulsive magnitudes and **must be retained** as $\mathbf{R}_{\text{avg}}\Delta t$ unless proved negligible.
 :::
@@ -195,7 +195,7 @@ Solve this $2 \times 2$ linear system for $(v'_A)_n$ and $(v'_B)_n$.
 
 #### Step 5: Reconstruct Final Velocity Vectors
 For each sphere:
-$$v' = \sqrt{(v'_n)^2 + (v'_t)^2}, \quad \theta' = \tan^{-1}\left(\frac{v'_t}{|v'_n|}\right)$$
+$$v' = \sqrt{(v'_n)^2 + (v'_t)^2}, \quad \theta' = \tan^{-1}\left(\frac{|v'_t|}{|v'_n|}\right)$$
 :::
 
 ---
@@ -280,12 +280,12 @@ $$\text{Imp}_n = m(v'_n - v_n) = 0.5 [5.091 - (-8.485)] = +6.79\text{ N}\cdot\te
 ::: details Click to view Step-by-Step Solution
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.png"
+  src="/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.svg"
   alt="System impulse-momentum diagram for constrained impact between block A and ball B showing vertical external floor impulse"
-  caption="Fig. 13.26: System impulse–momentum diagram for constrained wedge-block A + ball B, showing the vertical external floor impulse F_ext Δt."
+  caption="Fig. 13.26: System impulse–momentum diagram for constrained wedge-block A + ball B, showing the vertical external floor impulse Fext Δt."
   slide="Sec. 13.4B · Fig. 13.26 (p. 887)"
   badge="📖 Textbook Figure"
-  maxWidth="680px"
+  maxWidth="840px"
 />
 
 #### 1. Role of the External Floor Impulse $\mathbf{F}_{\text{ext}}\Delta t$
@@ -321,16 +321,16 @@ Combining this with unconstrained sphere $B$'s ratio $e = \frac{(v'_B)_n - u_n}{
 ::: details Click to view Step-by-Step Solution
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.png"
+  src="/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.svg"
   alt="Four-stage analysis (a)-(d) of an impact between two pendulum bobs combining Energy and Momentum"
   caption="Fig. 13.28: Partitioning a two-pendulum collision into smooth energy-conserving swings (a, d), an impulsive collision interval (b–c), and an instantaneous normal force balance for cord tension."
   slide="Sec. 13.4C · Fig. 13.28 (p. 889)"
   badge="📖 Textbook Figure"
-  maxWidth="700px"
+  maxWidth="840px"
 />
 
 #### 1. Why Energy Conservation Fails Across the Impact ($t_2 \to t_3$)
-During the smooth swings *before* impact ($A_1 \to A_2$) and *after* impact ($B_3 \to B_4$), cord tension is perpendicular to velocity ($dU_T = 0$) and gravity is conservative, so mechanical energy is conserved on each swing separately. However, **across the collision interval ($t_2 \to t_3$)** where $e = 0.60 < 1$, internal inelastic deformation dissipates $\Delta T = \frac{1}{2}\mu_{\text{red}}(1 - e^2)v_A^2 > 0$ into heat and vibration. Applying $m_A g h_A = m_B g h_B$ across the collision would violate the First/Second Laws of Thermodynamics!
+During the smooth swings *before* impact ($A_1 \to A_2$) and *after* impact ($B_3 \to B_4$), cord tension is perpendicular to velocity ($dU_T = 0$) and gravity is conservative, so mechanical energy is conserved on each swing separately. However, **across the collision interval ($t_2 \to t_3$)** where $e = 0.60 < 1$, internal inelastic deformation dissipates $\Delta T = \frac{1}{2}\mu_{\text{red}}(1 - e^2)v_A^2 > 0$ into heat and vibration. Applying $m_A g h_A = m_B g h_B$ across the collision ignores irreversible mechanical energy dissipation into heat during inelastic deformation!
 
 ---
 
@@ -368,134 +368,134 @@ const questions = [
   {
     question: "What are the standard SI units of Linear Impulse, and why are they dimensionally identical to Linear Momentum?",
     options: [
-      "Joules (J), because impulse equals kinetic energy",
-      "Newton-seconds (N·s) = (kg·m/s²)·s = kg·m/s",
-      "Watts (W), because impulse is time rate of work",
-      "Newtons per meter (N/m)"
+      "Joules (J) = N·m = kg·m²/s², matching work and kinetic energy",
+      "Watts (W) = J/s = kg·m²/s³, matching the time rate of work",
+      "Newton-seconds (N·s) = (kg·m/s²)·s = kg·m/s, matching mv",
+      "Newtons per meter (N/m) = kg/s², matching linear spring stiffness"
     ],
-    answer: 1,
+    answer: 2,
     explanation: "Linear impulse is ∫ F dt, having SI units of N·s = (kg·m/s²)·s = kg·m/s, matching linear momentum mv identically."
   },
   {
     question: "Why can the weight of a colliding body be safely neglected during a millisecond impact analysis, whereas an unknown bearing or floor support reaction CANNOT be automatically neglected?",
     options: [
-      "Because gravity turns off during collisions while bearings become magnetic",
-      "Because bounded weight produces negligible impulse (W·Δt ≈ 0), whereas constrained support reactions can spike to huge impulsive magnitudes (R_avg·Δt ≠ 0)",
-      "Because support reactions always perform positive mechanical work",
-      "Because potential energy is conserved across every plastic impact"
+      "Bounded weight yields W·Δt ≈ 0, whereas constrained supports can spike to large impulsive reactions Ravg·Δt ≠ 0",
+      "Weight acts only vertically downward, whereas support reactions always perform positive mechanical work",
+      "Gravitational acceleration drops near zero during brief shocks while bearing friction dominates contact",
+      "Potential energy remains conserved across impacts while constraint forces always double system momentum"
     ],
-    answer: 1,
-    explanation: "Known bounded forces like weight W and moderate springs satisfy F·Δt -> 0 as Δt -> 0, whereas kinematically constrained supports generate large impulsive reactions to enforce geometric constraints."
+    answer: 0,
+    explanation: "Known bounded forces like weight W and moderate springs satisfy F·Δt → 0 as Δt → 0, whereas kinematically constrained supports generate large impulsive reactions to enforce geometric constraints."
   },
   {
     question: "Why does the sum of internal action–reaction IMPULSES always vanish for any system of particles, even when the sum of internal WORK does NOT vanish?",
     options: [
-      "Because internal forces are always zero",
-      "Because f_ij = -f_ji acts over the exact same time interval dt for both particles, whereas their spatial displacements dr_i and dr_j can differ during deformation or sliding",
-      "Because momentum is a scalar while work is a vector",
-      "Because internal work only vanishes when e = 0"
+      "Internal contact forces remain identically zero throughout every elastic and inelastic collision",
+      "Linear momentum is a conserved scalar quantity, whereas mechanical work is a path-dependent vector",
+      "Internal mechanical work cancels exclusively during perfectly plastic impacts where e = 0",
+      "Equal-opposite forces fᵢⱼ = −fⱼᵢ act over identical dt, whereas spatial displacements drᵢ and drⱼ can differ"
     ],
-    answer: 1,
-    explanation: "Time flows identically for both interacting particles, so ∫ f_ij dt + ∫ f_ji dt = 0 unconditionally. Displacements during deformation differ, allowing internal work to dissipate kinetic energy."
+    answer: 3,
+    explanation: "Time flows identically for both interacting particles, so ∫ fᵢⱼ dt + ∫ fⱼᵢ dt = 0 unconditionally. Displacements during deformation or sliding differ, allowing internal work to dissipate kinetic energy."
   },
   {
-    question: "Two boats A (mass m_A) and B (mass m_B) are initially at rest on calm water when a person in boat B pulls on a rope attached to boat A. Neglecting water drag, their speeds v'_A and v'_B satisfy:",
+    question: "Two boats A (mass mA) and B (mass mB) are initially at rest on calm water when a person in boat A pulls on a rope attached to boat B. Neglecting water drag, their speeds v′A and v′B satisfy:",
     options: [
-      "v'_A / v'_B = m_A / m_B",
-      "v'_A / v'_B = m_B / m_A (inversely proportional to their masses)",
-      "v'_A = v'_B regardless of mass",
-      "Boat B remains stationary because the person pulling is in boat B"
+      "v′A / v′B = mA / mB (directly proportional to their masses)",
+      "v′A / v′B = mB / mA (inversely proportional to their masses)",
+      "v′A = v′B regardless of the mass ratio between the boats",
+      "v′A = 0 because the person pulling the rope sits inside boat A"
     ],
     answer: 1,
-    explanation: "The rope tension is internal to the two-boat system and initial total momentum is zero: 0 = m_A v'_A - m_B v'_B, giving v'_A / v'_B = m_B / m_A."
+    explanation: "The rope tension is internal to the two-boat system and initial total momentum is zero: 0 = mA v′A − mB v′B, giving v′A / v′B = mB / mA while the center of mass G stays fixed."
   },
   {
-    question: "The total linear momentum of a multi-particle system is conserved if and only if:",
+    question: "The total linear momentum of a multi-particle system is conserved over a time interval if and only if:",
     options: [
-      "Mechanical kinetic energy is conserved",
-      "The vector sum of all external impulses acting on the system over the interval is zero",
-      "All internal forces are zero",
-      "The coefficient of restitution equals 1"
+      "The vector sum of all external impulses acting on the system vanishes (ΣImp(ext) = 0)",
+      "The total mechanical kinetic energy of the system remains strictly unchanged (T₁ = T₂)",
+      "All internal interaction forces between particles in the system vanish identically",
+      "Every collision within the system is perfectly elastic with coefficient of restitution e = 1"
     ],
-    answer: 1,
-    explanation: "Internal impulses always cancel in pairs; therefore ∑ mv_1 = ∑ mv_2 holds whenever the resultant external impulse ∑ Imp_ext = 0."
+    answer: 0,
+    explanation: "Internal impulses always cancel in pairs; therefore Σmv₁ = Σmv₂ holds whenever the resultant external impulse ΣImp(ext) = 0."
   },
   {
     question: "How is Poisson's Coefficient of Restitution e defined, and what kinematic relation does it yield along the line of impact?",
     options: [
-      "e = (∫ P dt)/(∫ R dt) = (vA - vB)/(v'B - v'A)",
-      "e = (∫ R dt)/(∫ P dt) = (v'B - v'A)/(vA - vB) = Relative separation speed / Relative approach speed",
-      "e = T2 / T1",
-      "e = mB / mA"
-    ],
-    answer: 1,
-    explanation: "Poisson defined e as the ratio of restitution impulse ∫ R dt to deformation impulse ∫ P dt, which reduces algebraically to (v'B - v'A)/(vA - vB)."
-  },
-  {
-    question: "A tennis ball is dropped from rest at height h_0 onto a rigid horizontal floor and rebounds to a first peak height h_1. What is the coefficient of restitution e?",
-    options: [
-      "e = h_1 / h_0",
-      "e = √(h_1 / h_0)",
-      "e = (h_1 / h_0)²",
-      "e = 1 - (h_1 / h_0)"
-    ],
-    answer: 1,
-    explanation: "Since v_impact = √(2gh_0) and v_rebound = √(2gh_1), e = v_rebound / v_impact = √(h_1 / h_0), so the n-th bounce height is h_n = e^(2n) h_0."
-  },
-  {
-    question: "In a perfectly plastic collision (e = 0) between two moving objects:",
-    options: [
-      "Total kinetic energy is conserved",
-      "The bodies rebound with equal and opposite velocities",
-      "There is no period of restitution (∫ R dt = 0); the bodies stay together with a common final velocity",
-      "Linear momentum is destroyed"
+      "e = (∫ P dt)/(∫ R dt) = (vA − vB)/(v′B − v′A)",
+      "e = T₂ / T₁ = (v′B − v′A)² / (vA − vB)²",
+      "e = (∫ R dt)/(∫ P dt) = (v′B − v′A)/(vA − vB)",
+      "e = (mA v′A)/(mB v′B) = (v′A + v′B)/(vA + vB)"
     ],
     answer: 2,
-    explanation: "For e = 0, restitution impulse vanishes; the bodies remain coupled at common velocity u and dissipate the maximum possible relative kinetic energy."
+    explanation: "Poisson defined e as the ratio of restitution impulse ∫ R dt to deformation impulse ∫ P dt, which reduces algebraically to (v′B − v′A)/(vA − vB) (relative separation speed over relative approach speed)."
+  },
+  {
+    question: "A tennis ball is dropped from rest at height h₀ onto a rigid horizontal floor and rebounds to a first peak height h₁. What is the coefficient of restitution e?",
+    options: [
+      "e = h₁ / h₀",
+      "e = (h₁ / h₀)²",
+      "e = 1 − (h₁ / h₀)",
+      "e = √(h₁ / h₀)"
+    ],
+    answer: 3,
+    explanation: "Since the impact speed is √(2gh₀) and the rebound speed is √(2gh₁), e = √(2gh₁)/√(2gh₀) = √(h₁ / h₀), so the n-th bounce height decays as hₙ = e²ⁿ h₀."
+  },
+  {
+    question: "In a perfectly plastic central collision (e = 0) between two moving particles:",
+    options: [
+      "Total kinetic energy is conserved and deformation fully recovers",
+      "Restitution impulse vanishes (∫ R dt = 0) and both particles move together at common velocity u",
+      "Both particles rebound in opposite directions with identical final speeds",
+      "Total linear momentum is completely dissipated into thermal energy"
+    ],
+    answer: 1,
+    explanation: "For e = 0, there is no period of restitution (∫ R dt = 0); the bodies remain coupled at common velocity u and dissipate the maximum possible relative kinetic energy."
   },
   {
     question: "In an unconstrained oblique central impact between two smooth spheres, what happens to their velocity components tangent to the contact plane (t-axis)?",
     options: [
-      "They reverse direction",
-      "They drop to zero",
-      "They remain unchanged for each sphere individually: (v'A)t = (vA)t and (v'B)t = (vB)t",
-      "They scale by factor e"
+      "Each sphere's tangential component reverses sign upon contact",
+      "Both tangential velocity components drop identically to zero",
+      "Each sphere's tangential component scales down by the factor e",
+      "Each sphere's tangential component stays unchanged: (v′A)ₜ = (vA)ₜ and (v′B)ₜ = (vB)ₜ"
     ],
-    answer: 2,
-    explanation: "Smooth spheres exert zero friction along the tangent plane (F_t = 0), so zero tangential impulse acts on either sphere."
+    answer: 3,
+    explanation: "Smooth spheres exert zero friction along the tangent plane (Fₜ = 0), so zero tangential impulse acts on either sphere individually."
   },
   {
-    question: "A ball bounces off a smooth fixed floor with coefficient of restitution e < 1. If the incoming angle measured from the surface normal is θ, the rebound angle θ' from the normal satisfies:",
+    question: "A ball bounces off a smooth fixed floor with coefficient of restitution e < 1. If the incoming angle measured from the surface normal is θ, the rebound angle θ′ from the normal satisfies:",
     options: [
-      "tan θ' = e · tan θ",
-      "tan θ' = (tan θ) / e, so θ' > θ",
-      "θ' = θ",
-      "sin θ' = e · sin θ"
+      "tan θ′ = (tan θ) / e, so θ′ > θ",
+      "tan θ′ = e · tan θ, so θ′ < θ",
+      "θ′ = θ regardless of the value of e",
+      "sin θ′ = e · sin θ, so θ′ < θ"
     ],
-    answer: 1,
-    explanation: "Since v't = vt and v'n = e·vn, tan θ' = v't / v'n = (tan θ)/e. Because e < 1, θ' > θ (the ball rebounds flatter along the surface)."
+    answer: 0,
+    explanation: "Taking +n outward from the floor, v′ₜ = vₜ and v′ₙ = −e·vₙ (magnitude |v′ₙ| = e|vₙ|), so tan θ′ = |v′ₜ| / |v′ₙ| = (tan θ)/e. Because e < 1, θ′ > θ (the ball rebounds flatter along the surface)."
   },
   {
     question: "An unconstrained smooth sphere B strikes the inclined face of a wedge-block A that is constrained to roll on a smooth horizontal floor. Along which axis is the total linear momentum of the combined system (A + B) conserved?",
     options: [
-      "Along the inclined normal line of impact (n-axis)",
-      "Along the inclined tangent plane (t-axis)",
-      "Strictly along the horizontal x-axis, because the floor exerts an impulsive vertical external reaction F_ext·Δt on block A",
-      "Total momentum is conserved in every direction"
+      "Strictly along the inclined normal line of impact (n-axis)",
+      "Strictly along the inclined tangent plane of contact (t-axis)",
+      "Strictly along the horizontal x-axis, perpendicular to the vertical floor impulse Fext·Δt",
+      "Equally along both the horizontal x-axis and vertical y-axis"
     ],
     answer: 2,
-    explanation: "The horizontal rollers exert a vertical external impulse F_ext·Δt on block A, which has components along both n and t, leaving only the horizontal x-direction free of external impulse."
+    explanation: "The horizontal rollers exert a vertical external impulse Fext·Δt on block A, which has components along both n and t, leaving only the horizontal x-direction free of external impulse."
   },
   {
-    question: "In a two-pendulum impact problem (bob A swings down, strikes stationary bob B with e < 1, and bob B swings upward), which combination of principles must be used to find bob B's peak cord tension immediately after impact and its maximum swing angle?",
+    question: "In a two-pendulum impact problem (bob A swings down, strikes stationary bob B with e < 1, and bob B swings upward), which combination of principles determines bob B's peak cord tension immediately after impact and its maximum swing angle?",
     options: [
-      "Conservation of Energy across the entire motion from A's release to B's peak",
-      "Conservation of Energy on each swing separately, Momentum + Restitution across the impact, and Newton's Second Law (ΣF_n = m v²/l) for peak cord tension",
-      "Impulse–Momentum alone for all stages including cord tension",
-      "Work–Energy across the collision and ΣF_t = 0 for cord tension"
+      "Conservation of Mechanical Energy continuously from A's release to B's peak height",
+      "Energy Conservation on each swing separately, Momentum + Restitution across impact, and ΣFₙ = m v²/l for cord tension",
+      "Impulse–Momentum across both swings and impact, paired with ΣFₜ = 0 for cord tension",
+      "Work–Energy across the collision interval, paired with Conservation of Momentum for B's rise"
     ],
     answer: 1,
-    explanation: "Inelastic impact (e < 1) dissipates energy across the collision, requiring Momentum + Restitution there; Energy Conservation governs the smooth pre/post-impact swings, and ΣF_n = m v²/l exposes the zero-work normal cord tension."
+    explanation: "Inelastic impact (e < 1) dissipates energy across the collision, requiring Momentum + Restitution there; Energy Conservation governs the smooth pre/post-impact swings, and ΣFₙ = m v²/l exposes the zero-work normal cord tension."
   }
 ];
 </script>

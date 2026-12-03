@@ -31,22 +31,22 @@ Bearings support rotating machine shafts while constraining their motion:
 Consider an axle (or shaft) of radius $r$ carrying a transverse load $\mathbf{W}$ and fitted loosely inside a fixed cylindrical journal bearing.
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_journal_bearing.png"
-  caption="Journal bearing and axle friction: as the shaft rotates and climbs the bearing wall, the bearing reaction R acts tangent to the Circle of Friction of radius r_f = r sin φ_k ≈ r μ_k."
+  src="/images/physics/mod3/mod3_journal_bearing.svg"
+  caption="Journal bearing and axle friction under clockwise driving couple M: (a) shaft climbs the right-hand wall to contact point B with bearing reaction R tangent to the Circle of Friction (radius r sin φₖ ≈ r μₖ); (b) equivalent force–couple at center O."
   slide="Mod 3 · Slide 31"
-  max-width="520px"
+  maxWidth="840px"
 />
 
 ### 2.1 The Phenomenon of Axle "Climb"
 1. **At Rest:** When no driving torque is applied, the axle sits symmetrically at the lowest point of the bearing ($B_0$). The normal reaction from the bearing acts vertically upward along the line of centers.
-2. **Impending CCW Rotation:** When a counter-clockwise driving torque is applied, the axle attempts to roll counter-clockwise. The contact point **climbs up the right-hand wall** of the bearing to a new equilibrium point $B$.
+2. **Impending & Steady Clockwise (CW) Rotation:** When a **clockwise** driving couple $M$ is applied, the shaft attempts to roll up the **right-hand wall** of the bearing until slipping begins at equilibrium contact point $B$.
 3. **Equilibrium at Contact Point $B$:**
-   At point $B$, the bearing exerts two forces on the axle:
-   - A normal reaction force $\mathbf{N}$ pointing inward toward the center $O$.
-   - A tangential friction force $\mathbf{F} = \mu_s \mathbf{N}$ (or $\mu_k \mathbf{N}$) directed downwards along the tangent, opposing the upward slipping of the axle surface.
+   At point $B$, the bearing exerts two mutually perpendicular contact forces on the shaft:
+   - A normal reaction force $\mathbf{N}$ pointing radially inward (up-and-left) toward the shaft center $O$.
+   - A tangential friction force $\mathbf{F}$ of magnitude $F = \mu_s N$ (at impending slip, or $F = \mu_k N$ during steady rotation) directed **up-and-right** tangent to the bearing wall, opposing the downward-left slipping of the rotating shaft rim so that $\mathbf{N} + \mathbf{F} = \mathbf{R}$ is vertically upward.
 4. **The Contact Resultant $\mathbf{R}$:**
-   The vector sum $\mathbf{R} = \mathbf{N} + \mathbf{F}$ makes an angle $\phi_s$ (the angle of static friction) with the normal radius vector $OB$:
-   $$\tan\phi_s = \frac{F_m}{N} = \mu_s$$
+   The vector sum $\mathbf{R} = \mathbf{N} + \mathbf{F}$ is strictly vertical (balancing downward load $\mathbf{W}$) and makes an angle $\phi_s$ (or $\phi_k$ during steady rotation) with the normal radius vector $OB$:
+   $$\tan\phi_s = \frac{F_m}{N} = \mu_s, \qquad \tan\phi_k = \frac{F_k}{N} = \mu_k$$
 
 ---
 
@@ -86,14 +86,14 @@ Where $R = W$ under pure transverse load.
 
 A pulley of nominal diameter $4\text{ in.}$ (radius $R_p = 2\text{ in.}$) is mounted on a fixed shaft of diameter $2\text{ in.}$ (shaft radius $r = 1\text{ in.}$). The coefficient of static friction between the pulley bore and the shaft is $\mu_s = 0.20$. A load of $W = 500\text{ lb}$ hangs vertically from a rope on one side of the pulley.
 Determine:
-1. The vertical force $P_{raise}$ applied to the rope on the other side required to **raise** the load.
-2. The vertical force $P_{hold}$ required to **hold** the load (preventing it from dropping).
+1. The vertical force $P_{\text{raise}}$ applied to the rope on the other side required to **raise** the load.
+2. The vertical force $P_{\text{hold}}$ required to **hold** the load (preventing it from dropping).
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_pulley_axle_problem.png"
-  caption="4-in. diameter pulley rotating on a 2-in. fixed shaft (μ_s = 0.20, r_f = 0.20 in.) supporting W = 500 lb: (Top) raising the load shifts contact to B with R offset right (arms 2.20 in. and 1.80 in.); (Bottom) holding the load shifts contact to C with R offset left (arms 1.80 in. and 2.20 in.)."
+  src="/images/physics/mod3/mod3_pulley_axle_problem.svg"
+  caption="4-in. diameter pulley rotating on a 2-in. fixed shaft (μₛ = 0.20, friction circle radius 0.20 in.) supporting W = 500 lb: (a) raising the load shifts contact right to B (arms 2.20 in. and 1.80 in.); (b) holding the load shifts contact left to C (arms 1.80 in. and 2.20 in.)."
   slide="Mod 3 · Slide 37"
-  max-width="340px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -105,7 +105,7 @@ Determine:
   $$r_f \approx r \mu_s = (1.0\text{ in.})(0.20) = 0.20\text{ in.}$$
   *(Exact check: $\phi_s = \tan^{-1}(0.20) = 11.31^\circ \implies r_f = 1.0 \times \sin(11.31^\circ) = 0.1961\text{ in.} \approx 0.20\text{ in.}$)*
 
-#### Step 2: Part (a) — Force $P_{raise}$ Required to Raise the Load
+#### Step 2: Part (a) — Force $P_{\text{raise}}$ Required to Raise the Load
 - To raise the load $W = 500\text{ lb}$ (hanging on the left), force $P$ pulls downward on the right.
 - Impending rotation of the pulley is **clockwise**.
 - The pulley bore climbs slightly to contact point $B$ on the upper-right of the fixed shaft so that the upward shaft reaction $\mathbf{R}$ opposes clockwise rotation. Its line of action passes **to the right** of center $O$, tangent to the circle of friction ($r_f = 0.20\text{ in.}$).
@@ -116,14 +116,14 @@ Determine:
     $$d_P = R_p - r_f = 2.0 - 0.20 = 1.80\text{ in.}$$
 
 Taking moments about the line of action of resultant reaction $\mathbf{R}$ (eliminating unknown $R$):
-$$\sum M_R = 0 \implies P_{raise} \cdot d_P = W \cdot d_W$$
-$$P_{raise} \cdot (1.80) = (500) \cdot (2.20)$$
-$$P_{raise} \cdot (1.80) = 1100$$
-$$P_{raise} = \frac{1100}{1.80} = 611.11\text{ lb} \approx 611\text{ lb}$$
+$$\sum M_R = 0 \implies P_{\text{raise}} \cdot d_P = W \cdot d_W$$
+$$P_{\text{raise}} \cdot (1.80) = (500) \cdot (2.20)$$
+$$P_{\text{raise}} \cdot (1.80) = 1100$$
+$$P_{\text{raise}} = \frac{1100}{1.80} = 611.11\text{ lb} \approx 611\text{ lb}$$
 
 ---
 
-#### Step 3: Part (b) — Force $P_{hold}$ Required to Hold the Load
+#### Step 3: Part (b) — Force $P_{\text{hold}}$ Required to Hold the Load
 - When the load is on the verge of dropping on the left, impending rotation is **counter-clockwise**.
 - Friction now acts in the opposite direction (contact shifts to point $C$), aiding the holding effort $P$!
 - The line of action of reaction $\mathbf{R}$ shifts to the **left** of center $O$, tangent to the left side of the circle of friction.
@@ -134,15 +134,15 @@ $$P_{raise} = \frac{1100}{1.80} = 611.11\text{ lb} \approx 611\text{ lb}$$
     $$d_P = R_p + r_f = 2.0 + 0.20 = 2.20\text{ in.}$$
 
 Taking moments about the line of action of $\mathbf{R}$:
-$$\sum M_R = 0 \implies P_{hold} \cdot d_P = W \cdot d_W$$
-$$P_{hold} \cdot (2.20) = (500) \cdot (1.80)$$
-$$P_{hold} \cdot (2.20) = 900$$
-$$P_{hold} = \frac{900}{2.20} = 409.09\text{ lb} \approx 409\text{ lb}$$
+$$\sum M_R = 0 \implies P_{\text{hold}} \cdot d_P = W \cdot d_W$$
+$$P_{\text{hold}} \cdot (2.20) = (500) \cdot (1.80)$$
+$$P_{\text{hold}} \cdot (2.20) = 900$$
+$$P_{\text{hold}} = \frac{900}{2.20} = 409.09\text{ lb} \approx 409\text{ lb}$$
 
 #### Comparison:
 - Ideal frictionless pulley: $P = W = 500\text{ lb}$.
-- Raising with axle friction: $P_{raise} = 611\text{ lb}$ ($+22\%$ penalty).
-- Holding with axle friction: $P_{hold} = 409\text{ lb}$ (friction supports $91\text{ lb}$ of the load).
+- Raising with axle friction: $P_{\text{raise}} = 611\text{ lb}$ ($+22\%$ penalty).
+- Holding with axle friction: $P_{\text{hold}} = 409\text{ lb}$ (friction supports $91\text{ lb}$ of the load).
 :::
 
 ---
@@ -193,7 +193,7 @@ The effective friction radius of a solid disk under uniform pressure is located 
 ### 3.3 Multi-Plate Disk Clutches
 In an automotive multi-plate clutch, torque is transmitted across $n$ pairs of contacting friction surfaces pressed together by an axial spring force $P$:
 
-$$T_{clutch} = n \cdot M = \frac{2}{3} n\,\mu_k P \frac{R_2^3 - R_1^3}{R_2^2 - R_1^2}$$
+$$T_{\text{clutch}} = n \cdot M = \frac{2}{3} n\,\mu_k P \frac{R_2^3 - R_1^3}{R_2^2 - R_1^2}$$
 
 Where $n$ is the total number of friction contact interfaces ($n = n_1 + n_2 - 1$ where $n_1, n_2$ are the numbers of driving and driven plates).
 
@@ -209,10 +209,10 @@ $$\sum F_x = 0 \implies P = 0$$
 Why, then, does every real vehicle coast to a halt unless engine power or pedaling is continuously supplied?
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_rolling_resistance.png"
-  caption="Wheel rolling resistance caused by ground surface deformation: resultant reaction R acts at forward offset b (coefficient of rolling resistance), requiring horizontal pull P ≈ W b / r."
+  src="/images/physics/mod3/mod3_rolling_resistance.svg"
+  caption="Wheel rolling resistance caused by ground surface deformation: resultant reaction R acts at forward contact point B (offset b, angle α to vertical), requiring horizontal tractive pull P ≈ W b / r."
   slide="Mod 3 · Slide 35"
-  max-width="320px"
+  maxWidth="620px"
 />
 
 ### 4.2 The Physical Mechanism: Ground Deformation & Hysteresis
@@ -227,17 +227,17 @@ Real materials are never perfectly rigid:
 ### 4.3 Mathematical Derivation of Rolling Resistance
 
 Consider a wheel of radius $r$ carrying weight $W$, towed forward at constant speed by a horizontal tractive force $P$:
-- The resultant ground reaction $\mathbf{R}$ acts at point $B$, located a horizontal distance $b$ ahead of the wheel centerline.
+- The resultant ground reaction $\mathbf{R}$ acts at point $B$, located a horizontal distance $b$ ahead of the wheel centerline. Let $\alpha$ be the angle between radius $OB$ and the vertical ($\sin\alpha = b/r$), so the vertical moment arm of $P$ about $B$ is $r\cos\alpha$.
 - Taking moments about point $B$ (the instantaneous point of ground support):
 
 $$\sum M_B = 0 \implies P \cdot (r \cos\alpha) - W \cdot b = 0$$
 
-For small deformations ($\cos\alpha \approx 1$):
+For small deformations ($\alpha \ll 1 \implies \cos\alpha \approx 1$):
 
 $$P \cdot r = W \cdot b \iff P = W \frac{b}{r}$$
 
 ::: warning Critical Distinction: Units of Coefficient $b$
-Unlike the dimensionless Coulomb friction coefficients $\mu_s$ and $\mu_k$, the **coefficient of rolling resistance $b$ is a length** (measured in millimeters or meters)!
+Unlike the dimensionless Coulomb friction coefficients $\mu_s$ and $\mu_k$, the **coefficient of rolling resistance $b$ is a length** (measured in meters $\text{m}$ as the base SI unit, or commonly quoted in millimeters $\text{mm}$)!
 - Typical values for $b$:
   - Steel railroad car wheel on steel rail: $b \approx 0.5\text{ mm} = 0.0005\text{ m}$
   - Car tire on smooth asphalt / concrete: $b \approx 1.2\text{ to }1.5\text{ mm}$
@@ -250,10 +250,10 @@ Unlike the dimensionless Coulomb friction coefficients $\mu_s$ and $\mu_k$, the 
 ## 5. Comparative Master Table
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_rotation_summary.png"
-  caption="Managing Rotation — Comparative overview of rotational friction mechanisms: Journal Bearings (M ≈ W r μ), Thrust Bearings & Disk Clutches, and Rolling Resistance (P = W b / r)."
+  src="/images/physics/mod3/mod3_rotation_summary.svg"
+  caption="Managing Rotation — Comparative overview of rotational friction mechanisms: Journal Bearings (M ≈ W r μₖ), Thrust Bearings & Disk Clutches, and Rolling Resistance (P = W b / r)."
   slide="Mod 3 · Slide 36"
-  max-width="760px"
+  maxWidth="860px"
 />
 
 | Mechanism | Physical Origin | Governing Formula | Key Parameters |
@@ -287,11 +287,11 @@ Only $58.86\text{ N}$ of force is needed to roll a $1.6$-ton vehicle on smooth c
 
 #### Part 2: Mechanical Power at $100\text{ km/h}$
 - Convert velocity to SI units:
-  $$v = 100\text{ km/h} = \frac{100}{3.6} = 27.78\text{ m/s}$$
-- Power required:
-  $$P_{power} = P \cdot v = (58.86\text{ N})(27.78\text{ m/s}) = 1635.1\text{ W} \approx 1.64\text{ kW}$$
+  $$v = 100\text{ km/h} = \frac{100}{3.6}\text{ m/s} \approx 27.78\text{ m/s}$$
+- Mechanical power $P_{\text{power}}$ required (distinct from tractive force $P$):
+  $$P_{\text{power}} = P \cdot v = (58.86\text{ N})\left(\frac{100}{3.6}\text{ m/s}\right) = 1635.0\text{ W} \approx 1.64\text{ kW}$$
 - In horsepower:
-  $$P_{power} = \frac{1635.1}{746} = 2.19\text{ hp}$$
+  $$P_{\text{power}} = \frac{1635.0}{746} = 2.19\text{ hp}$$
 
 At high highway speeds, aerodynamic air drag dominates total power consumption, but at low city speeds, rolling resistance constitutes the primary tractive load.
 :::

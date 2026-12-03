@@ -1,0 +1,157 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 620" width="1040" height="620" role="img" aria-label="Four-panel 2x2 Hodograph construction showing curved path velocities, velocity-space change, tangent acceleration on hodograph, and concave-inward acceleration on physical path">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="1040" height="620" fill="#ffffff"/>
+<rect x="24" y="22" width="484" height="278" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="44.0" y="50.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="start">(a) Velocities Along Curved Path</text>
+<line x1="110" y1="248" x2="110" y2="78" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="110" y1="248" x2="310" y2="248" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="110" y1="248" x2="58" y2="288" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="96.0" y="90.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">y</text>
+<text x="314.0" y="265.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x</text>
+<text x="48.0" y="292.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">z</text>
+<text x="96.0" y="254.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">O</text>
+<path d="M 162,230 Q 226,186 246,100" fill="none" stroke="#1a73e8" stroke-width="2.2"/>
+<line x1="194" y1="206" x2="276.0" y2="138.0" stroke="#0f9d58" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<line x1="234" y1="156" x2="274.3" y2="63.8" stroke="#0f9d58" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<circle cx="194" cy="206" r="5.5" fill="url(#sphere-blue)" stroke="#1a73e8" stroke-width="1.3"/>
+<circle cx="234" cy="156" r="5.5" fill="url(#sphere-blue)" stroke="#1a73e8" stroke-width="1.3"/>
+<text x="178.0" y="210.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P</text>
+<text x="210.0" y="154.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P′</text>
+<text x="284.0" y="144.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start">v</text>
+<text x="284.3" y="73.8" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start">v′</text>
+<text x="332.0" y="144.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#475569" text-anchor="start">Instantaneous</text>
+<text x="332.0" y="164.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#1e293b" text-anchor="start">velocities v and v′</text>
+<text x="332.0" y="184.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">are tangent to the</text>
+<text x="332.0" y="204.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">3D trajectory.</text>
+<circle cx="110" cy="248" r="4.2" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+<rect x="532" y="22" width="484" height="278" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="552.0" y="50.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="start">(b) Velocity Change Δv in Velocity Space</text>
+<line x1="618" y1="248" x2="618" y2="78" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="618" y1="248" x2="818" y2="248" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="618" y1="248" x2="566" y2="288" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="604.0" y="90.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">y′</text>
+<text x="822.0" y="265.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x′</text>
+<text x="556.0" y="292.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">z′</text>
+<text x="604.0" y="254.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">O′</text>
+<path d="M 702.0,226.0 Q 704.0,162.0 656.0,102.0" fill="none" stroke="#475569" stroke-width="1.8"/>
+<line x1="618" y1="248" x2="696.0" y2="184.0" stroke="#0f9d58" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<line x1="618" y1="248" x2="672.0" y2="125.0" stroke="#0f9d58" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<line x1="700.0" y1="180.0" x2="677.0" y2="125.0" stroke="#dc2626" stroke-width="3.2" marker-end="url(#arr-red)"/>
+<circle cx="700.0" cy="180.0" r="5.5" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<circle cx="674.0" cy="120.0" r="5.5" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<text x="712.0" y="186.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">Q</text>
+<text x="686.0" y="122.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">Q′</text>
+<text x="671.0" y="228.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start">v</text>
+<text x="632.0" y="180.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start">v′</text>
+<text x="703.0" y="152.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#dc2626" text-anchor="start">Δv</text>
+<text x="818.0" y="136.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">Translate v and v′ to</text>
+<text x="818.0" y="156.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">common origin O′:</text>
+<text x="818.0" y="182.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#dc2626" text-anchor="start">Δv = v′ − v</text>
+<text x="818.0" y="204.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">connects tip Q to Q′.</text>
+<circle cx="618" cy="248" r="4.2" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+<rect x="24" y="322" width="484" height="278" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="44.0" y="350.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="start">(c) Hodograph &amp; Tangent Acceleration a</text>
+<line x1="110" y1="548" x2="110" y2="378" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="110" y1="548" x2="310" y2="548" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="110" y1="548" x2="58" y2="588" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="96.0" y="390.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">y′</text>
+<text x="314.0" y="565.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x′</text>
+<text x="48.0" y="592.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">z′</text>
+<text x="96.0" y="554.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">O′</text>
+<path d="M 194.0,526.0 Q 196.0,462.0 148.0,402.0" fill="none" stroke="#475569" stroke-width="2"/>
+<line x1="110" y1="548" x2="188.0" y2="484.0" stroke="#0f9d58" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<line x1="192.0" y1="480.0" x2="170.0" y2="398.0" stroke="#dc2626" stroke-width="3.6" marker-end="url(#arr-red)"/>
+<circle cx="192.0" cy="480.0" r="5.5" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<text x="204.0" y="486.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">Q</text>
+<text x="163.0" y="528.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start">v</text>
+<text x="182.0" y="412.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#dc2626" text-anchor="start">a = dv/dt</text>
+<line x1="195.0" y1="510.0" x2="228.0" y2="510.0" stroke="#475569" stroke-width="1.2"/>
+<text x="234.0" y="514.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1a73e8" text-anchor="start">Hodograph</text>
+<text x="310.0" y="428.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">As Δt → 0, Δv/Δt</text>
+<text x="310.0" y="448.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="start">becomes strictly</text>
+<text x="310.0" y="468.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#dc2626" text-anchor="start">tangent to the</text>
+<text x="310.0" y="488.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#dc2626" text-anchor="start">Hodograph at Q.</text>
+<circle cx="110" cy="548" r="4.2" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+<rect x="532" y="322" width="484" height="278" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="552.0" y="350.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="start">(d) Acceleration Points Concave Inward</text>
+<line x1="618" y1="548" x2="618" y2="378" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="618" y1="548" x2="818" y2="548" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="618" y1="548" x2="566" y2="588" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="604.0" y="390.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">y</text>
+<text x="822.0" y="565.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x</text>
+<text x="556.0" y="592.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">z</text>
+<text x="604.0" y="554.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">O</text>
+<path d="M 674,530 Q 742,484 760,400" fill="none" stroke="#475569" stroke-width="2"/>
+<line x1="618" y1="548" x2="702.0" y2="510.0" stroke="#1a73e8" stroke-width="3" marker-end="url(#arr-blue)"/>
+<line x1="708" y1="506" x2="790.0" y2="438.0" stroke="#0f9d58" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<line x1="708" y1="506" x2="686.0" y2="424.0" stroke="#dc2626" stroke-width="3.6" marker-end="url(#arr-red)"/>
+<circle cx="708" cy="506" r="5.8" fill="url(#sphere-blue)" stroke="#1a73e8" stroke-width="1.3"/>
+<text x="659.0" y="521.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#1a73e8" text-anchor="start">r</text>
+<text x="720.0" y="518.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P</text>
+<text x="798.0" y="444.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start">v</text>
+<text x="672.0" y="436.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#dc2626" text-anchor="start">a</text>
+<text x="766.0" y="410.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1a73e8" text-anchor="start">Path</text>
+<text x="818.0" y="430.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="start">On the physical path:</text>
+<text x="818.0" y="454.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#0f9d58" text-anchor="start">• v is tangent to path</text>
+<text x="818.0" y="476.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#dc2626" text-anchor="start">• a is NOT tangent —</text>
+<text x="828.0" y="496.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">it always points to</text>
+<text x="828.0" y="516.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="start">the concave inside!</text>
+<circle cx="618" cy="548" r="4.2" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+</svg>

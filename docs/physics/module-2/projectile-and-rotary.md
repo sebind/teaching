@@ -1,3 +1,8 @@
+---
+title: 2.3 Projectile, Rotary & Rolling Kinematics
+description: Parabolic ballistics, polar radial-transverse kinematics with Coriolis acceleration, non-commutativity of finite rotations, and pure rolling cycloid motion.
+---
+
 # 2.3 Projectile, Rotary & Rolling Kinematics
 
 In this chapter, we master the three classic forms of planar particle motion in engineering physics:
@@ -19,10 +24,10 @@ a_x = 0, \qquad a_y = -g = -9.81\text{ m/s}^2
 $$
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_projectile_parabola.png"
-  caption="Parabolic projectile trajectory decomposed into uniform horizontal velocity (vx)₀ and uniformly accelerated vertical motion vy under gravity."
+  src="/images/physics/mod2/mod2_projectile_parabola.svg"
+  caption="Parabolic projectile trajectory decomposed into uniform horizontal velocity (vₓ)₀ and uniformly accelerated vertical motion vᵧ under gravity."
   slide="Mod 2 Part 2 · Slide 20"
-  max-width="520px"
+  maxWidth="760px"
 />
 
 ### The Kinematic Decoupling Table
@@ -51,20 +56,20 @@ $$
 This equation is of the standard algebraic form $y = c_1 x - c_2 x^2$, which is the rigorous mathematical proof that **an unguided ballistic projectile traces a pure inverted parabola**.
 
 ### Key Ballistic Performance Formulas (Level Ground Launch)
-1. **Time to Reach Peak Elevation ($t_{peak}$):**
+1. **Time to Reach Peak Elevation ($t_{\text{peak}}$):**
    At the highest point, vertical velocity vanishes ($v_y = 0$):
    $$
-   0 = v_0 \sin\theta - g t_{peak} \implies t_{peak} = \frac{v_0 \sin\theta}{g}
+   0 = v_0 \sin\theta - g t_{\text{peak}} \implies t_{\text{peak}} = \frac{v_0 \sin\theta}{g}
    $$
 2. **Total Time of Flight ($T$):**
-   By parabolic symmetry, time to return to ground ($y = 0$) is double $t_{peak}$:
+   By parabolic symmetry, time to return to ground ($y = 0$) is double $t_{\text{peak}}$:
    $$
-   T = 2 t_{peak} = \frac{2v_0 \sin\theta}{g}
+   T = 2 t_{\text{peak}} = \frac{2v_0 \sin\theta}{g}
    $$
-3. **Maximum Elevation ($h_{max}$):**
-   Substitute $t_{peak}$ into $y(t)$:
+3. **Maximum Elevation ($h_{\text{max}}$):**
+   Substitute $t_{\text{peak}}$ into $y(t)$:
    $$
-   h_{max} = (v_0 \sin\theta)\left(\frac{v_0 \sin\theta}{g}\right) - \frac{1}{2}g\left(\frac{v_0 \sin\theta}{g}\right)^2 = \frac{v_0^2 \sin^2\theta}{2g}
+   h_{\text{max}} = (v_0 \sin\theta)\left(\frac{v_0 \sin\theta}{g}\right) - \frac{1}{2}g\left(\frac{v_0 \sin\theta}{g}\right)^2 = \frac{v_0^2 \sin^2\theta}{2g}
    $$
 4. **Horizontal Range ($R$):**
    Substitute flight time $T$ into horizontal position:
@@ -85,22 +90,22 @@ Since $v_0 \ne 0$:
 $$
 \cos 2\theta = 0 \implies 2\theta = 90^\circ \implies \theta = 45^\circ
 $$
-Second derivative check: $\frac{d^2R}{d\theta^2} = -\frac{4v_0^2}{g}\sin 2\theta < 0$, confirming a true mathematical maximum.
+Second derivative check evaluated at $\theta = 45^\circ$: $\left.\frac{d^2R}{d\theta^2}\right|_{\theta = 45^\circ} = -\frac{4v_0^2}{g}\sin 90^\circ = -\frac{4v_0^2}{g} < 0$, confirming a true mathematical maximum.
 :::
 
 ---
 
 ### Worked Problem: Artillery Cannon on a 150-m Ocean Cliff
 **Statement:** A coastal artillery gun positioned on a cliff $h_0 = 150\text{ m}$ above sea level fires a projectile with a muzzle velocity of $v_0 = 180\text{ m/s}$ at an elevation angle of $\theta = 30^\circ$ above the horizontal. Neglecting air drag and taking $g = 9.81\text{ m/s}^2$:
-1. Determine the maximum height $H_{max}$ reached by the shell above sea level.
-2. Determine the total time of flight $t_{impact}$ before the shell impacts the ocean surface.
-3. Determine the horizontal distance $x_{impact}$ from the base of the cliff to the splash point.
+1. Determine the maximum height $H_{\text{max}}$ reached by the shell above sea level.
+2. Determine the total time of flight $t_{\text{impact}}$ before the shell impacts the ocean surface.
+3. Determine the horizontal distance $x_{\text{impact}}$ from the base of the cliff to the splash point.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_cliff_projectile_150m.png"
+  src="/images/physics/mod2/mod2_cliff_projectile_150m.svg"
   caption="Worked Problem: Projectile launched at v₀ = 180 m/s and 30° from the edge of a 150 m cliff, decomposed into independent horizontal and vertical motions."
   slide="Mod 2 Part 2 · Slide 23"
-  max-width="540px"
+  maxWidth="760px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -119,7 +124,7 @@ h = \frac{v_{y0}^2}{2g} = \frac{(90.00\text{ m/s})^2}{2(9.81\text{ m/s}^2)} = \f
 $$
 Total elevation above sea level:
 $$
-H_{max} = h_0 + h = 150\text{ m} + 412.84\text{ m} \approx \mathbf{562.8\text{ m}} \approx \mathbf{563\text{ m}}
+H_{\text{max}} = h_0 + h = 150\text{ m} + 412.84\text{ m} \approx \mathbf{562.8\text{ m}} \approx \mathbf{563\text{ m}}
 $$
 
 #### 3. Total Time of Flight:
@@ -140,12 +145,12 @@ t = \frac{90.00 \pm \sqrt{11043}}{9.81} = \frac{90.00 \pm 105.086}{9.81}
 $$
 Taking the positive physical root:
 $$
-t_{impact} = \frac{90.00 + 105.086}{9.81} = \frac{195.086}{9.81} \approx \mathbf{19.886\text{ s}} \approx \mathbf{19.91\text{ s}}
+t_{\text{impact}} = \frac{90.00 + 105.086}{9.81} = \frac{195.086}{9.81} \approx \mathbf{19.886\text{ s}} \approx \mathbf{19.89\text{ s}}
 $$
 
 #### 4. Horizontal Impact Distance (Range):
 $$
-x_{impact} = v_{x0} \cdot t_{impact} = (155.88\text{ m/s})(19.886\text{ s}) \approx \mathbf{3099.8\text{ m}} \approx \mathbf{3100\text{ m}}
+x_{\text{impact}} = v_{x0} \cdot t_{\text{impact}} = (155.88\text{ m/s})(19.886\text{ s}) \approx \mathbf{3099.8\text{ m}} \approx \mathbf{3100\text{ m}}
 $$
 The artillery shell strikes the ocean **$3.10\text{ km}$** offshore after nearly $20\text{ seconds}$ of flight!
 :::
@@ -157,10 +162,10 @@ The artillery shell strikes the ocean **$3.10\text{ km}$** offshore after nearly
 When tracking particles that swing about a pivot, travel down rotating spiral chutes, or orbit celestial bodies, Cartesian coordinates $(x, y)$ become cumbersome. We adopt **Polar Coordinates** defined by radial distance $r$ and polar angle $\theta$.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_polar_vectors.png"
-  caption="Polar coordinate frame (r, θ) showing orthogonal rotating unit vectors: radial e_r (outward) and transverse e_θ (in the direction of increasing θ)."
+  src="/images/physics/mod2/mod2_polar_vectors.svg"
+  caption="Polar coordinate frame (r, θ) showing orthogonal rotating unit vectors: radial eᵣ (outward) and transverse eθ (in the direction of increasing θ)."
   slide="Mod 2 Part 2 · Slide 24"
-  max-width="400px"
+  maxWidth="620px"
 />
 
 ### Rotating Unit Vectors
@@ -220,7 +225,7 @@ $$
 v = r\dot{\theta} = r\omega
 $$
 $$
-a_r = -r\dot{\theta}^2 = -r\omega^2 = -\frac{v^2}{r} \quad (\text{Centripetal normal acceleration } a_n)
+a_r = -r\dot{\theta}^2 = -r\omega^2 = -\frac{v^2}{r} = -a_n \quad (\text{inward centripetal acceleration, opposite to outward } \mathbf{e}_r)
 $$
 $$
 a_\theta = r\ddot{\theta} = r\alpha = a_t \quad (\text{Tangential acceleration } a_t)
@@ -256,13 +261,13 @@ $$
 **Statement:** A boy flies a kite that is maintained at a constant vertical elevation of $h = 60\text{ m}$. The kite moves horizontally away from the boy at a steady speed of $v = 6\text{ km/h}$. At the instant when the released cord has a length of $r = 75\text{ m}$:
 1. Determine the rate $\dot{r}$ at which the cord is spooling out.
 2. Determine the angular velocity $\dot{\theta}$ of the cord.
-3. Determine the radial acceleration $\ddot{r}$ of the cord.
+3. Determine the cord-spooling acceleration $\ddot{r}$ (the second time derivative of released cord length).
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_kite_problem.png"
-  caption="Worked Problem: Boy flying a kite at a constant altitude of 60 m with 75 m of cord paid out (v = 6 km/h horizontal), modeled in radial-transverse (e_r, e_θ) coordinates."
+  src="/images/physics/mod2/mod2_kite_problem.svg"
+  caption="Worked Problem: Boy flying a kite at a constant altitude of 60 m with 75 m of cord paid out (v = 6 km/h horizontal), modeled in radial-transverse polar coordinates."
   slide="Mod 2 Part 2 · Slide 30"
-  max-width="620px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -382,7 +387,7 @@ $$
   The highest point on a rolling wheel travels forward at **twice the vehicle's speed**!
 
 ### The Cycloid Trajectory
-As the wheel rolls forward, any fixed point on the outer circumference traces a geometric curve called a **Cycloid**:
+As the wheel rolls forward at a constant angular velocity $\omega$ (so $\theta = \omega t$), any fixed point on the outer circumference traces a geometric curve called a **Cycloid**:
 $$
 x(t) = R(\omega t - \sin\omega t)
 $$

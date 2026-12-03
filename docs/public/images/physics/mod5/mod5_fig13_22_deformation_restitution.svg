@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 480" width="1000" height="480" role="img" aria-label="Fig. 13.22: Impulse-momentum diagrams for sphere A during the periods of deformation and restitution">
+  <defs>
+    <marker id="arr-red" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#dc2626"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1000" height="480" fill="#ffffff"/>
+  <rect x="28" y="28" width="944" height="200" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="500.00" y="210.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17.5" fill="#1e293b"><tspan font-weight="700">(a) Period of Deformation (</tspan><tspan font-style="italic">t</tspan><tspan dy="3.5" font-size="72%">0</tspan><tspan dy="-3.5"> → </tspan><tspan font-style="italic">t</tspan><tspan>*</tspan><tspan font-weight="700">)</tspan></text>
+  <circle cx="108.00" cy="128.00" r="42.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="96.24" cy="115.40" rx="9.24" ry="5.88" fill="#ffffff" opacity="0.38" transform="rotate(-30 96.24 115.40)"/>
+  <text x="108.00" y="152.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="110.00" y1="128.00" x2="237.00" y2="128.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="218.96" y="108.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="309.00" y1="128.00" x2="339.00" y2="128.00"/>
+    <line x1="324.00" y1="113.00" x2="324.00" y2="143.00"/>
+  </g>
+  <path d="M 467.18 153.75 A 42.00 42.00 0 1 1 467.18 102.25 L 467.18 153.75 Z" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <ellipse cx="423.92" cy="115.40" rx="8.40" ry="5.46" fill="#ffffff" opacity="0.35" transform="rotate(-28 423.92 115.40)"/>
+  <text x="430.00" y="152.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="467.2" y1="102.2" x2="467.2" y2="153.8" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="577.18" y1="128.00" x2="477.18" y2="128.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="526.30" y="106.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-size="122%">∫</tspan><tspan dx="3" font-weight="700">P</tspan><tspan dx="3" font-style="italic">dt</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="633.00" y1="121.50" x2="663.00" y2="121.50"/>
+    <line x1="633.00" y1="134.50" x2="663.00" y2="134.50"/>
+  </g>
+  <path d="M 791.18 153.75 A 42.00 42.00 0 1 1 791.18 102.25 L 791.18 153.75 Z" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <ellipse cx="747.92" cy="115.40" rx="8.40" ry="5.46" fill="#ffffff" opacity="0.35" transform="rotate(-28 747.92 115.40)"/>
+  <text x="755.00" y="152.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="760.00" y1="128.00" x2="845.00" y2="128.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="850.48" y="108.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">u</tspan></text>
+  <rect x="28" y="252" width="944" height="200" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="500.00" y="434.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17.5" fill="#1e293b"><tspan font-weight="700">(b) Period of Restitution (</tspan><tspan font-style="italic">t</tspan><tspan>* → </tspan><tspan font-style="italic">t</tspan><tspan font-style="italic" dy="3.5" font-size="72%">f</tspan><tspan dy="-3.5" font-weight="700">)</tspan></text>
+  <path d="M 141.18 377.75 A 42.00 42.00 0 1 1 141.18 326.25 L 141.18 377.75 Z" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <ellipse cx="97.92" cy="339.40" rx="8.40" ry="5.46" fill="#ffffff" opacity="0.35" transform="rotate(-28 97.92 339.40)"/>
+  <text x="105.00" y="376.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="110.00" y1="352.00" x2="195.00" y2="352.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="200.48" y="332.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">u</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="309.00" y1="352.00" x2="339.00" y2="352.00"/>
+    <line x1="324.00" y1="337.00" x2="324.00" y2="367.00"/>
+  </g>
+  <path d="M 467.18 377.75 A 42.00 42.00 0 1 1 467.18 326.25 L 467.18 377.75 Z" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <ellipse cx="423.92" cy="339.40" rx="8.40" ry="5.46" fill="#ffffff" opacity="0.35" transform="rotate(-28 423.92 339.40)"/>
+  <text x="430.00" y="376.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="467.2" y1="326.2" x2="467.2" y2="377.8" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="543.18" y1="352.00" x2="477.18" y2="352.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="508.62" y="330.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-size="122%">∫</tspan><tspan dx="3" font-weight="700">R</tspan><tspan dx="3" font-style="italic">dt</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.2" stroke-linecap="round">
+    <line x1="633.00" y1="345.50" x2="663.00" y2="345.50"/>
+    <line x1="633.00" y1="358.50" x2="663.00" y2="358.50"/>
+  </g>
+  <circle cx="758.00" cy="352.00" r="42.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="746.24" cy="339.40" rx="9.24" ry="5.88" fill="#ffffff" opacity="0.38" transform="rotate(-30 746.24 339.40)"/>
+  <text x="758.00" y="376.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="760.00" y1="352.00" x2="817.00" y2="352.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="838.16" y="332.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">A</tspan></text>
+</svg>

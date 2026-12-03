@@ -20,9 +20,9 @@ In Newtonian kinetics ($\sum \mathbf{F} = m\mathbf{a}$), predicting velocities a
 Consider a particle of mass $m$ moving along an arbitrary curved space trajectory under the influence of an applied force $\mathbf{F}$. Let $d\mathbf{r}$ denote the differential displacement vector of the particle along the curve.
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_work_curved_path.png"
-  src2="/images/physics/mod4/mod4_work_area_incline.png"
-  caption="(Left) Infinitesimal work dU = F · dr = F ds cos α along a curved space trajectory; (Right) Total finite work U_{1→2} = ∫ F_t ds interpreted geometrically as the area under the tangential force-position curve and work on an incline."
+  src="/images/physics/mod4/mod4_work_curved_path.svg"
+  src2="/images/physics/mod4/mod4_work_area_incline.svg"
+  caption="(Left) Infinitesimal work dU = F · dr = F ds cos α along a curved space trajectory; (Right) Total finite work U₁→₂ = ∫ Fₜ ds interpreted geometrically as the shaded area under the tangential force–position (Fₜ–s) curve."
   slide="Mod 4 · Slides 3–4"
 />
 
@@ -145,7 +145,7 @@ $$T = \frac{1}{2}m v^2$$
 Kinetic Energy is a pure scalar quantity ($T \ge 0$):
 1. Mass $m$ is intrinsically positive ($m > 0$).
 2. Speed squared $v^2 = \mathbf{v}\cdot\mathbf{v} = v_x^2 + v_y^2 + v_z^2 \ge 0$ is non-negative regardless of the direction or sign of the velocity vector components.
-3. Unlike vector momentum $\mathbf{L} = m\mathbf{v}$, kinetic energy has **no directional components**. A $1000\text{ kg}$ car moving north at $20\text{ m/s}$ has the exact same kinetic energy ($200\text{ kJ}$) as one moving south or west at $20\text{ m/s}$.
+3. Unlike vector linear momentum $\mathbf{L} = m\mathbf{v}$ (also denoted $\mathbf{p}$), kinetic energy has **no directional components**. A $1000\text{ kg}$ car moving north at $20\text{ m/s}$ has the exact same kinetic energy ($200\text{ kJ}$) as one moving south or west at $20\text{ m/s}$.
 :::
 
 ---
@@ -170,7 +170,7 @@ $$\underbrace{\frac{1}{2}m v_1^2}_{\text{Initial Kinetic Energy } (T_1)} + \unde
 1. **Direct Velocity-Displacement Link:** Connects forces, distances, and speeds directly in a single scalar equation, completely eliminating the need to solve for acceleration $a(t)$ or integrate over time $t$.
 2. **Scalar Simplicity:** Works with scalar sums rather than vector component equations.
 3. **Internal Forces Drop Out:** For interconnected rigid bodies or inextensible cables, internal forces occur in equal, opposite, collinear pairs with identical displacements, meaning their net work sums to **identically zero**:
-   $$\sum U_{internal} = 0$$
+   $$\sum U_{\text{internal}} = 0$$
 
 ---
 
@@ -179,23 +179,22 @@ $$\underbrace{\frac{1}{2}m v_1^2}_{\text{Initial Kinetic Energy } (T_1)} + \unde
 ### Worked Problem 4.1: Automobile Braking on an Incline
 *(From PSG IAS Lecture Slide 7 & Official Important Questions Q9)*
 
-An automobile of weight $W = 4000\text{ N}$ is driven down a $5^\circ$ inclined road at an initial speed of $v_1 = 90\text{ km/h}$. The driver applies the brakes, generating a constant total braking friction force of $F_{brake} = 1500\text{ N}$ opposing motion.
+An automobile of weight $W = 4000\text{ N}$ is driven down a $5^\circ$ inclined road at an initial speed of $v_1 = 90\text{ km/h}$. The driver applies the brakes, generating a constant total braking friction force of $F_{\text{brake}} = 1500\text{ N}$ opposing motion.
 Using the Principle of Work and Energy, determine the stopping distance $x$ required for the automobile to come to a complete halt ($v_2 = 0$).
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_auto_braking_incline.png"
-  caption="4000 N automobile traveling down a 5° incline at v_1 = 90 km/h (25 m/s) brought to rest (v_2 = 0) over stopping distance x = 110.82 m by a 1500 N braking force."
+  src="/images/physics/mod4/mod4_auto_braking_incline.svg"
+  caption="4000 N automobile traveling down a 5° incline at v₁ = 90 km/h (25 m/s) brought to rest (v₂ = 0) over stopping distance x = 110.7 m by a 1500 N braking force."
   slide="Mod 4 · Slide 7"
-  max-width="400px"
+  maxWidth="780px"
 />
 
 ::: details Click to view Step-by-Step Solution
 
 #### Step 1: System Parameters & Kinematic Data
 - Weight of car: $W = 4000\text{ N}$
-- Mass of car:
+- Mass of car (using $g = 9.81\text{ m/s}^2$):
   $$m = \frac{W}{g} = \frac{4000}{9.81} = 407.75\text{ kg}$$
-  *(Using $g = 9.8\text{ m/s}^2$: $m = \frac{4000}{9.8} = 408.16\text{ kg}$)*
 - Incline angle: $\theta = 5^\circ$
 - Initial velocity:
   $$v_1 = 90\text{ km/h} = \frac{90}{3.6} = 25\text{ m/s}$$
@@ -204,8 +203,7 @@ Using the Principle of Work and Energy, determine the stopping distance $x$ requ
 
 #### Step 2: Kinetic Energies
 - Initial Kinetic Energy:
-  $$T_1 = \frac{1}{2} m v_1^2 = \frac{1}{2}(407.75)(25)^2 = 127,422\text{ J}$$
-  *(Using $g = 9.8\text{ m/s}^2$ as in the slide: $T_1 = \frac{1}{2}(408.16)(25)^2 = 127,550\text{ J}$)*
+  $$T_1 = \frac{1}{2} m v_1^2 = \frac{1}{2}\left(\frac{4000}{9.81}\right)(25)^2 = 127{,}421\text{ J}$$
 - Final Kinetic Energy:
   $$T_2 = \frac{1}{2} m v_2^2 = 0\text{ J}$$
 
@@ -213,27 +211,25 @@ Using the Principle of Work and Energy, determine the stopping distance $x$ requ
 As the car moves a distance $x$ down the $5^\circ$ incline, three forces act:
 1. **Normal Reaction $N$:** Acts perpendicular to the incline ($\alpha = 90^\circ$):
    $$U_N = 0\text{ J}$$
-2. **Braking Force $F_{brake} = 1500\text{ N}$:** Acts up the incline, strictly opposing motion ($\alpha = 180^\circ$):
-   $$U_{brake} = -F_{brake} \cdot x = -1500 x$$
+2. **Braking Force $F_{\text{brake}} = 1500\text{ N}$:** Acts up the incline, strictly opposing motion ($\alpha = 180^\circ$):
+   $$U_{\text{brake}} = -F_{\text{brake}} \cdot x = -1500 x$$
 3. **Gravity (Weight $W$):** The car descends through a vertical height $h = x\sin 5^\circ$:
    $$U_g = +W h = +W(x\sin 5^\circ) = 4000 \sin(5^\circ) \cdot x$$
    $$\sin(5^\circ) = 0.087156 \implies U_g = 4000(0.087156)x = +348.62 x$$
 
 Total work performed on the automobile:
-$$U_{1\to 2} = U_{brake} + U_g = -1500 x + 348.62 x = -1151.38 x$$
+$$U_{1\to 2} = U_{\text{brake}} + U_g = -1500 x + 348.62 x = -1151.38 x\text{ J}$$
 
 #### Step 4: Apply the Principle of Work and Energy
 $$T_1 + U_{1\to 2} = T_2$$
-$$127,422 - 1151.38 x = 0$$
-$$1151.38 x = 127,422$$
-$$x = \frac{127,422}{1151.38} = 110.67\text{ m} \approx 110.8\text{ m}$$
+$$127{,}421 - 1151.38 x = 0$$
+$$1151.38 x = 127{,}421$$
+$$x = \frac{127{,}421}{1151.38} = 110.67\text{ m} \approx \mathbf{110.7\text{ m}}$$
 
-*Using the textbook slide values with $g = 9.8\text{ m/s}^2$:*
-
-$$127,550 - 1151.37 x = 0 \implies x = \frac{127,550}{1151.37} = 110.78\text{ m} \approx 110.82\text{ m}$$
+*(Note: Using $g = 9.80\text{ m/s}^2$ gives $m = 408.16\text{ kg}$, $T_1 = 127{,}551\text{ J}$, and $x = 127{,}551 / 1151.38 = 110.78\text{ m} \approx 110.8\text{ m}$.)*
 
 #### Conclusion:
-The vehicle requires a stopping distance of **$110.8\text{ m}$**. Notice that the downhill component of weight ($+348.62\text{ N}$) actively fights the brakes, significantly extending the stopping distance compared to level ground ($x_{level} = \frac{127,422}{1500} = 85.0\text{ m}$).
+The vehicle requires a stopping distance of **$110.7\text{ m}$** (at $g = 9.81\text{ m/s}^2$). Notice that the downhill component of weight ($+348.62\text{ N}$) actively fights the brakes, significantly extending the stopping distance compared to level ground ($x_{\text{level}} = \frac{127{,}421}{1500} = 84.95\text{ m} \approx 85.0\text{ m}$).
 :::
 
 ---
@@ -246,10 +242,10 @@ The system is released from rest ($v_1 = 0$).
 Using the Principle of Work and Energy, calculate the velocity $v$ of the blocks after block $B$ has descended a distance of $d = 2\text{ m}$. Take $g = 9.81\text{ m/s}^2$.
 
 <LectureFigure
-  src="/images/physics/mod4/mod4_two_blocks_cable.png"
-  caption="Two cable-connected blocks (200 kg block A with μ_k = 0.25 and 300 kg hanging block B) moving 2 m from rest to v = 4.43 m/s, along with their individual Free-Body Diagrams (Fig. 1 and Fig. 2)."
+  src="/images/physics/mod4/mod4_two_blocks_cable.svg"
+  caption="Two cable-connected blocks (200 kg block A with μₖ = 0.25 and 300 kg hanging block B) moving 2 m from rest to v = 4.43 m/s, along with their individual Free-Body Diagrams showing cord tension T (Fc) and kinetic friction Fₖ (Fa)."
   slide="Mod 4 · Slide 8"
-  max-width="480px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -258,7 +254,7 @@ Using the Principle of Work and Energy, calculate the velocity $v$ of the blocks
 Because the cable is inextensible:
 - When block $B$ descends by distance $d = 2\text{ m}$, block $A$ slides horizontally to the right by the exact same distance $d = 2\text{ m}$.
 - At all times, the speeds are identical: $v_A = v_B = v$.
-- The internal cable tension $T$ does work $+T \cdot d$ on block $A$ and $-T \cdot d$ on block $B$. When treating the two blocks and cable as a **single system**, the net work done by cable tension is:
+- The internal cable tension $T$ (also labeled $F_C$ on the FBD) does work $+T \cdot d$ on block $A$ and $-T \cdot d$ on block $B$. When treating the two blocks and cable as a **single system**, the net work done by cable tension is:
   $$U_T = +T d - T d = 0\text{ J}$$
   Internal constraint forces drop out completely!
 
@@ -274,17 +270,17 @@ Only external forces acting through a displacement perform work:
 1. **Normal Reaction and Weight of Block $A$:**
    $$\sum F_y = N_A - m_A g = 0 \implies N_A = m_A g = 200 \times 9.81 = 1962\text{ N}$$
    Since displacement is horizontal, $W_A$ and $N_A$ do **zero work**.
-2. **Kinetic Friction on Block $A$:**
+2. **Kinetic Friction on Block $A$ ($F_k$, also labeled $F_A$ on the FBD):**
    $$F_k = \mu_k N_A = 0.25 \times 1962 = 490.5\text{ N}$$
    Friction opposes displacement ($d = 2\text{ m}$):
-   $$U_{friction} = -F_k \cdot d = -490.5 \times 2 = -981\text{ J}$$
+   $$U_{\text{friction}} = -F_k \cdot d = -490.5 \times 2 = -981\text{ J}$$
 3. **Weight of Suspended Block $B$:**
    $$W_B = m_B g = 300 \times 9.81 = 2943\text{ N}$$
    Block $B$ moves vertically downward in the direction of gravity:
-   $$U_{gravity} = +W_B \cdot d = +2943 \times 2 = +5886\text{ J}$$
+   $$U_{\text{gravity}} = +W_B \cdot d = +2943 \times 2 = +5886\text{ J}$$
 
 Total external work on the coupled system:
-$$U_{1\to 2} = U_{gravity} + U_{friction} = 5886 - 981 = 4905\text{ J}$$
+$$U_{1\to 2} = U_{\text{gravity}} + U_{\text{friction}} = 5886 - 981 = 4905\text{ J}$$
 *(Or written per unit displacement: $U_{1\to 2} = (2943 - 490.5) \times 2 = 2452.5 \times 2 = 4905\text{ J}$)*
 
 #### Step 4: Apply the Principle of Work and Energy

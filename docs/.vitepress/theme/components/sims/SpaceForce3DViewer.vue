@@ -20,7 +20,7 @@
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
-          :src="withBase(viewerMode === 'cuboid' ? '/images/physics/mod1/mod1_3d_direction_angles.png' : '/images/physics/mod1/mod1_q5_cylinder_3d.png')"
+          :src="withBase(viewerMode === 'cuboid' ? '/images/physics/mod1/mod1_3d_direction_angles.svg' : '/images/physics/mod1/mod1_q5_cylinder_3d.svg')"
           :alt="viewerMode === 'cuboid' ? 'Slide 26 3D Direction Angles Figure' : 'Slide 28 200-kg Cylinder 3D Equilibrium Figure'"
         />
       </div>

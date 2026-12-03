@@ -199,7 +199,14 @@ textarea {
 
 .vp-doc hr {
   border-color: var(--vp-c-gutter) !important;
-  margin: 2.5rem 0 !important;
+  margin: 2.25rem 0 !important;
+}
+
+/* Prevent double horizontal rule when markdown '---' precedes an h2 */
+.vp-doc hr + h2 {
+  border-top: none !important;
+  padding-top: 0.25rem !important;
+  margin-top: 1.35rem !important;
 }
 
 /* ==========================================================================
@@ -224,6 +231,7 @@ textarea {
   right: 0;
   height: 3px;
   background: linear-gradient(90deg, #4285f4 0%, #7baaf7 22%, #a142f4 48%, #ea4335 70%, #fbbc04 86%, #34a853 100%);
+  opacity: 0.22;
   z-index: 20;
 }
 
@@ -766,4 +774,147 @@ mjx-container[display="true"] > svg {
 .sim-card .dash-val,
 .sim-card .range-unit {
   font-family: var(--vp-font-family-mono) !important;
+}
+
+/* Crisp white framing for slide/textbook reference panels inside all 10 labs */
+.sim-card .slide-ref-panel img {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 0.45rem;
+  border: 1px solid var(--vp-c-gutter);
+}
+
+/* ==========================================================================
+   Portal Editorial Hero, Academic Metrics Strip & Course Code Tags
+   ========================================================================== */
+
+.portal-hero {
+  position: relative;
+  padding: 2rem 2.1rem;
+  margin: 0.5rem 0 1.75rem;
+  border-radius: 28px;
+  background: linear-gradient(135deg, #f4f8fe 0%, #ffffff 55%, #f8f9fa 100%);
+  border: 1px solid #d2e3fc;
+  overflow: hidden;
+}
+
+.dark .portal-hero {
+  background: linear-gradient(135deg, rgba(26, 115, 232, 0.14) 0%, #18191d 55%, #1e1f22 100%);
+  border-color: rgba(138, 180, 248, 0.25);
+}
+
+.portal-hero-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.24rem 0.78rem;
+  border-radius: var(--radius-pill);
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-2);
+  font-size: 0.75rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-bottom: 0.85rem;
+}
+
+.portal-hero h1 {
+  margin-top: 0 !important;
+  margin-bottom: 0.65rem !important;
+}
+
+.portal-hero-lead {
+  font-size: 1.06rem !important;
+  line-height: 1.65 !important;
+  color: var(--vp-c-text-2) !important;
+  max-width: 72ch;
+  margin: 0 0 1.4rem 0 !important;
+}
+
+.portal-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.75rem;
+}
+
+@media (max-width: 680px) {
+  .portal-stats-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+.portal-stat-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+  padding: 0.85rem 1rem;
+  border-radius: 16px;
+  background: rgba(255, 255, 255, 0.85);
+  border: 1px solid var(--vp-c-gutter);
+}
+
+.dark .portal-stat-card {
+  background: rgba(30, 31, 34, 0.85);
+  border-color: var(--vp-c-divider);
+}
+
+.portal-stat-num {
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: -0.02em;
+  color: var(--vp-c-brand-1);
+  line-height: 1.2;
+}
+
+.portal-stat-label {
+  font-size: 0.78rem;
+  color: var(--vp-c-text-2);
+  font-weight: 400;
+}
+
+.portal-code-pill {
+  font-family: var(--vp-font-family-mono);
+  font-size: 0.78rem;
+  font-weight: 500;
+  color: var(--vp-c-brand-1);
+}
+
+.portal-code-pill.stage2 {
+  color: #ea8600;
+}
+
+.dark .portal-code-pill.stage2 {
+  color: #fdd663;
+}
+
+/* Mobile table horizontal safety */
+@media (max-width: 720px) {
+  .vp-doc table {
+    display: block !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  .portal-hero {
+    padding: 1.35rem 1.25rem;
+    border-radius: 20px;
+  }
+}
+
+/* Clean Print / Exam Revision Study Mode */
+@media print {
+  .VPNavBar,
+  .VPSidebar,
+  .VPDocAside,
+  .VPDocFooter,
+  .reading-progress-wrap,
+  .back-to-top-btn,
+  .zoom-hint {
+    display: none !important;
+  }
+
+  .lecture-fig-card {
+    break-inside: avoid;
+    border: 1px solid #cbd5e1;
+  }
 }

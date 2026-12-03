@@ -1,3 +1,8 @@
+---
+title: 2.1 Rectilinear Motion — Calculus & Motion Curves
+description: Rectilinear kinematics, differential and integral relations, the Integration Matrix, constant-acceleration equations, and graphical motion-curve analysis.
+---
+
 # 2.1 Rectilinear Motion: Calculus & Motion Curves
 
 In Module 1, we mastered **Statics**—the art of ensuring structural equilibrium where acceleration is identically zero ($\mathbf{a} = \mathbf{0}$). 
@@ -5,10 +10,10 @@ In Module 1, we mastered **Statics**—the art of ensuring structural equilibriu
 We now transition into **Dynamics**, where forces cause bodies to accelerate, decelerate, and oscillate. Dynamics divides into two fundamental sub-disciplines:
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_kinematics_vs_kinetics.png"
-  caption="The two branches of Dynamics: Kinematics (geometry of motion: x, v, a, t) versus Kinetics (causes of motion: forces, mass, and energy)."
+  src="/images/physics/mod2/mod2_kinematics_vs_kinetics.svg"
+  caption="The two branches of Dynamics: Kinematics (geometry of motion: r, x, v, a, t) versus Kinetics (causes of motion: forces, mass, and energy)."
   slide="Mod 2 Part 1 · Slide 4"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 - **Kinematics:** Studies the geometry of motion without regard to the causes (forces or moments). It defines the relationships between displacement ($x$), velocity ($v$), acceleration ($a$), and time ($t$).
@@ -17,10 +22,10 @@ We now transition into **Dynamics**, where forces cause bodies to accelerate, de
 Throughout Module 2, moving bodies—whether an automobile on a highway, an ascending rocket, or a subatomic particle—are modeled via the **Particle Idealization** whenever rotational dimensions are negligible compared to the overall trajectory:
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_particle_idealization.png"
+  src="/images/physics/mod2/mod2_particle_idealization.svg"
   caption="The Particle Idealization in Dynamics: concentrating the mass of a car, rocket, or atom at a single trajectory point when rotational effects are secondary."
   slide="Mod 2 Part 1 · Slide 6"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 In this chapter, we analyze **Rectilinear Motion** (one-dimensional straight-line translation) using both analytical calculus and geometric motion curves.
@@ -32,10 +37,10 @@ In this chapter, we analyze **Rectilinear Motion** (one-dimensional straight-lin
 Consider a particle moving along a straight coordinate axis $x$ relative to a fixed origin $O$.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_rectilinear_axis.png"
-  caption="Rectilinear coordinate axis defining fixed origin O, instantaneous position x at P, displaced position at P', and directed displacement Δx."
+  src="/images/physics/mod2/mod2_rectilinear_axis.svg"
+  caption="Rectilinear coordinate axis defining fixed origin O, instantaneous position x at P, displaced position at P′, and directed displacement Δx."
   slide="Mod 2 Part 1 · Slide 9"
-  max-width="540px"
+  maxWidth="680px"
 />
 
 ### Position & Displacement
@@ -47,9 +52,9 @@ Consider a particle moving along a straight coordinate axis $x$ relative to a fi
   Displacement is a signed vector quantity. It depends strictly on the endpoints, completely independent of the actual path length traversed!
 
 ### Velocity: Average and Instantaneous
-- **Average Velocity ($v_{avg}$):**
+- **Average Velocity ($v_{\text{avg}}$):**
   $$
-  v_{avg} = \frac{\Delta x}{\Delta t} = \frac{x_2 - x_1}{t_2 - t_1}
+  v_{\text{avg}} = \frac{\Delta x}{\Delta t} = \frac{x_2 - x_1}{t_2 - t_1}
   $$
 - **Instantaneous Velocity ($v$):** The limit of average velocity as $\Delta t \to 0$, which is the first time derivative of position:
   $$
@@ -59,9 +64,9 @@ Consider a particle moving along a straight coordinate axis $x$ relative to a fi
   - The scalar magnitude of velocity is **speed**: $\text{Speed} = |v| = |dx/dt|$.
 
 ### Acceleration: Average, Instantaneous & The Chain Rule Shortcut
-- **Average Acceleration ($a_{avg}$):**
+- **Average Acceleration ($a_{\text{avg}}$):**
   $$
-  a_{avg} = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1}
+  a_{\text{avg}} = \frac{\Delta v}{\Delta t} = \frac{v_2 - v_1}{t_2 - t_1}
   $$
 - **Instantaneous Acceleration ($a$):** The time derivative of velocity (second time derivative of position):
   $$
@@ -91,10 +96,10 @@ In forward analysis, we differentiate position: $x(t) \xrightarrow{d/dt} v(t) \x
 In engineering design, however, sensors or motor controllers specify acceleration $a$, and we must **integrate backwards** to find velocity and position. The solution technique depends strictly on which variables acceleration depends upon:
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_integration_matrix.png"
+  src="/images/physics/mod2/mod2_integration_matrix.svg"
   caption="The Analytical Integration Matrix: selecting the exact differential relation for a = f(t), a = f(x), and a = f(v)."
   slide="Mod 2 Part 1 · Slide 13"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 | Known Functional Form | Differential Relation | Analytical Integration Protocol |
@@ -138,17 +143,17 @@ If an exam problem states $a = 6t$, $a = 3x^2$, or $a = -0.5v^2$, using these th
 When vehicle telemetry or experimental sensors record motion, acceleration is often defined by piecewise curves or tables rather than smooth analytic functions. Engineers analyze motion visually using **Motion Curves** ($x\text{–}t$, $v\text{–}t$, and $a\text{–}t$ graphs):
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_graphical_slopes.png"
+  src="/images/physics/mod2/mod2_graphical_slopes.svg"
   caption="Graphical differentiation via tangent slopes: slope of x–t gives instantaneous velocity (dx/dt = v), and slope of v–t gives instantaneous acceleration (dv/dt = a)."
   slide="Mod 2 Part 2 · Slide 9"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_graphical_areas.png"
+  src="/images/physics/mod2/mod2_graphical_areas.svg"
   caption="Graphical integration via shaded areas: area under a–t equals velocity change (∫a dt = v₂ − v₁), and area under v–t equals displacement (∫v dt = x₂ − x₁)."
   slide="Mod 2 Part 2 · Slide 10"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 ### The Slope & Area Mathematical Bridge
@@ -161,16 +166,16 @@ When vehicle telemetry or experimental sensors record motion, acceleration is of
 
 #### Geometric Properties of the $v\text{–}t$ Curve:
 The velocity-time graph is the most versatile diagnostic tool in kinematics:
-- **Slope:** A positive slope means acceleration ($a > 0$); horizontal slope means constant velocity ($a = 0$); negative slope means deceleration ($a < 0$).
+- **Slope:** A positive slope means positive acceleration ($a > 0$); a horizontal slope means constant velocity ($a = 0$); a negative slope means negative acceleration ($a < 0$). True **deceleration** (slowing down) occurs only when acceleration and velocity have opposite signs ($a \cdot v < 0$); when both are negative ($v < 0$ and $a < 0$), the particle actually speeds up in the negative direction.
 - **Zero Crossings:** Whenever the $v\text{–}t$ curve crosses the time axis ($v = 0$), the particle momentarily halts and reverses its direction of travel. This marks a **local extremum (maximum or minimum) in position $x(t)$**.
-- **Net Area vs. Gross Area:**
-  - **Displacement ($\Delta x$):** The algebraic sum of areas (areas above time axis are positive, areas below are negative):
+- **Net Area vs. Gross Area:** Let $A_{+} \ge 0$ denote the area above the time axis and $|A_{-}| \ge 0$ denote the unsigned geometric area below the time axis:
+  - **Displacement ($\Delta x$):** The signed algebraic sum of areas (areas above the time axis contribute positively; areas below contribute negatively):
     $$
-    \Delta x = A_{\text{positive}} - A_{\text{negative}}
+    \Delta x = A_{+} - |A_{-}|
     $$
-  - **Total Distance Traveled ($s_{total}$):** The sum of absolute values of the geometric areas:
+  - **Total Distance Traveled ($s_{\text{total}}$):** The sum of absolute geometric areas:
     $$
-    s_{total} = |A_{\text{positive}}| + |A_{\text{negative}}|
+    s_{\text{total}} = |A_{+}| + |A_{-}|
     $$
 
 ---
@@ -223,10 +228,10 @@ Determine:
 4. The total distance traveled by the particle between $t = 4\text{ s}$ and $t = 6\text{ s}$.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_cubic_track.png"
+  src="/images/physics/mod2/mod2_cubic_track.svg"
   caption="Worked Problem 2: Rectilinear reversal path and synchronized motion curves for x(t) = t³ − 6t² − 15t + 40."
   slide="Mod 2 Part 1 · Slide 16"
-  max-width="280px"
+  maxWidth="800px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -304,10 +309,10 @@ $$
 3. The time at which the sled returns to the origin.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_poly_motion_curves.png"
+  src="/images/physics/mod2/mod2_poly_motion_curves.svg"
   caption="Worked Problem 3: Synchronized x–t, v–t, and a–t motion curves for x = 6t² − t³ highlighting peak velocity at t = 2 s and peak position at t = 4 s."
   slide="Mod 2 Part 2 · Slide 8"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -328,7 +333,7 @@ $$
 v(t) = 3t(4 - t) = 0 \implies t = 4\text{ s} \quad (t > 0)
 $$
 $$
-x_{max} = x(4) = 6(4)^2 - (4)^3 = 6(16) - 64 = 96 - 64 = \mathbf{32\text{ m}}
+x_{\text{max}} = x(4) = 6(4)^2 - (4)^3 = 6(16) - 64 = 96 - 64 = \mathbf{32\text{ m}}
 $$
 
 #### 3. Maximum Velocity:
@@ -337,7 +342,7 @@ $$
 a(t) = 12 - 6t = 0 \implies t = 2\text{ s}
 $$
 $$
-v_{max} = v(2) = 12(2) - 3(2)^2 = 24 - 12 = \mathbf{12\text{ m/s}}
+v_{\text{max}} = v(2) = 12(2) - 3(2)^2 = 24 - 12 = \mathbf{12\text{ m/s}}
 $$
 
 #### 4. Return to Origin ($x = 0$):
@@ -351,24 +356,24 @@ $$
 ### Problem 4: The Subway Car 4-Stage Motion Profile
 **Statement:** A subway train departs station $A$ and travels to station $B$ along a straight track. The motion consists of four distinct operational stages:
 - **Stage 1 (Acceleration Phase 1):** The train accelerates from rest at $a_1 = 4\text{ ft/s}^2$ for $t = 6\text{ s}$.
-- **Stage 2 (Acceleration Phase 2):** Power is boosted, accelerating the train at $a_2 = 6\text{ ft/s}^2$ until it reaches cruising speed $v_{cruise} = 48\text{ ft/s}$.
+- **Stage 2 (Acceleration Phase 2):** Power is boosted, accelerating the train at $a_2 = 6\text{ ft/s}^2$ until it reaches cruising speed $v_{\text{cruise}} = 48\text{ ft/s}$.
 - **Stage 3 (Cruising Phase):** The train cruises at constant speed $v = 48\text{ ft/s}$ until $t = 34\text{ s}$.
 - **Stage 4 (Braking Phase):** Uniform braking decelerates the train to a complete stop in $\Delta t_4 = 6\text{ s}$.
 
 Construct the motion curves and calculate the total distance $d$ between station $A$ and station $B$.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_subway_diagram.png"
+  src="/images/physics/mod2/mod2_subway_diagram.svg"
   caption="Worked Problem 4 (Physical Setup): Subway car traveling rectilinearly from Station A to Station B across total distance d."
   slide="Mod 2 Part 2 · Slide 6"
-  max-width="460px"
+  maxWidth="680px"
 />
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_subway_curves.png"
+  src="/images/physics/mod2/mod2_subway_curves.svg"
   caption="Worked Problem 4 (Motion Curves): Piecewise a–t, v–t, and x–t profiles yielding total inter-station distance d = 1512 ft."
   slide="Mod 2 Part 2 · Slide 6"
-  max-width="760px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -417,7 +422,7 @@ Construct the motion curves and calculate the total distance $d$ between station
 
 #### Total Distance Traversed:
 $$
-d_{total} = d_1 + d_2 + d_3 + d_4 = 72\text{ ft} + 144\text{ ft} + 1152\text{ ft} + 144\text{ ft} = \mathbf{1512\text{ ft}}
+d_{\text{total}} = d_1 + d_2 + d_3 + d_4 = 72\text{ ft} + 144\text{ ft} + 1152\text{ ft} + 144\text{ ft} = \mathbf{1512\text{ ft}}
 $$
 The distance between Station $A$ and Station $B$ is **$1512\text{ ft}$**.
 :::
@@ -426,16 +431,16 @@ The distance between Station $A$ and Station $B$ is **$1512\text{ ft}$**.
 
 ### Problem 5: Ball Thrown Vertically from a 20-m Window
 **Statement:** A small ball is thrown vertically upward from a window located $y_0 = 20\text{ m}$ above the street with an initial velocity of $v_0 = +10\text{ m/s}$. Neglecting aerodynamic resistance and taking $g = 9.81\text{ m/s}^2$:
-1. Calculate the maximum height $y_{max}$ reached by the ball above ground level.
-2. Determine the time $t_{peak}$ required to reach this maximum height.
-3. Calculate the total time $t_{impact}$ when the ball strikes the pavement below ($y = 0$).
-4. Determine the velocity $v_{impact}$ of the ball just prior to ground impact.
+1. Calculate the maximum height $y_{\text{max}}$ reached by the ball above ground level.
+2. Determine the time $t_{\text{peak}}$ required to reach this maximum height.
+3. Calculate the total time $t_{\text{impact}}$ when the ball strikes the pavement below ($y = 0$).
+4. Determine the velocity $v_{\text{impact}}$ of the ball just prior to ground impact.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_vertical_ball_20m.png"
-  src2="/images/physics/mod2/mod2_vertical_ball_curves.png"
-  caption="Worked Problem 5: (Left) Ball thrown upward at v₀ = +10 m/s from a y₀ = +20 m window; (Right) Corresponding y–t parabolic curve and linear v–t curve."
+  src="/images/physics/mod2/mod2_vertical_ball_20m.svg"
+  caption="Worked Problem 5 (Physical Setup): Ball thrown vertically upward at v₀ = +10 m/s from a window at y₀ = +20 m above street level."
   slide="Mod 2 Part 2 · Slide 11"
+  maxWidth="560px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -446,18 +451,18 @@ $$
 v^2 = v_0^2 - 2g(y - y_0)
 $$
 $$
-0 = (10)^2 - 2(9.81)(y_{max} - 20)
+0 = (10)^2 - 2(9.81)(y_{\text{max}} - 20)
 $$
 $$
-0 = 100 - 19.62(y_{max} - 20) \implies y_{max} - 20 = \frac{100}{19.62} \approx 5.097\text{ m}
+0 = 100 - 19.62(y_{\text{max}} - 20) \implies y_{\text{max}} - 20 = \frac{100}{19.62} \approx 5.097\text{ m}
 $$
 $$
-y_{max} = 20 + 5.097 \approx \mathbf{25.10\text{ m}}
+y_{\text{max}} = 20 + 5.097 \approx \mathbf{25.10\text{ m}}
 $$
 
 #### 2. Time to Peak:
 $$
-v = v_0 - gt \implies 0 = 10 - 9.81 t_{peak} \implies t_{peak} = \frac{10}{9.81} \approx \mathbf{1.019\text{ s}}
+v = v_0 - gt \implies 0 = 10 - 9.81\,t_{\text{peak}} \implies t_{\text{peak}} = \frac{10}{9.81} \approx \mathbf{1.019\text{ s}}
 $$
 
 #### 3. Total Time to Ground Impact ($y = 0$):
@@ -476,14 +481,21 @@ t = \frac{10 \pm \sqrt{492.4}}{9.81} = \frac{10 \pm 22.190}{9.81}
 $$
 Discarding the unphysical negative root:
 $$
-t_{impact} = \frac{10 + 22.190}{9.81} = \frac{32.190}{9.81} \approx \mathbf{3.281\text{ s}} \approx \mathbf{3.28\text{ s}}
+t_{\text{impact}} = \frac{10 + 22.190}{9.81} = \frac{32.190}{9.81} \approx \mathbf{3.281\text{ s}} \approx \mathbf{3.28\text{ s}}
 $$
 
 #### 4. Velocity at Impact:
 $$
-v_{impact} = v_0 - gt_{impact} = 10 - (9.81)(3.281) = 10 - 32.187 = \mathbf{-22.19\text{ m/s}} \approx \mathbf{-22.2\text{ m/s}}
+v_{\text{impact}} = v_0 - g t_{\text{impact}} = 10 - (9.81)(3.281) = 10 - 32.187 \approx \mathbf{-22.19\text{ m/s}} \approx \mathbf{-22.2\text{ m/s}}
 $$
-*(Check via conservation of energy: $v^2 = v_0^2 + 2g y_0 = 100 + 2(9.81)(20) = 100 + 392.4 = 492.4 \implies v = -\sqrt{492.4} = -22.19\text{ m/s} \quad \checkmark$).*
+*(Check via conservation of energy: $v^2 = v_0^2 + 2g y_0 = 100 + 2(9.81)(20) = 100 + 392.4 = 492.4 \implies v = -\sqrt{492.4} \approx -22.19\text{ m/s} \quad \checkmark$).*
+
+<LectureFigure
+  src="/images/physics/mod2/mod2_vertical_ball_curves.svg"
+  caption="Worked Problem 5 (Motion Curves): Parabolic y–t trajectory and linear v–t velocity curve confirming peak elevation (1.02 s, 25.1 m) and ground impact (3.28 s, −22.2 m/s)."
+  slide="Mod 2 Part 2 · Slide 11"
+  maxWidth="800px"
+/>
 :::
 
 ---

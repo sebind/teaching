@@ -1,0 +1,191 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 520" width="620" height="520" role="img" aria-label="Ship crane hoisting a 3500-lb automobile via cable AB at 2 degrees from vertical and positioning rope AC pulled by dockworker at 30 degrees below horizontal">
+  <defs>
+    <marker id="arc-end-ink" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#1e293b"/></marker><marker id="arc-start-ink" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#1e293b"/></marker><marker id="arc-end-slate" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#475569"/></marker><marker id="arc-start-slate" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#475569"/></marker><marker id="arc-end-red" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#dc2626"/></marker><marker id="arc-start-red" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#dc2626"/></marker><marker id="arc-end-blue" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#1a73e8"/></marker><marker id="arc-start-blue" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#1a73e8"/></marker><marker id="arc-end-sky" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#0284c7"/></marker><marker id="arc-start-sky" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#0284c7"/></marker><marker id="arc-end-green" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#0f9d58"/></marker><marker id="arc-start-green" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#0f9d58"/></marker><marker id="arc-end-amber" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#d97706"/></marker><marker id="arc-start-amber" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#d97706"/></marker><marker id="arc-end-violet" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#7c3aed"/></marker><marker id="arc-start-violet" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#7c3aed"/></marker>
+    <pattern id="hatch-wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="hatch-ground" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="9" height="9" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#94a3b8" stroke-width="1.4"/>
+    </pattern>
+    <linearGradient id="grad-steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="grad-steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="35%" stop-color="#f1f5f9"/>
+      <stop offset="70%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="grad-plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="grad-wood-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="grad-plane-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#eff6ff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="grad-plane-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="grad-wall-cream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fed7aa" stop-opacity="0.65"/>
+    </linearGradient>
+    <radialGradient id="grad-sphere-blue" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="55%" stop-color="#1a73e8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <radialGradient id="grad-sphere-green" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </radialGradient>
+    <radialGradient id="grad-sphere-slate" cx="32%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+    <radialGradient id="grad-earth" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    
+    <linearGradient id="grad-ship" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="grad-car" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ef4444"/>
+      <stop offset="55%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="grad-dock" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="620" height="520" fill="#ffffff"/>
+<rect x="18" y="18" width="584" height="484" rx="12" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="310" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Ship Crane Hoisting 3500-lb Automobile</text>
+  <rect x="336" y="70" width="9" height="190" fill="url(#grad-steel-h)" stroke="#94a3b8" stroke-width="1"/>
+  <line x1="364" y1="70" x2="394" y2="262" stroke="#94a3b8" stroke-width="1.6"/>
+  <rect x="36" y="102" width="38" height="194" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2"/>
+  <rect x="36" y="116" width="26" height="32" fill="#f8fafc" stroke="#94a3b8" stroke-width="1.1"/>
+  <rect x="36" y="156" width="44" height="10" fill="#ef4444" opacity="0.75"/>
+  <path d="M 36,288 L 328,288 L 348,256 L 572,248 L 478,448 L 36,448 Z" fill="url(#grad-ship)" stroke="#64748b" stroke-width="1.6"/>
+  <line x1="36" y1="268" x2="338" y2="268" stroke="#94a3b8" stroke-width="1.8"/>
+  <line x1="46" y1="268" x2="46" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="64" y1="268" x2="64" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="82" y1="268" x2="82" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="100" y1="268" x2="100" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="118" y1="268" x2="118" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="136" y1="268" x2="136" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="154" y1="268" x2="154" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="172" y1="268" x2="172" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="190" y1="268" x2="190" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="208" y1="268" x2="208" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="226" y1="268" x2="226" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="244" y1="268" x2="244" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="262" y1="268" x2="262" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="280" y1="268" x2="280" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="298" y1="268" x2="298" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="316" y1="268" x2="316" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <line x1="334" y1="268" x2="334" y2="288" stroke="#94a3b8" stroke-width="1.2"/>
+  <path d="M 480,236 L 578,224 M 480,236 L 480,251 M 504,233 L 504,250 M 528,230 L 528,249 M 552,227 L 552,248 M 576,224 L 576,247" stroke="#94a3b8" stroke-width="1.4" fill="none"/>
+  <circle cx="66" cy="336" r="13" fill="#ffffff" stroke="#64748b" stroke-width="2.2"/>
+  <circle cx="66" cy="336" r="8.5" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1"/>
+  <circle cx="110" cy="336" r="13" fill="#ffffff" stroke="#64748b" stroke-width="2.2"/>
+  <circle cx="110" cy="336" r="8.5" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1"/>
+  <circle cx="154" cy="336" r="13" fill="#ffffff" stroke="#64748b" stroke-width="2.2"/>
+  <circle cx="154" cy="336" r="8.5" fill="#e0f2fe" stroke="#94a3b8" stroke-width="1"/>
+  <rect x="382" y="272" width="128" height="22" rx="10" fill="#f8fafc" stroke="#64748b" stroke-width="1.4"/>
+  <ellipse cx="526" cy="342" rx="4.5" ry="9" transform="rotate(-24 526 342)" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <ellipse cx="533.5" cy="359" rx="4.5" ry="9" transform="rotate(-24 533.5 359)" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <ellipse cx="541" cy="376" rx="4.5" ry="9" transform="rotate(-24 541 376)" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <ellipse cx="548.5" cy="393" rx="4.5" ry="9" transform="rotate(-24 548.5 393)" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <ellipse cx="556" cy="410" rx="4.5" ry="9" transform="rotate(-24 556 410)" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <ellipse cx="563.5" cy="427" rx="4.5" ry="9" transform="rotate(-24 563.5 427)" fill="none" stroke="#64748b" stroke-width="2.2"/>
+  <rect x="36" y="446" width="548" height="28" fill="url(#grad-dock)" stroke="#475569" stroke-width="1.4"/>
+  <line x1="36" y1="446" x2="584" y2="446" stroke="#1e293b" stroke-width="2.0"/>
+  <rect x="81" y="408" width="14" height="38" rx="3" fill="url(#grad-steel-h)" stroke="#475569" stroke-width="1.3"/>
+  <rect x="77" y="441" width="22" height="5" rx="1.5" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
+  <rect x="495" y="408" width="14" height="38" rx="3" fill="url(#grad-steel-h)" stroke="#475569" stroke-width="1.3"/>
+  <rect x="491" y="441" width="22" height="5" rx="1.5" fill="#94a3b8" stroke="#475569" stroke-width="1.2"/>
+  <line x1="36" y1="224" x2="226.0" y2="139.0" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="36" y1="242" x2="226.0" y2="153.0" stroke="#1e293b" stroke-width="2.6"/>
+  <line x1="36" y1="242" x2="67.67" y2="209.83" stroke="#475569" stroke-width="1.7"/>
+  <line x1="36" y1="224" x2="36" y2="242" stroke="#475569" stroke-width="1.4"/>
+  <line x1="67.67" y1="227.17" x2="99.33" y2="195.67" stroke="#475569" stroke-width="1.7"/>
+  <line x1="67.67" y1="209.83" x2="67.67" y2="227.17" stroke="#475569" stroke-width="1.4"/>
+  <line x1="99.33" y1="212.33" x2="131" y2="181.5" stroke="#475569" stroke-width="1.7"/>
+  <line x1="99.33" y1="195.67" x2="99.33" y2="212.33" stroke="#475569" stroke-width="1.4"/>
+  <line x1="131" y1="197.5" x2="162.67" y2="167.33" stroke="#475569" stroke-width="1.7"/>
+  <line x1="131" y1="181.5" x2="131" y2="197.5" stroke="#475569" stroke-width="1.4"/>
+  <line x1="162.67" y1="182.67" x2="194.33" y2="153.17" stroke="#475569" stroke-width="1.7"/>
+  <line x1="162.67" y1="167.33" x2="162.67" y2="182.67" stroke="#475569" stroke-width="1.4"/>
+  <line x1="194.33" y1="167.83" x2="226" y2="139" stroke="#475569" stroke-width="1.7"/>
+  <line x1="194.33" y1="153.17" x2="194.33" y2="167.83" stroke="#475569" stroke-width="1.4"/>
+  <line x1="36" y1="88" x2="226.0" y2="137.0" stroke="#1a73e8" stroke-width="3.0"/>
+  <line x1="229.0" y1="150.0" x2="252.0" y2="314.0" stroke="#1a73e8" stroke-width="3.2"/>
+  <circle cx="226.0" cy="146.0" r="11" fill="#f8fafc" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="226.0" cy="146.0" r="4" fill="#475569"/>
+  <text x="250" y="150" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">B</tspan></text>
+  <line x1="226.0" y1="160.0" x2="226.0" y2="248.0" stroke="#1e293b" stroke-width="1.4" stroke-dasharray="5,4"/>
+  <path d="M 201.9,220.18 A 78,78 0 0,0 226,224" fill="none" stroke="#d97706" stroke-width="1.7" marker-end="url(#arc-end-amber)"/>
+  <path d="M 238.2,223.04 A 78,78 0 0,0 261.41,215.5" fill="none" stroke="#d97706" stroke-width="1.7" marker-start="url(#arc-start-amber)"/>
+  <text x="202" y="224" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#d97706" paint-order="stroke" stroke="#ffffff" stroke-width="4.2" stroke-linejoin="round">2°</text>
+  <line x1="252.0" y1="322.0" x2="252.0" y2="336.0" stroke="#0284c7" stroke-width="3.0"/>
+  <line x1="252.0" y1="336.0" x2="196" y2="362" stroke="#0284c7" stroke-width="2.8"/>
+  <line x1="252.0" y1="336.0" x2="314" y2="362" stroke="#0284c7" stroke-width="2.8"/>
+  <line x1="196" y1="362" x2="314" y2="362" stroke="#0284c7" stroke-width="3.2"/>
+  <path d="M 156,392 L 160,382 L 194,378 L 214,365 L 260,365 L 284,380 L 344,386 Q 354,388 354,398 L 352,408 L 158,408 L 154,398 Z" fill="url(#grad-car)" stroke="#7f1d1d" stroke-width="1.6"/>
+  <polygon points="218,369 257,369 276,381 224,381" fill="#e0f2fe" stroke="#475569" stroke-width="1.2"/>
+  <polygon points="198,380 214,370 219,381" fill="#bae6fd" stroke="#475569" stroke-width="1.1"/>
+  <circle cx="196" cy="408" r="16" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="196" cy="408" r="8.5" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="196" cy="408" r="3" fill="#475569"/>
+  <circle cx="314" cy="408" r="16" fill="#1e293b" stroke="#0f172a" stroke-width="1.5"/>
+  <circle cx="314" cy="408" r="8.5" fill="#cbd5e1" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="314" cy="408" r="3" fill="#475569"/>
+  <line x1="196" y1="362" x2="196" y2="418" stroke="#0284c7" stroke-width="3.0"/>
+  <polygon points="185,422 207,422 202,406 190,406" fill="#0284c7" opacity="0.88" stroke="#0369a1" stroke-width="1.1"/>
+  <line x1="314" y1="362" x2="314" y2="418" stroke="#0284c7" stroke-width="3.0"/>
+  <polygon points="303,422 325,422 320,406 308,406" fill="#0284c7" opacity="0.88" stroke="#0369a1" stroke-width="1.1"/>
+  <rect x="200" y="427" width="112" height="22" rx="6" fill="#ffffff" stroke="#dc2626" stroke-width="1.2"/>
+  <text x="256" y="442.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#dc2626">W = 3500 lb</text>
+  <line x1="252.0" y1="314.0" x2="406" y2="402.91" stroke="#1a73e8" stroke-width="3.0"/>
+  <line x1="262.0" y1="314.0" x2="370.0" y2="314.0" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,4"/>
+  <path d="M 252,314 L 324.75,356 A 84,84 0 0,0 336,314 Z" fill="#fef3c7" fill-opacity="0.45" stroke="none"/>
+  <path d="M 324.75,356 A 84,84 0 0,0 336,314" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#arc-start-amber)" marker-end="url(#arc-end-amber)"/>
+  <text x="360" y="345" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#d97706" paint-order="stroke" stroke="#ffffff" stroke-width="4.2" stroke-linejoin="round">30°</text>
+  <circle cx="252.0" cy="314.0" r="7.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.5"/>
+  <text x="230" y="320" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">A</tspan></text>
+  <line x1="428" y1="422" x2="422" y2="445" stroke="#1e40af" stroke-width="6" stroke-linecap="round"/>
+  <line x1="432" y1="422" x2="438" y2="445" stroke="#1d4ed8" stroke-width="6" stroke-linecap="round"/>
+  <line x1="430" y1="422" x2="434" y2="399" stroke="#0f9d58" stroke-width="11" stroke-linecap="round"/>
+  <line x1="432" y1="402" x2="406" y2="402.91" stroke="#16a34a" stroke-width="4.5" stroke-linecap="round"/>
+  <circle cx="436" cy="389" r="6.5" fill="#fde68a" stroke="#1e293b" stroke-width="1.2"/>
+  <path d="M 429,388 A 7.5,7.5 0 0,1 443,388 Z" fill="#f59e0b" stroke="#1e293b" stroke-width="1"/>
+  <text x="398" y="434" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">C</tspan></text>
+</svg>

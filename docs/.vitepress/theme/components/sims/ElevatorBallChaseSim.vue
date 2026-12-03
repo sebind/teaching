@@ -19,7 +19,7 @@
     <!-- Collapsible Original PDF Figure Reference -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
-        <img :src="withBase('/images/physics/mod2/mod2_elevator_ball_shaft.png')" alt="Lecture Slide 15 Elevator and Ball Shaft Diagram" />
+        <img :src="withBase('/images/physics/mod2/mod2_elevator_ball_shaft.svg')" alt="Lecture Slide 15 Elevator and Ball Shaft Diagram" />
       </div>
       <div class="slide-ref-info">
         <span class="slide-ref-tag">Original PDF Reference · Mod 2 Part 2, Slide 15</span>

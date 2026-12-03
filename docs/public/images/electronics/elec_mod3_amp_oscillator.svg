@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 460" width="1040" height="460" role="img" aria-label="Class AB push-pull complementary output stage eliminating crossover distortion, and Wien-bridge sine-wave oscillator schematic">
+  <defs>
+    <marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-slate" markerWidth="9" markerHeight="7" refX="7.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L8.5,3.5 L0,6.4 L2,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-slate-rev" markerWidth="9" markerHeight="7" refX="1.5" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8.5,0.6 L0,3.5 L8.5,6.4 L6.5,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-crimson" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-emerald" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/>
+    </marker>
+    <linearGradient id="grad-ic" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="grad-p" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="100%" stop-color="#fecaca"/>
+    </linearGradient>
+    <linearGradient id="grad-n" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#dbeafe"/>
+    </linearGradient>
+    <linearGradient id="grad-dep" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="50%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#fef3c7"/>
+    </linearGradient>
+    
+  </defs>
+  <rect width="1040" height="460" fill="#ffffff"/>
+
+  <rect x="20" y="20" width="490" height="420" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="38" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Class AB Push-Pull Output Stage</text>
+  <rect x="353.6" y="31" width="140.4" height="22" rx="11" fill="#16a34a" fill-opacity="0.12"/>
+  <text x="423.8" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#16a34a">MOD 3 · POWER AMP</text>
+  <line x1="36" y1="60" x2="494" y2="60" stroke="#e2e8f0" stroke-width="1"/>
+  <rect x="530" y="20" width="490" height="420" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="548" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Wien-Bridge Sine Oscillator</text>
+  <rect x="914.0" y="31" width="90.0" height="22" rx="11" fill="#1a73e8" fill-opacity="0.12"/>
+  <text x="959.0" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1a73e8">BARKHAUSEN</text>
+  <line x1="546" y1="60" x2="1004" y2="60" stroke="#e2e8f0" stroke-width="1"/>
+  <line x1="148" y1="82" x2="258" y2="82" stroke="#1e293b" stroke-width="2.2"/>
+  <line x1="148" y1="346" x2="258" y2="346" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="203" cy="82" r="4" fill="#ffffff" stroke="#dc2626" stroke-width="2"/>
+  <circle cx="203" cy="346" r="4" fill="#ffffff" stroke="#1a73e8" stroke-width="2"/>
+  <text x="203" y="72" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" font-weight="700" fill="#dc2626">+V<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">CC</tspan></text>
+  <text x="203" y="365" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" font-weight="700" fill="#1a73e8">−V<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">CC</tspan></text>
+  <line x1="148" y1="82" x2="148" y2="96" stroke="#1e293b" stroke-width="2"/>
+  <path d="M 148.0,96.0 L 141.5,99.5 L 154.5,106.5 L 141.5,113.5 L 154.5,120.5 L 141.5,127.5 L 148.0,138.0" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="148" y1="138" x2="148" y2="168" stroke="#1e293b" stroke-width="2"/>
+  <text x="135" y="122" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" font-weight="700" fill="#1e293b">R<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">B1</tspan></text>
+  <polygon points="138,168 158,168 148,192" fill="#fef3c7" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="137" y1="192" x2="159" y2="192" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="148" y1="192" x2="148" y2="236" stroke="#1e293b" stroke-width="2"/>
+  <text x="163" y="185" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" font-weight="700" fill="#d97706">D<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">1</tspan></text>
+  <polygon points="138,236 158,236 148,260" fill="#fef3c7" stroke="#d97706" stroke-width="2" stroke-linejoin="round"/>
+  <line x1="137" y1="260" x2="159" y2="260" stroke="#d97706" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="148" y1="260" x2="148" y2="290" stroke="#1e293b" stroke-width="2"/>
+  <text x="163" y="253" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" font-weight="700" fill="#d97706">D<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">2</tspan></text>
+  <path d="M 148.0,290.0 L 141.5,293.5 L 154.5,300.5 L 141.5,307.5 L 154.5,314.5 L 141.5,321.5 L 148.0,332.0" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="148" y1="332" x2="148" y2="346" stroke="#1e293b" stroke-width="2"/>
+  <text x="135" y="316" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" font-weight="700" fill="#1e293b">R<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">B2</tspan></text>
+  <line x1="56" y1="214" x2="94" y2="214" stroke="#1e293b" stroke-width="2"/>
+  <line x1="95.5" y1="203.0" x2="95.5" y2="225.0" stroke="#1a73e8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="102.5" y1="203.0" x2="102.5" y2="225.0" stroke="#1a73e8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="104" y1="214" x2="148" y2="214" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="53" cy="214" r="4" fill="#ffffff" stroke="#1a73e8" stroke-width="2"/>
+  <circle cx="148" cy="214" r="3.5" fill="#1e293b"/>
+  <text x="53" y="200" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#1a73e8">v<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">in</tspan></text>
+  <text x="86" y="182" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#d97706">≈ 1.4 V</text>
+  <text x="86" y="196" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" fill="#475569">bias offset</text>
+  <circle cx="148" cy="152" r="3.5" fill="#1e293b"/>
+  <circle cx="148" cy="276" r="3.5" fill="#1e293b"/>
+  <line x1="148" y1="152" x2="228" y2="152" stroke="#1e293b" stroke-width="2"/>
+  <line x1="148" y1="276" x2="228" y2="276" stroke="#1e293b" stroke-width="2"/>
+  <circle cx="238" cy="152" r="24" fill="#ffffff" stroke="#1a73e8" stroke-width="2"/>
+  <line x1="228" y1="138" x2="228" y2="166" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="228" y1="145" x2="258" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <line x1="228" y1="159" x2="258" y2="172" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="254.5,170.5 243.5,169.5 247.5,161.5" fill="#1a73e8"/>
+  <line x1="258" y1="82" x2="258" y2="132" stroke="#1e293b" stroke-width="2"/>
+  <text x="276" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1a73e8">Q<tspan dy="2.5" font-size="72%">1</tspan><tspan dy="-2.5"> (NPN)</tspan></text>
+  <circle cx="238" cy="276" r="24" fill="#ffffff" stroke="#d97706" stroke-width="2"/>
+  <line x1="228" y1="262" x2="228" y2="290" stroke="#1e293b" stroke-width="3.2" stroke-linecap="round"/>
+  <line x1="228" y1="269" x2="258" y2="256" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="232.0,267.3 243.0,268.0 239.0,260.0" fill="#d97706"/>
+  <line x1="228" y1="283" x2="258" y2="296" stroke="#1e293b" stroke-width="2"/>
+  <line x1="258" y1="296" x2="258" y2="346" stroke="#1e293b" stroke-width="2"/>
+  <text x="272" y="330" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#d97706">Q<tspan dy="2.5" font-size="72%">2</tspan><tspan dy="-2.5"> (PNP)</tspan></text>
+  <line x1="258" y1="172" x2="258" y2="256" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="258" cy="214" r="3.5" fill="#1e293b"/>
+  <line x1="258" y1="214" x2="328" y2="214" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="332" cy="214" r="4" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="332" y="202" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13.5" font-weight="700" fill="#16a34a">v<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">out</tspan></text>
+  <circle cx="304" cy="214" r="3.5" fill="#1e293b"/>
+  <line x1="304" y1="214" x2="304" y2="228" stroke="#1e293b" stroke-width="2"/>
+  <path d="M 304.0,228.0 L 298.0,231.3 L 310.0,238.0 L 298.0,244.7 L 310.0,251.3 L 298.0,258.0 L 304.0,268.0" fill="none" stroke="#1e293b" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="304" y1="268" x2="304" y2="282" stroke="#1e293b" stroke-width="2"/>
+  <line x1="304" y1="282" x2="304" y2="292" stroke="#1e293b" stroke-width="2"/>
+  <line x1="291" y1="292" x2="317" y2="292" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="295.5" y1="297.5" x2="312.5" y2="297.5" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="300" y1="303" x2="308" y2="303" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="316" y="253" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="13" font-weight="700" fill="#1e293b">R<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">L</tspan></text>
+  <rect x="352" y="78" width="144" height="292" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="424" y="99" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#dc2626">Class B (No Diodes)</text>
+  <line x1="364" y1="154" x2="486" y2="154" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <path d="M 366.0,154.0 L 367.5,151.3 L 368.9,148.6 L 370.4,146.0 L 371.9,143.4 L 373.3,140.8 L 374.8,138.4 L 376.3,136.0 L 377.7,133.8 L 379.2,131.7 L 380.7,129.7 L 382.2,127.9 L 383.6,126.3 L 385.1,124.8 L 386.6,123.5 L 388.0,122.4 L 389.5,121.5 L 391.0,120.8 L 392.4,120.3 L 393.9,120.1 L 395.4,120.0 L 396.8,120.2 L 398.3,120.5 L 399.8,121.1 L 401.2,121.9 L 402.7,122.9 L 404.2,124.1 L 405.6,125.5 L 407.1,127.1 L 408.6,128.8 L 410.1,130.7 L 411.5,132.7 L 413.0,134.9 L 414.5,137.2 L 415.9,139.6 L 417.4,142.1 L 418.9,144.7 L 420.3,147.3 L 421.8,150.0 L 423.3,152.6 L 424.7,155.4 L 426.2,158.0 L 427.7,160.7 L 429.1,163.3 L 430.6,165.9 L 432.1,168.4 L 433.5,170.8 L 435.0,173.1 L 436.5,175.3 L 437.9,177.3 L 439.4,179.2 L 440.9,180.9 L 442.4,182.5 L 443.8,183.9 L 445.3,185.1 L 446.8,186.1 L 448.2,186.9 L 449.7,187.5 L 451.2,187.8 L 452.6,188.0 L 454.1,187.9 L 455.6,187.7 L 457.0,187.2 L 458.5,186.5 L 460.0,185.6 L 461.4,184.5 L 462.9,183.2 L 464.4,181.7 L 465.8,180.1 L 467.3,178.3 L 468.8,176.3 L 470.3,174.2 L 471.7,172.0 L 473.2,169.6 L 474.7,167.2 L 476.1,164.6 L 477.6,162.0 L 479.1,159.4 L 480.5,156.7 L 482.0,154.0" fill="none" stroke="#94a3b8" stroke-width="1.2" stroke-dasharray="3,2"/>
+  <path d="M 366.0,154.0 L 367.5,154.0 L 368.9,154.0 L 370.4,154.0 L 371.9,150.7 L 373.3,147.4 L 374.8,144.2 L 376.3,141.1 L 377.7,138.2 L 379.2,135.4 L 380.7,132.8 L 382.2,130.4 L 383.6,128.2 L 385.1,126.3 L 386.6,124.6 L 388.0,123.2 L 389.5,122.0 L 391.0,121.1 L 392.4,120.4 L 393.9,120.1 L 395.4,120.0 L 396.8,120.2 L 398.3,120.7 L 399.8,121.5 L 401.2,122.5 L 402.7,123.8 L 404.2,125.4 L 405.6,127.2 L 407.1,129.3 L 408.6,131.6 L 410.1,134.1 L 411.5,136.7 L 413.0,139.6 L 414.5,142.6 L 415.9,145.8 L 417.4,149.1 L 418.9,152.4 L 420.3,154.0 L 421.8,154.0 L 423.3,154.0 L 424.7,154.0 L 426.2,154.0 L 427.7,154.0 L 429.1,155.6 L 430.6,158.9 L 432.1,162.2 L 433.5,165.4 L 435.0,168.4 L 436.5,171.3 L 437.9,173.9 L 439.4,176.4 L 440.9,178.7 L 442.4,180.8 L 443.8,182.6 L 445.3,184.2 L 446.8,185.5 L 448.2,186.5 L 449.7,187.3 L 451.2,187.8 L 452.6,188.0 L 454.1,187.9 L 455.6,187.6 L 457.0,186.9 L 458.5,186.0 L 460.0,184.8 L 461.4,183.4 L 462.9,181.7 L 464.4,179.8 L 465.8,177.6 L 467.3,175.2 L 468.8,172.6 L 470.3,169.8 L 471.7,166.9 L 473.2,163.8 L 474.7,160.6 L 476.1,157.3 L 477.6,154.0 L 479.1,154.0 L 480.5,154.0 L 482.0,154.0" fill="none" stroke="#dc2626" stroke-width="2.4"/>
+  <circle cx="424" cy="154" r="9" fill="none" stroke="#dc2626" stroke-width="1.3" stroke-dasharray="2,2"/>
+  <text x="424" y="206" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#dc2626">Crossover Deadband</text>
+  <line x1="364" y1="220" x2="484" y2="220" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="424" y="241" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#16a34a">Class AB (D<tspan dy="2" font-size="72%">1</tspan><tspan dy="-2">, D</tspan><tspan dy="2" font-size="72%">2</tspan><tspan dy="-2"> Bias)</tspan></text>
+  <line x1="364" y1="298" x2="486" y2="298" stroke="#94a3b8" stroke-width="1" stroke-dasharray="3,2"/>
+  <path d="M 366.0,298.0 L 367.4,295.3 L 368.9,292.5 L 370.4,289.8 L 371.8,287.2 L 373.2,284.6 L 374.7,282.1 L 376.1,279.7 L 377.6,277.4 L 379.1,275.3 L 380.5,273.3 L 381.9,271.4 L 383.4,269.7 L 384.9,268.2 L 386.3,266.8 L 387.8,265.7 L 389.2,264.7 L 390.6,264.0 L 392.1,263.4 L 393.6,263.1 L 395.0,263.0 L 396.4,263.1 L 397.9,263.4 L 399.4,264.0 L 400.8,264.7 L 402.2,265.7 L 403.7,266.8 L 405.1,268.2 L 406.6,269.7 L 408.1,271.4 L 409.5,273.3 L 410.9,275.3 L 412.4,277.4 L 413.9,279.7 L 415.3,282.1 L 416.8,284.6 L 418.2,287.2 L 419.6,289.8 L 421.1,292.5 L 422.6,295.3 L 424.0,298.0" fill="none" stroke="#1a73e8" stroke-width="2.8" stroke-linecap="round"/>
+  <path d="M 424.0,298.0 L 425.4,300.7 L 426.9,303.5 L 428.4,306.2 L 429.8,308.8 L 431.2,311.4 L 432.7,313.9 L 434.1,316.3 L 435.6,318.6 L 437.1,320.7 L 438.5,322.7 L 439.9,324.6 L 441.4,326.3 L 442.9,327.8 L 444.3,329.2 L 445.8,330.3 L 447.2,331.3 L 448.6,332.0 L 450.1,332.6 L 451.6,332.9 L 453.0,333.0 L 454.4,332.9 L 455.9,332.6 L 457.4,332.0 L 458.8,331.3 L 460.2,330.3 L 461.7,329.2 L 463.1,327.8 L 464.6,326.3 L 466.1,324.6 L 467.5,322.7 L 468.9,320.7 L 470.4,318.6 L 471.9,316.3 L 473.3,313.9 L 474.8,311.4 L 476.2,308.8 L 477.6,306.2 L 479.1,303.5 L 480.6,300.7 L 482.0,298.0" fill="none" stroke="#d97706" stroke-width="2.8" stroke-linecap="round"/>
+  <text x="395" y="284" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#1a73e8">Q<tspan dy="2" font-size="72%">1</tspan></text>
+  <text x="453" y="319" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="700" fill="#d97706">Q<tspan dy="2" font-size="72%">2</tspan></text>
+  <text x="424" y="355" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="10.5" font-weight="600" fill="#16a34a">Clean Linear Sine</text>
+  <rect x="38" y="388" width="454" height="36" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.1"/>
+  <text x="265" y="411" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">Conduction Angle: <tspan fill="#16a34a">180° &lt; θ &lt; 360°</tspan>   ·   Max Efficiency <tspan fill="#1a73e8">η ≈ 50–78.5%</tspan></text>
+  <line x1="884" y1="184" x2="884" y2="98" stroke="#1a73e8" stroke-width="2.2"/>
+  <line x1="884" y1="98" x2="842" y2="98" stroke="#1a73e8" stroke-width="2.2"/>
+  <path d="M 778.0,98.0 L 782.6,91.0 L 791.7,105.0 L 800.9,91.0 L 810.0,105.0 L 819.1,91.0 L 828.3,105.0 L 842.0,98.0" fill="none" stroke="#1a73e8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="778" y1="98" x2="722" y2="98" stroke="#1a73e8" stroke-width="2.2"/>
+  <line x1="712.5" y1="86.0" x2="712.5" y2="110.0" stroke="#1a73e8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="721.5" y1="86.0" x2="721.5" y2="110.0" stroke="#1a73e8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="712" y1="98" x2="636" y2="98" stroke="#1a73e8" stroke-width="2.2"/>
+  <line x1="636" y1="98" x2="636" y2="162" stroke="#1a73e8" stroke-width="2.2"/>
+  <line x1="636" y1="162" x2="754" y2="162" stroke="#1a73e8" stroke-width="2.2"/>
+  <circle cx="636" cy="162" r="3.5" fill="#1a73e8"/>
+  <circle cx="884" cy="184" r="3.5" fill="#1e293b"/>
+  <text x="810" y="85" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#1a73e8">R</text>
+  <text x="717" y="81" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#1a73e8">C</text>
+  <text x="615" y="79" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1a73e8">Lead–Lag Network (β = ⅓)</text>
+  <line x1="636" y1="162" x2="636" y2="188" stroke="#1a73e8" stroke-width="2.2"/>
+  <line x1="594" y1="188" x2="676" y2="188" stroke="#1a73e8" stroke-width="2.2"/>
+  <line x1="594" y1="188" x2="594" y2="212" stroke="#1a73e8" stroke-width="2.2"/>
+  <path d="M 594.0,212.0 L 587.0,216.0 L 601.0,224.0 L 587.0,232.0 L 601.0,240.0 L 587.0,248.0 L 601.0,256.0 L 594.0,268.0" fill="none" stroke="#1a73e8" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="594" y1="268" x2="594" y2="294" stroke="#1a73e8" stroke-width="2.2"/>
+  <text x="580" y="245" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#1a73e8">R</text>
+  <line x1="676" y1="188" x2="676" y2="236" stroke="#1a73e8" stroke-width="2.2"/>
+  <line x1="664.0" y1="236.5" x2="688.0" y2="236.5" stroke="#1a73e8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="664.0" y1="245.5" x2="688.0" y2="245.5" stroke="#1a73e8" stroke-width="2.4" stroke-linecap="round"/>
+  <line x1="676" y1="246" x2="676" y2="294" stroke="#1a73e8" stroke-width="2.2"/>
+  <text x="693" y="245" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#1a73e8">C</text>
+  <line x1="594" y1="294" x2="676" y2="294" stroke="#1e293b" stroke-width="2"/>
+  <line x1="636" y1="294" x2="636" y2="304" stroke="#1e293b" stroke-width="2"/>
+  <line x1="623" y1="304" x2="649" y2="304" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="627.5" y1="309.5" x2="644.5" y2="309.5" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="632" y1="315" x2="640" y2="315" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round"/>
+  <polygon points="754,140 754,228 840,184" fill="url(#grad-ic)" stroke="#1e293b" stroke-width="2.3" stroke-linejoin="round"/>
+  <text x="765" y="167" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1a73e8">+</text>
+  <text x="766" y="211" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#dc2626">−</text>
+  <text x="796" y="188" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#475569">A<tspan dy="2.5" font-size="72%">v</tspan></text>
+  <line x1="840" y1="184" x2="964" y2="184" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="968" cy="184" r="4.2" fill="#ffffff" stroke="#16a34a" stroke-width="2"/>
+  <text x="968" y="170" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#16a34a">v<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">out</tspan></text>
+  <path d="M 932.0,224.0 L 933.8,221.6 L 935.6,219.3 L 937.4,217.1 L 939.2,215.3 L 941.0,213.8 L 942.8,212.7 L 944.6,212.1 L 946.5,212.0 L 948.3,212.4 L 950.1,213.2 L 951.9,214.5 L 953.7,216.2 L 955.5,218.2 L 957.3,220.4 L 959.1,222.8 L 960.9,225.2 L 962.7,227.6 L 964.5,229.8 L 966.3,231.8 L 968.1,233.5 L 969.9,234.8 L 971.7,235.6 L 973.5,236.0 L 975.4,235.9 L 977.2,235.3 L 979.0,234.2 L 980.8,232.7 L 982.6,230.9 L 984.4,228.7 L 986.2,226.4 L 988.0,224.0" fill="none" stroke="#16a34a" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="960" y="250" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11" font-weight="600" fill="#16a34a">Pure Sine (f<tspan dy="2" font-size="72%">0</tspan><tspan dy="-2">)</tspan></text>
+  <line x1="884" y1="184" x2="884" y2="258" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="884" y1="258" x2="852" y2="258" stroke="#dc2626" stroke-width="2.2"/>
+  <path d="M 786.0,258.0 L 790.7,251.0 L 800.1,265.0 L 809.6,251.0 L 819.0,265.0 L 828.4,251.0 L 837.9,265.0 L 852.0,258.0" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="786" y1="258" x2="734" y2="258" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="734" y1="258" x2="734" y2="206" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="734" y1="206" x2="754" y2="206" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="734" cy="258" r="3.5" fill="#dc2626"/>
+  <text x="819" y="246" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#dc2626">R<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">f</tspan></text>
+  <path d="M 734.0,266.0 L 727.5,269.8 L 740.5,277.5 L 727.5,285.2 L 740.5,292.8 L 727.5,300.5 L 734.0,312.0" fill="none" stroke="#dc2626" stroke-width="2.2" stroke-linejoin="round" stroke-linecap="round"/>
+  <line x1="734" y1="258" x2="734" y2="266" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="734" y1="312" x2="734" y2="322" stroke="#1e293b" stroke-width="2"/>
+  <line x1="721" y1="322" x2="747" y2="322" stroke="#1e293b" stroke-width="2.2" stroke-linecap="round"/>
+  <line x1="725.5" y1="327.5" x2="742.5" y2="327.5" stroke="#1e293b" stroke-width="2" stroke-linecap="round"/>
+  <line x1="730" y1="333" x2="738" y2="333" stroke="#1e293b" stroke-width="1.8" stroke-linecap="round"/>
+  <text x="748" y="294" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="14" font-weight="700" fill="#dc2626">R<tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" dy="2.5" font-size="72%">1</tspan></text>
+  <rect x="550" y="344" width="450" height="80" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="656" y="373" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1a73e8">f<tspan dy="3" font-size="72%">0</tspan><tspan dy="-3"> = 1 / (2πRC)</tspan></text>
+  <line x1="752" y1="353" x2="752" y2="383" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="876" y="373" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#dc2626">A<tspan dy="3" font-size="72%">v</tspan><tspan dy="-3"> = 1 + R</tspan><tspan dy="3" font-size="72%">f</tspan><tspan dy="-3">/R</tspan><tspan dy="3" font-size="72%">1</tspan><tspan dy="-3"> ≥ 3  (R</tspan><tspan dy="3" font-size="72%">f</tspan><tspan dy="-3"> ≥ 2R</tspan><tspan dy="3" font-size="72%">1</tspan><tspan dy="-3">)</tspan></text>
+  <line x1="570" y1="388" x2="980" y2="388" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="775" y="411" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e293b">Barkhausen Criteria:   <tspan fill="#1a73e8">|Aβ| = 1</tspan>   and   <tspan fill="#16a34a">∠Aβ = 0° (or 360°)</tspan></text>
+</svg>

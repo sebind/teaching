@@ -1,0 +1,193 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 520" width="1100" height="520" role="img" aria-label="The S-M-A-R&amp;T Problem-Solving Protocol: Strategy, Modeling with FBD and 3D x-y-z axes, Analysis with equilibrium equations, and Reflect &amp; Think checks">
+  <defs>
+    <marker id="arc-end-ink" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#1e293b"/></marker><marker id="arc-start-ink" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#1e293b"/></marker><marker id="arc-end-slate" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#475569"/></marker><marker id="arc-start-slate" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#475569"/></marker><marker id="arc-end-red" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#dc2626"/></marker><marker id="arc-start-red" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#dc2626"/></marker><marker id="arc-end-blue" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#1a73e8"/></marker><marker id="arc-start-blue" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#1a73e8"/></marker><marker id="arc-end-sky" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#0284c7"/></marker><marker id="arc-start-sky" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#0284c7"/></marker><marker id="arc-end-green" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#0f9d58"/></marker><marker id="arc-start-green" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#0f9d58"/></marker><marker id="arc-end-amber" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#d97706"/></marker><marker id="arc-start-amber" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#d97706"/></marker><marker id="arc-end-violet" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#7c3aed"/></marker><marker id="arc-start-violet" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#7c3aed"/></marker>
+    <pattern id="hatch-wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="hatch-ground" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="9" height="9" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#94a3b8" stroke-width="1.4"/>
+    </pattern>
+    <linearGradient id="grad-steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="grad-steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="35%" stop-color="#f1f5f9"/>
+      <stop offset="70%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="grad-plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="grad-wood-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="grad-plane-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#eff6ff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="grad-plane-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="grad-wall-cream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fed7aa" stop-opacity="0.65"/>
+    </linearGradient>
+    <radialGradient id="grad-sphere-blue" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="55%" stop-color="#1a73e8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <radialGradient id="grad-sphere-green" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </radialGradient>
+    <radialGradient id="grad-sphere-slate" cx="32%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+    <radialGradient id="grad-earth" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    
+  </defs>
+  <rect width="1100" height="520" fill="#ffffff"/>
+<text x="550" y="42" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="25" font-weight="800" fill="#1e293b">The S-M-A-R&amp;T Mechanics Problem-Solving Protocol</text>
+  <text x="550" y="66" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="500" fill="#475569">A disciplined 4-stage engineering workflow for particle statics and dynamics.</text>
+  <line x1="272" y1="177" x2="285.34" y2="177" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="butt"/>
+  <polygon points="292,177 283,180.38 285.16,177 283,173.62" fill="#94a3b8"/>
+  <rect x="28" y="88" width="240" height="178" rx="12" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.8"/>
+  <rect x="28" y="88" width="240" height="46" rx="12" fill="#1a73e8"/>
+  <rect x="28" y="120" width="240" height="14" fill="#1a73e8"/>
+  <rect x="40" y="97" width="32" height="28" rx="7" fill="#ffffff"/>
+  <text x="56" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#1a73e8">S</text>
+  <text x="82" y="116.5" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Strategy</text>
+  <text x="44" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#1e3a8a">Identify what is Given and</text>
+  <text x="44" y="185" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#1e3a8a">what you need to Find.</text>
+  <text x="44" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#1e3a8a">Count equations vs. unknowns</text>
+  <text x="44" y="231" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#1e3a8a">and select your method.</text>
+  <line x1="148" y1="266" x2="148" y2="290" stroke="#1a73e8" stroke-width="2.2"/>
+  <circle cx="148" cy="290" r="4" fill="#1a73e8"/>
+  <rect x="28" y="290" width="240" height="204" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="50" y="308" width="196" height="40" rx="8" fill="#ffffff" stroke="#1a73e8" stroke-width="1.4"/>
+  <text x="148" y="326" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1a73e8">GIVEN</text>
+  <text x="148" y="342" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">Mass m, Angles θ₁, θ₂</text>
+  <line x1="148" y1="348" x2="148" y2="362.08" stroke="#1a73e8" stroke-width="2.2" stroke-linecap="butt"/>
+  <polygon points="148,368 145,360 148,361.92 151,360" fill="#1a73e8"/>
+  <rect x="50" y="368" width="196" height="42" rx="8" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.4"/>
+  <text x="148" y="386" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#1e3a8a">PRINCIPLES &amp; DOF</text>
+  <text x="148" y="402" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">2D: 2 Eqns → 2 Unknowns</text>
+  <line x1="148" y1="410" x2="148" y2="424.08" stroke="#1a73e8" stroke-width="2.2" stroke-linecap="butt"/>
+  <polygon points="148,430 145,422 148,423.92 151,422" fill="#1a73e8"/>
+  <rect x="50" y="430" width="196" height="44" rx="8" fill="#ffffff" stroke="#0f9d58" stroke-width="1.5"/>
+  <text x="148" y="448" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="800" fill="#0f9d58">FIND</text>
+  <text x="148" y="464" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1e293b">Cable Tensions T₁, T₂</text>
+  <line x1="540" y1="177" x2="553.34" y2="177" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="butt"/>
+  <polygon points="560,177 551,180.38 553.16,177 551,173.62" fill="#94a3b8"/>
+  <rect x="296" y="88" width="240" height="178" rx="12" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.8"/>
+  <rect x="296" y="88" width="240" height="46" rx="12" fill="#0284c7"/>
+  <rect x="296" y="120" width="240" height="14" fill="#0284c7"/>
+  <rect x="308" y="97" width="32" height="28" rx="7" fill="#ffffff"/>
+  <text x="324" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#0284c7">M</text>
+  <text x="350" y="116.5" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Modeling</text>
+  <text x="312" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#0c4a6e">Isolate the particle with an</text>
+  <text x="312" y="185" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#0c4a6e">accurate Free-Body Diagram.</text>
+  <text x="312" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#0c4a6e">Define a clear right-handed</text>
+  <text x="312" y="231" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#0c4a6e">coordinate system (x, y, z).</text>
+  <line x1="416" y1="266" x2="416" y2="290" stroke="#0284c7" stroke-width="2.2"/>
+  <circle cx="416" cy="290" r="4" fill="#0284c7"/>
+  <rect x="296" y="290" width="240" height="204" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <circle cx="370" cy="384" r="46" fill="#fffbeb" stroke="#d97706" stroke-width="1.6" stroke-dasharray="5,3"/>
+  <line x1="370" y1="384" x2="335.23" y2="349.23" stroke="#dc2626" stroke-width="2.8" stroke-linecap="butt"/>
+  <polygon points="330,344 339.55,348.6 335.37,349.37 334.6,353.55" fill="#dc2626"/>
+  <line x1="370" y1="384" x2="404.36" y2="354.79" stroke="#dc2626" stroke-width="2.8" stroke-linecap="butt"/>
+  <polygon points="410,350 404.65,359.14 404.21,354.92 400.11,353.81" fill="#dc2626"/>
+  <line x1="370" y1="384" x2="370" y2="432.6" stroke="#dc2626" stroke-width="2.8" stroke-linecap="butt"/>
+  <polygon points="370,440 366.5,430 370,432.4 373.5,430" fill="#dc2626"/>
+  <circle cx="370" cy="384" r="5" fill="#1a73e8" stroke="#1e293b" stroke-width="1.2"/>
+  <text x="326" y="342" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">T</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="10.44" dy="3.48">1</tspan><tspan dy="-3.48">&#8203;</tspan></text>
+  <text x="414" y="346" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">T</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="10.44" dy="3.48">2</tspan><tspan dy="-3.48">&#8203;</tspan></text>
+  <text x="388" y="438" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="700" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">W</tspan></text>
+  <text x="370" y="476" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">Isolated FBD</text>
+  <line x1="468" y1="404" x2="510.97" y2="404" stroke="#0284c7" stroke-width="2" stroke-linecap="butt"/>
+  <polygon points="518,404 508.5,407.25 510.78,404 508.5,400.75" fill="#0284c7"/>
+  <line x1="468" y1="404" x2="468" y2="357.03" stroke="#0284c7" stroke-width="2" stroke-linecap="butt"/>
+  <polygon points="468,350 471.25,359.5 468,357.22 464.75,359.5" fill="#0284c7"/>
+  <line x1="468" y1="404" x2="442.81" y2="430.87" stroke="#0284c7" stroke-width="2" stroke-linecap="butt"/>
+  <polygon points="438,436 442.13,426.85 442.94,430.73 446.87,431.29" fill="#0284c7"/>
+  <text x="520" y="420" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">x</tspan></text>
+  <text x="456" y="356" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">y</tspan></text>
+  <text x="434" y="448" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">z</tspan></text>
+  <text x="474" y="476" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#475569">3D Axes</text>
+  <line x1="808" y1="177" x2="821.34" y2="177" stroke="#94a3b8" stroke-width="2.8" stroke-linecap="butt"/>
+  <polygon points="828,177 819,180.38 821.16,177 819,173.62" fill="#94a3b8"/>
+  <rect x="564" y="88" width="240" height="178" rx="12" fill="#dcfce7" stroke="#0f9d58" stroke-width="1.8"/>
+  <rect x="564" y="88" width="240" height="46" rx="12" fill="#0f9d58"/>
+  <rect x="564" y="120" width="240" height="14" fill="#0f9d58"/>
+  <rect x="576" y="97" width="32" height="28" rx="7" fill="#ffffff"/>
+  <text x="592" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="800" fill="#0f9d58">A</text>
+  <text x="618" y="116.5" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Analysis</text>
+  <text x="580" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#14532d">Write scalar equilibrium</text>
+  <text x="580" y="185" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#14532d">equations (ΣFₓ = 0, ΣFᵧ = 0)</text>
+  <text x="580" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#14532d">or closed force triangle, then</text>
+  <text x="580" y="231" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#14532d">solve the algebra cleanly.</text>
+  <line x1="684" y1="266" x2="684" y2="290" stroke="#0f9d58" stroke-width="2.2"/>
+  <circle cx="684" cy="290" r="4" fill="#0f9d58"/>
+  <rect x="564" y="290" width="240" height="204" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <text x="684" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="800" fill="#0f9d58">EQUILIBRIUM EQUATIONS</text>
+  <rect x="576" y="328" width="216" height="52" rx="8" fill="#ffffff" stroke="#0f9d58" stroke-width="1.4"/>
+  <text x="684" y="348" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#64748b">Horizontal Balance (ΣFₓ = 0)</text>
+  <text x="684" y="369" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.2" font-weight="700" fill="#1e293b">T₂ cos θ₂ − T₁ cos θ₁ = 0</text>
+  <rect x="576" y="392" width="216" height="52" rx="8" fill="#ffffff" stroke="#0f9d58" stroke-width="1.4"/>
+  <text x="684" y="412" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#64748b">Vertical Balance (ΣFᵧ = 0)</text>
+  <text x="684" y="433" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="700" fill="#1e293b">T₁ sin θ₁ + T₂ sin θ₂ − W = 0</text>
+  <rect x="590" y="455" width="188" height="26" rx="7" fill="#dcfce7"/>
+  <text x="684" y="472.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#14532d">Solve simultaneously → T₁, T₂</text>
+  <rect x="832" y="88" width="240" height="178" rx="12" fill="#fee2e2" stroke="#dc2626" stroke-width="1.8"/>
+  <rect x="832" y="88" width="240" height="46" rx="12" fill="#dc2626"/>
+  <rect x="832" y="120" width="240" height="14" fill="#dc2626"/>
+  <rect x="844" y="97" width="48" height="28" rx="7" fill="#ffffff"/>
+  <text x="868" y="116" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#dc2626">R&amp;T</text>
+  <text x="902" y="116.5" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#ffffff">Reflect &amp; Think</text>
+  <text x="848" y="162" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#7f1d1d">Check units ([N], not kg),</text>
+  <text x="848" y="185" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#7f1d1d">verify cable tension (T ≥ 0),</text>
+  <text x="848" y="208" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#7f1d1d">and test whether magnitudes</text>
+  <text x="848" y="231" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.8" font-weight="500" fill="#7f1d1d">make real-world sense.</text>
+  <line x1="952" y1="266" x2="952" y2="290" stroke="#dc2626" stroke-width="2.2"/>
+  <circle cx="952" cy="290" r="4" fill="#dc2626"/>
+  <rect x="832" y="290" width="240" height="204" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.4"/>
+  <rect x="844" y="306" width="216" height="50" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="864" cy="331" r="13" fill="#dcfce7" stroke="#0f9d58" stroke-width="1.4"/>
+  <text x="864" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#0f9d58">✓</text>
+  <text x="886" y="327" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Dimensional Check</text>
+  <text x="886" y="345" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">[N] = [kg·m/s²]  (W = mg)</text>
+  <rect x="844" y="366" width="216" height="50" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="864" cy="391" r="13" fill="#dbeafe" stroke="#1a73e8" stroke-width="1.4"/>
+  <text x="864" y="396" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#1a73e8">✓</text>
+  <text x="886" y="387" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Physical Sense</text>
+  <text x="886" y="405" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Flexible cables: T ≥ 0</text>
+  <rect x="844" y="426" width="216" height="50" rx="9" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <circle cx="864" cy="451" r="13" fill="#fef3c7" stroke="#d97706" stroke-width="1.4"/>
+  <text x="864" y="456" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="800" fill="#d97706">✓</text>
+  <text x="886" y="447" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1e293b">Engineering Insight</text>
+  <text x="886" y="465" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Check limits &amp; sig figs</text>
+</svg>

@@ -1,0 +1,115 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 440" width="1060" height="440" role="img" aria-label="Graphical differentiation via tangent slopes connecting x-t to v-t and v-t to a-t">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="1060" height="440" fill="#ffffff"/>
+<rect x="18" y="16" width="1024" height="408" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="42.0" y="46.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="start">Graphical Differentiation: Tangent Slopes of Motion Curves</text>
+<path d="M 64.00,355.21 L 67.28,354.75 L 70.57,354.16 L 73.85,353.44 L 77.14,352.59 L 80.42,351.61 L 83.71,350.50 L 86.99,349.27 L 90.28,347.92 L 93.56,346.44 L 96.85,344.84 L 100.13,343.13 L 103.42,341.29 L 106.70,339.34 L 109.99,337.28 L 113.27,335.10 L 116.56,332.81 L 119.84,330.41 L 123.12,327.90 L 126.41,325.29 L 129.69,322.57 L 132.98,319.74 L 136.26,316.81 L 139.55,313.78 L 142.83,310.65 L 146.12,307.42 L 149.40,304.09 L 152.69,300.67 L 155.97,297.16 L 159.26,293.55 L 162.54,289.85 L 165.83,286.05 L 169.11,282.18 L 172.40,278.21 L 175.68,274.16 L 178.97,270.02 L 182.25,265.81 L 185.53,261.51 L 188.82,257.13 L 192.10,252.67 L 195.39,248.14 L 198.67,243.53 L 201.96,238.85 L 205.24,234.09 L 208.53,229.26 L 211.81,224.37 L 215.10,219.41 L 218.38,214.38 L 221.67,209.28 L 224.95,204.12 L 228.24,198.90 L 231.52,193.62 L 234.81,188.28 L 238.09,182.88 L 241.38,177.43 L 244.66,171.92 L 247.94,166.36 L 251.23,160.74 L 254.51,155.08 L 257.80,149.36 L 261.08,143.60" fill="none" stroke="#1a73e8" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="94.8" y1="366.2" x2="248.8" y2="192.8" stroke="#0f9d58" stroke-width="2.2"/>
+<circle cx="160.8" cy="291.9" r="4.5" fill="#ffffff" stroke="#1a73e8" stroke-width="2.2"/>
+<line x1="160.8" y1="365.0" x2="160.8" y2="291.9" stroke="#475569" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="160.8" y1="291.9" x2="188.8" y2="291.9" stroke="#475569" stroke-width="1.3"/>
+<line x1="178.8" y1="316.4" x2="178.8" y2="293.9" stroke="#1a73e8" stroke-width="1.6" marker-end="url(#arr-blue-sm)"/>
+<line x1="178.8" y1="340.4" x2="178.8" y2="363.0" stroke="#1a73e8" stroke-width="1.6" marker-end="url(#arr-blue-sm)"/>
+<text x="178.8" y="333.4" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">x</text>
+<text x="254.8" y="212.8" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#0f9d58" text-anchor="middle" transform="rotate(-48.4 254.8 212.8)">Slope</text>
+<path d="M 412.00,349.49 L 415.34,344.14 L 418.69,338.86 L 422.03,333.63 L 425.38,328.46 L 428.72,323.36 L 432.07,318.31 L 435.41,313.32 L 438.76,308.40 L 442.10,303.53 L 445.44,298.72 L 448.79,293.97 L 452.13,289.28 L 455.48,284.65 L 458.82,280.09 L 462.17,275.58 L 465.51,271.13 L 468.86,266.74 L 472.20,262.41 L 475.54,258.14 L 478.89,253.93 L 482.23,249.78 L 485.58,245.69 L 488.92,241.66 L 492.27,237.69 L 495.61,233.78 L 498.96,229.93 L 502.30,226.14 L 505.64,222.41 L 508.99,218.74 L 512.33,215.12 L 515.68,211.57 L 519.02,208.08 L 522.37,204.65 L 525.71,201.28 L 529.06,197.97 L 532.40,194.71 L 535.74,191.52 L 539.09,188.39 L 542.43,185.31 L 545.78,182.30 L 549.12,179.35 L 552.47,176.45 L 555.81,173.62 L 559.16,170.85 L 562.50,168.13 L 565.84,165.48 L 569.19,162.89 L 572.53,160.35 L 575.88,157.88 L 579.22,155.46 L 582.57,153.11 L 585.91,150.81 L 589.26,148.58 L 592.60,146.40 L 595.94,144.28 L 599.29,142.23 L 602.63,140.23 L 605.98,138.30 L 609.32,136.42 L 612.67,134.60" fill="none" stroke="#0f9d58" stroke-width="3.6" stroke-linecap="round"/>
+<line x1="438.8" y1="295.3" x2="600.8" y2="118.7" stroke="#dc2626" stroke-width="2.2"/>
+<circle cx="508.8" cy="219.0" r="4.5" fill="#ffffff" stroke="#0f9d58" stroke-width="2.2"/>
+<line x1="508.8" y1="365.0" x2="508.8" y2="219.0" stroke="#475569" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="508.8" y1="219.0" x2="536.8" y2="219.0" stroke="#475569" stroke-width="1.3"/>
+<line x1="526.8" y1="279.0" x2="526.8" y2="221.0" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arr-ink-sm)"/>
+<line x1="526.8" y1="305.0" x2="526.8" y2="363.0" stroke="#0f9d58" stroke-width="1.6" marker-end="url(#arr-ink-sm)"/>
+<text x="526.8" y="297.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">v</text>
+<text x="588.8" y="108.7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#dc2626" text-anchor="middle" transform="rotate(-47.5 588.8 108.7)">Slope</text>
+<path d="M 760.00,142.27 L 763.34,144.75 L 766.69,147.22 L 770.03,149.70 L 773.38,152.18 L 776.72,154.66 L 780.07,157.14 L 783.41,159.62 L 786.76,162.10 L 790.10,164.57 L 793.44,167.05 L 796.79,169.53 L 800.13,172.01 L 803.48,174.49 L 806.82,176.97 L 810.17,179.45 L 813.51,181.92 L 816.86,184.40 L 820.20,186.88 L 823.54,189.36 L 826.89,191.84 L 830.23,194.32 L 833.58,196.80 L 836.92,199.27 L 840.27,201.75 L 843.61,204.23 L 846.96,206.71 L 850.30,209.19 L 853.64,211.67 L 856.99,214.15 L 860.33,216.63 L 863.68,219.10 L 867.02,221.58 L 870.37,224.06 L 873.71,226.54 L 877.06,229.02 L 880.40,231.50 L 883.74,233.98 L 887.09,236.45 L 890.43,238.93 L 893.78,241.41 L 897.12,243.89 L 900.47,246.37 L 903.81,248.85 L 907.16,251.33 L 910.50,253.80 L 913.84,256.28 L 917.19,258.76 L 920.53,261.24 L 923.88,263.72 L 927.22,266.20 L 930.57,268.68 L 933.91,271.16 L 937.26,273.63 L 940.60,276.11 L 943.94,278.59 L 947.29,281.07 L 950.63,283.55 L 953.98,286.03 L 957.32,288.51 L 960.67,290.98" fill="none" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round"/>
+<circle cx="856.8" cy="214.0" r="4.5" fill="#ffffff" stroke="#dc2626" stroke-width="2.2"/>
+<line x1="856.8" y1="365.0" x2="856.8" y2="214.0" stroke="#475569" stroke-width="1.4" stroke-dasharray="5,4"/>
+<line x1="828.8" y1="214.0" x2="856.8" y2="214.0" stroke="#475569" stroke-width="1.3"/>
+<line x1="838.8" y1="276.5" x2="838.8" y2="216.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr-ink-sm)"/>
+<line x1="838.8" y1="302.5" x2="838.8" y2="363.0" stroke="#dc2626" stroke-width="1.6" marker-end="url(#arr-ink-sm)"/>
+<text x="838.8" y="294.5" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">a</text>
+<text x="326.0" y="226.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="400" fill="#0f9d58" text-anchor="middle" font-style="italic">dx</text>
+<line x1="312.0" y1="232.0" x2="340.0" y2="232.0" stroke="#0f9d58" stroke-width="1.6"/>
+<text x="326.0" y="249.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="400" fill="#0f9d58" text-anchor="middle" font-style="italic">dt</text>
+<text x="356.0" y="237.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start" font-style="italic">= v</text>
+<path d="M 252.8,202.8 C 286.8,217.8 278.0,230.0 306.0,232.0" fill="none" stroke="#0f9d58" stroke-width="1.9" marker-end="url(#arr-green-sm)"/>
+<path d="M 386.0,234.0 C 453.0,240.0 478.8,292.0 514.8,292.0" fill="none" stroke="#0f9d58" stroke-width="1.9" marker-end="url(#arr-green-sm)"/>
+<text x="680.0" y="226.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="400" fill="#dc2626" text-anchor="middle" font-style="italic">dv</text>
+<line x1="666.0" y1="232.0" x2="694.0" y2="232.0" stroke="#dc2626" stroke-width="1.6"/>
+<text x="680.0" y="249.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="400" fill="#dc2626" text-anchor="middle" font-style="italic">dt</text>
+<text x="710.0" y="237.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#dc2626" text-anchor="start" font-style="italic">= a</text>
+<path d="M 604.8,126.7 C 636.8,140.7 640.0,228.0 660.0,232.0" fill="none" stroke="#dc2626" stroke-width="1.9" marker-end="url(#arr-red-sm)"/>
+<path d="M 740.0,234.0 C 792.0,244.0 781.8,289.5 826.8,289.5" fill="none" stroke="#dc2626" stroke-width="1.9" marker-end="url(#arr-red-sm)"/>
+<line x1="64.0" y1="365.0" x2="64.0" y2="92.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<line x1="64.0" y1="365.0" x2="297.0" y2="365.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<text x="50.0" y="104.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="end" font-style="italic">x</text>
+<text x="293.0" y="387.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t</text>
+<text x="160.8" y="387.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+<line x1="412.0" y1="365.0" x2="412.0" y2="92.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<line x1="412.0" y1="365.0" x2="645.0" y2="365.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<text x="398.0" y="104.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="end" font-style="italic">v</text>
+<text x="641.0" y="387.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t</text>
+<text x="508.8" y="387.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+<line x1="760.0" y1="365.0" x2="760.0" y2="92.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<line x1="760.0" y1="365.0" x2="993.0" y2="365.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<text x="746.0" y="104.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="end" font-style="italic">a</text>
+<text x="989.0" y="387.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t</text>
+<text x="856.8" y="387.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+</svg>

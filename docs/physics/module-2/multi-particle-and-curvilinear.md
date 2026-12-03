@@ -1,3 +1,8 @@
+---
+title: 2.2 Multi-Particle Systems & Curvilinear Motion
+description: Relative rectilinear kinematics, dependent block-and-pulley cable constraints, curvilinear velocity tangency, and the velocity-space Hodograph.
+---
+
 # 2.2 Multi-Particle Systems & Curvilinear Motion
 
 In Chapter 2.1, we focused on the motion of a solitary particle along a single rectilinear coordinate axis. In real-world engineering systems, however, machines consist of **multiple interacting components**—such as elevators connected to counterweights, or high-speed robotic manipulators tracing curved paths through 3D space.
@@ -58,10 +63,10 @@ To solve any block-and-pulley dependent motion problem without guessing signs, f
 Consider block $A$ connected to block $B$ by a single inextensible cable passing over a fixed pulley and a movable pulley supporting block $B$:
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_pulley_dof.png"
+  src="/images/physics/mod2/mod2_pulley_dof.svg"
   caption="Dependent pulley-block cable constraints comparing a 1-DOF hoist (xA + 2xB = constant) with a 2-DOF three-block system (2xA + 2xB + xC = constant)."
   slide="Mod 2 Part 2 · Slide 14"
-  max-width="640px"
+  maxWidth="820px"
 />
 
 1. **Datum:** Choose the horizontal ceiling as the fixed datum ($x = 0$, positive downward).
@@ -113,10 +118,10 @@ Neglecting air drag and taking $g = 9.81\text{ m/s}^2$:
 3. Determine the relative velocity $v_{B/E}$ of the ball with respect to the platform at the moment of impact.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_elevator_ball_shaft.png"
+  src="/images/physics/mod2/mod2_elevator_ball_shaft.svg"
   caption="Worked Problem: Ball thrown vertically upward at 18 m/s from y₀ = 12 m intercepting an open-platform elevator ascending steadily at 2 m/s from y₀ = 5 m."
   slide="Mod 2 Part 2 · Slide 15"
-  max-width="680px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -159,13 +164,14 @@ t = \frac{16 + 19.833}{9.81} = \frac{35.833}{9.81} \approx \mathbf{3.653\text{ s
 $$
 
 #### Step 4: Elevation of Impact
-Substitute $t = 3.653\text{ s}$ into the elevator equation:
+Substitute $t = 3.653\text{ s}$ (exact $3.6527\text{ s}$) into the elevator equation:
 $$
-y = y_E(3.653) = 5 + 2(3.653) = 5 + 7.306 = \mathbf{12.31\text{ m}} \approx \mathbf{12.30\text{ m}}
+y = y_E(3.653) = 5 + 2(3.653) = 5 + 7.306 \approx \mathbf{12.31\text{ m}}
 $$
-- Verification via ball equation:
+*(Note: Substituting the textbook's rounded timestamp $t = 3.65\text{ s}$ gives $y_E = 5 + 2(3.65) = 12.30\text{ m}$.)*
+- Verification via ball equation (using unrounded $t = 3.6527\text{ s}$):
   $$
-  y_B(3.653) = 12 + 18(3.653) - 4.905(3.653)^2 = 12 + 65.754 - 65.454 = 12.30\text{ m} \quad \checkmark
+  y_B(3.6527) = 12 + 18(3.6527) - 4.905(3.6527)^2 = 12 + 65.749 - 65.443 \approx 12.31\text{ m} \quad \checkmark
   $$
 
 #### Step 5: Velocity of Ball & Relative Velocity at Impact
@@ -175,13 +181,13 @@ $$
   $$
 - **Velocity of Ball:**
   $$
-  v_B(t) = v_{B0} - gt = 18 - 9.81(3.653) = 18 - 35.836 = -17.836\text{ m/s}
+  v_B(t) = v_{B0} - gt = 18 - 9.81(3.6527) = 18 - 35.833 = -17.833\text{ m/s}
   $$
 - **Relative Velocity $v_{B/E}$:**
   $$
-  v_{B/E} = v_B - v_E = -17.836\text{ m/s} - (+2.00\text{ m/s}) = \mathbf{-19.84\text{ m/s}} \approx \mathbf{-19.81\text{ m/s}}
+  v_{B/E} = v_B - v_E = -17.833\text{ m/s} - (+2.00\text{ m/s}) \approx \mathbf{-19.83\text{ m/s}} \quad \left(\text{exact } -\sqrt{393.34}\text{ m/s}\right)
   $$
-  To an observer riding on the elevator, the ball smashes into the floor at a relative downward speed of **$19.8\text{ m/s}$**!
+  To an observer riding on the elevator, the ball strikes the platform at a relative downward speed of **$19.8\text{ m/s}$**!
 :::
 
 ### Interactive Simulation: Elevator & Thrown Ball Intercept
@@ -196,10 +202,10 @@ Animate the exact two-particle shaft problem from Slide 15 below—scrub through
 When a particle moves along a curved path in two or three dimensions, its position vector changes in both **magnitude** and **direction**.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_curvilinear_3d.png"
+  src="/images/physics/mod2/mod2_curvilinear_3d.svg"
   caption="3D Curvilinear Kinematics: position vector r(t), secant displacement Δr, average velocity Δr/Δt, and instantaneous velocity v tangent to the trajectory."
   slide="Mod 2 Part 2 · Slide 16"
-  max-width="760px"
+  maxWidth="840px"
 />
 
 ### Position & Displacement
@@ -251,10 +257,10 @@ Because velocity $\mathbf{v}$ is a vector, $\mathbf{a}$ accounts for:
 To understand the direction of $\mathbf{a}$, Sir William Rowan Hamilton introduced the **Hodograph**:
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_hodograph_vectors.png"
+  src="/images/physics/mod2/mod2_hodograph_vectors.svg"
   caption="Velocity change Δv, the velocity-space Hodograph curve, and instantaneous acceleration a pointing tangent to the hodograph (toward the concave side of the physical path)."
   slide="Mod 2 Part 2 · Slide 18"
-  max-width="760px"
+  maxWidth="820px"
 />
 
 1. Pick a fixed origin $O'$.

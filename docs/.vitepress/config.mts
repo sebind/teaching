@@ -1,10 +1,27 @@
 import { defineConfig } from 'vitepress';
 
 export default defineConfig({
+  lang: 'en-US',
   base: '/teaching/',
   title: 'PSG IAS Courseware',
   description: 'Interactive Engineering Mechanics & Electronics Courseware — Dr. Sebin Devasia',
+  lastUpdated: true,
+  sitemap: {
+    hostname: 'https://sebind.github.io/teaching/'
+  },
   head: [
+    ['link', { rel: 'icon', type: 'image/svg+xml', href: '/teaching/favicon.svg' }],
+    ['meta', { name: 'theme-color', content: '#1a73e8' }],
+    ['meta', { property: 'og:type', content: 'website' }],
+    ['meta', { property: 'og:site_name', content: 'PSG IAS Courseware' }],
+    ['meta', { property: 'og:title', content: 'PSG IAS Engineering Courseware Portal' }],
+    [
+      'meta',
+      {
+        property: 'og:description',
+        content: 'Interactive Engineering Mechanics (23IM102) & Basics of Electronics (23IR202) courseware by Dr. Sebin Devasia at PSG Institute of Advanced Studies.'
+      }
+    ],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
     ['link', { rel: 'preconnect', href: 'https://fonts.gstatic.com', crossorigin: '' }],
     [
@@ -24,7 +41,16 @@ export default defineConfig({
   ],
   vite: {
     build: {
-      chunkSizeWarningLimit: 2500
+      chunkSizeWarningLimit: 1200,
+      rollupOptions: {
+        output: {
+          manualChunks(id) {
+            if (id.includes('node_modules/three')) {
+              return 'three-vendor';
+            }
+          }
+        }
+      }
     }
   },
   markdown: {

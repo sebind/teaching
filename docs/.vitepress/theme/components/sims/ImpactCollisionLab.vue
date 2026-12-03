@@ -22,14 +22,14 @@
         <template v-if="impactMode === 'direct'">
           <figure class="ref-fig-box">
             <img
-              :src="withBase('/images/physics/mod5/mod5_fig13_21_three_stages_impact.png')"
+              :src="withBase('/images/physics/mod5/mod5_fig13_21_three_stages_impact.svg')"
               alt="Fig. 13.21 Three stages of direct central impact"
             />
             <figcaption>Fig. 13.21 · Three Stages (<em>v</em><sub>A</sub>, <em>u</em>, <em>v</em>′<sub>A</sub>)</figcaption>
           </figure>
           <figure class="ref-fig-box">
             <img
-              :src="withBase('/images/physics/mod5/mod5_fig13_22_deformation_restitution.png')"
+              :src="withBase('/images/physics/mod5/mod5_fig13_22_deformation_restitution.svg')"
               alt="Fig. 13.22 Period of deformation and period of restitution impulses"
             />
             <figcaption>Fig. 13.22 · ∫<em>P dt</em> &amp; ∫<em>R dt</em> Impulses</figcaption>
@@ -39,14 +39,14 @@
         <template v-else-if="impactMode === 'oblique'">
           <figure class="ref-fig-box">
             <img
-              :src="withBase('/images/physics/mod5/mod5_fig13_23_oblique_velocities.png')"
+              :src="withBase('/images/physics/mod5/mod5_fig13_23_oblique_velocities.svg')"
               alt="Fig. 13.23 Oblique central impact velocities along n and t axes"
             />
             <figcaption>Fig. 13.23 · Line of Impact (<em>n</em>) &amp; Plane (<em>t</em>)</figcaption>
           </figure>
           <figure class="ref-fig-box">
             <img
-              :src="withBase('/images/physics/mod5/mod5_fig13_24_oblique_impulse_diagram.png')"
+              :src="withBase('/images/physics/mod5/mod5_fig13_24_oblique_impulse_diagram.svg')"
               alt="Fig. 13.24 Oblique impact impulse-momentum diagram"
             />
             <figcaption>Fig. 13.24 · Internal Normal Impulse ±<strong>F</strong>Δ<em>t</em></figcaption>
@@ -56,14 +56,14 @@
         <template v-else-if="impactMode === 'constrained'">
           <figure class="ref-fig-box">
             <img
-              :src="withBase('/images/physics/mod5/mod5_fig13_25_constrained_block_ball.png')"
+              :src="withBase('/images/physics/mod5/mod5_fig13_25_constrained_block_ball.svg')"
               alt="Fig. 13.25 Constrained wooden wedge block A on rollers struck by sphere B"
             />
             <figcaption>Fig. 13.25 · Constrained Block <em>A</em> &amp; Sphere <em>B</em></figcaption>
           </figure>
           <figure class="ref-fig-box">
             <img
-              :src="withBase('/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.png')"
+              :src="withBase('/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.svg')"
               alt="Fig. 13.26 Constrained impact impulse-momentum diagram showing vertical floor impulse"
             />
             <figcaption>Fig. 13.26 · Floor Reaction Impulse <strong>F</strong><sub>ext</sub>Δ<em>t</em></figcaption>
@@ -73,7 +73,7 @@
         <template v-else>
           <figure class="ref-fig-box">
             <img
-              :src="withBase('/images/physics/mod5/mod5_photo13_5_tennis_ball_bounce.png')"
+              :src="withBase('/images/physics/mod5/mod5_photo13_5_tennis_ball_bounce.jpg')"
               alt="Photo 13.5 Stroboscopic photograph of a bouncing tennis ball"
             />
             <figcaption>Photo 13.5 · Stroboscopic Bouncing Tennis Ball</figcaption>

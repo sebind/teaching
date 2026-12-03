@@ -1,0 +1,129 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" width="1080" height="420" role="img" aria-label="3D curvilinear kinematics: position vectors, displacement chord, average secant velocity, and tangent instantaneous velocity">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="1080" height="420" fill="#ffffff"/>
+<rect x="24" y="24" width="328" height="372" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="188.0" y="52.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="middle">(a) Position &amp; Displacement</text>
+<line x1="100" y1="309" x2="100" y2="86" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="100" y1="309" x2="312" y2="309" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="100" y1="309" x2="52" y2="369" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="86.0" y="96.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">y</text>
+<text x="316.0" y="327.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x</text>
+<text x="48.0" y="382.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">z</text>
+<text x="84.0" y="313.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">O</text>
+<path d="M 178.00,301.00 L 181.56,298.25 L 185.05,295.40 L 188.46,292.46 L 191.80,289.41 L 195.06,286.27 L 198.25,283.02 L 201.36,279.68 L 204.40,276.24 L 207.36,272.70 L 210.25,269.06 L 213.06,265.33 L 215.80,261.49 L 218.46,257.56 L 221.05,253.52 L 223.56,249.39 L 226.00,245.16 L 228.36,240.83 L 230.65,236.40 L 232.86,231.88 L 235.00,227.25 L 237.06,222.53 L 239.05,217.70 L 240.96,212.78 L 242.80,207.76 L 244.56,202.64 L 246.25,197.42 L 247.86,192.11 L 249.40,186.69 L 250.86,181.18 L 252.25,175.56 L 253.56,169.85 L 254.80,164.04 L 255.96,158.13 L 257.05,152.12 L 258.06,146.02 L 259.00,139.81 L 259.86,133.51 L 260.65,127.10 L 261.36,120.60 L 262.00,114.00" fill="none" stroke="#475569" stroke-width="2"/>
+<line x1="100" y1="309" x2="216.1" y2="255.9" stroke="#1a73e8" stroke-width="3" marker-end="url(#arr-blue)"/>
+<line x1="100" y1="309" x2="246.8" y2="179.3" stroke="#1a73e8" stroke-width="3" marker-end="url(#arr-blue)"/>
+<line x1="222.1" y1="251.9" x2="249.8" y2="178.3" stroke="#0f9d58" stroke-width="3.2" marker-end="url(#arr-green)"/>
+<text x="167.0" y="298.4" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#1a73e8" text-anchor="start">r</text>
+<text x="162.4" y="235.1" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#1a73e8" text-anchor="start">r′</text>
+<text x="207.4" y="206.6" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="start" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">Δr</text>
+<text x="259.4" y="222.6" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#475569" text-anchor="start" font-style="italic">Δs</text>
+<text x="236.1" y="265.9" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P</text>
+<text x="264.8" y="177.3" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P′</text>
+<text x="188.0" y="374.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f9d58" text-anchor="middle">Chord Δr = r′ − r (displacement)</text>
+<circle cx="222.1" cy="251.9" r="5.8" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<circle cx="252.8" cy="173.3" r="5.8" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<circle cx="100" cy="309" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+<rect x="376" y="24" width="328" height="372" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="540.0" y="52.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="middle">(b) Average Velocity</text>
+<line x1="452" y1="309" x2="452" y2="86" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="452" y1="309" x2="664" y2="309" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="452" y1="309" x2="404" y2="369" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="438.0" y="96.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">y</text>
+<text x="668.0" y="327.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x</text>
+<text x="400.0" y="382.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">z</text>
+<text x="436.0" y="313.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">O</text>
+<path d="M 530.00,301.00 L 533.56,298.25 L 537.05,295.40 L 540.46,292.46 L 543.80,289.41 L 547.06,286.27 L 550.25,283.02 L 553.36,279.68 L 556.40,276.24 L 559.36,272.70 L 562.25,269.06 L 565.06,265.33 L 567.80,261.49 L 570.46,257.56 L 573.05,253.52 L 575.56,249.39 L 578.00,245.16 L 580.36,240.83 L 582.65,236.40 L 584.86,231.88 L 587.00,227.25 L 589.06,222.53 L 591.05,217.70 L 592.96,212.78 L 594.80,207.76 L 596.56,202.64 L 598.25,197.42 L 599.86,192.11 L 601.40,186.69 L 602.86,181.18 L 604.25,175.56 L 605.56,169.85 L 606.80,164.04 L 607.96,158.13 L 609.05,152.12 L 610.06,146.02 L 611.00,139.81 L 611.86,133.51 L 612.65,127.10 L 613.36,120.60 L 614.00,114.00" fill="none" stroke="#475569" stroke-width="2"/>
+<line x1="452" y1="309" x2="568.1" y2="255.9" stroke="#1a73e8" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+<line x1="452" y1="309" x2="598.8" y2="179.3" stroke="#1a73e8" stroke-width="2.6" marker-end="url(#arr-blue)"/>
+<line x1="574.1" y1="251.9" x2="625.9" y2="119.3" stroke="#0f9d58" stroke-width="3.4" marker-end="url(#arr-green)"/>
+<text x="519.0" y="298.4" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#1a73e8" text-anchor="start">r</text>
+<text x="514.4" y="235.1" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#1a73e8" text-anchor="start">r′</text>
+<text x="588.1" y="265.9" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P</text>
+<text x="616.8" y="181.3" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P′</text>
+<text x="563.9" y="125.3" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="700" fill="#0f9d58" text-anchor="middle">Δr</text>
+<line x1="549.9" y1="131.3" x2="577.9" y2="131.3" stroke="#0f9d58" stroke-width="1.6"/>
+<text x="563.9" y="147.3" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#0f9d58" text-anchor="middle" font-style="italic">Δt</text>
+<text x="540.0" y="374.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f9d58" text-anchor="middle">Secant average velocity Δr / Δt</text>
+<circle cx="574.1" cy="251.9" r="5.8" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<circle cx="604.8" cy="173.3" r="5.8" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<circle cx="452" cy="309" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+<rect x="728" y="24" width="328" height="372" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="892.0" y="52.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="middle">(c) Instantaneous Velocity</text>
+<line x1="804" y1="309" x2="804" y2="86" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="804" y1="309" x2="1016" y2="309" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="804" y1="309" x2="756" y2="369" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="790.0" y="96.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">y</text>
+<text x="1020.0" y="327.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x</text>
+<text x="752.0" y="382.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">z</text>
+<text x="788.0" y="313.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">O</text>
+<path d="M 882.00,301.00 L 885.56,298.25 L 889.05,295.40 L 892.46,292.46 L 895.80,289.41 L 899.06,286.27 L 902.25,283.02 L 905.36,279.68 L 908.40,276.24 L 911.36,272.70 L 914.25,269.06 L 917.06,265.33 L 919.80,261.49 L 922.46,257.56 L 925.05,253.52 L 927.56,249.39 L 930.00,245.16 L 932.36,240.83 L 934.65,236.40 L 936.86,231.88 L 939.00,227.25 L 941.06,222.53 L 943.05,217.70 L 944.96,212.78 L 946.80,207.76 L 948.56,202.64 L 950.25,197.42 L 951.86,192.11 L 953.40,186.69 L 954.86,181.18 L 956.25,175.56 L 957.56,169.85 L 958.80,164.04 L 959.96,158.13 L 961.05,152.12 L 962.06,146.02 L 963.00,139.81 L 963.86,133.51 L 964.65,127.10 L 965.36,120.60 L 966.00,114.00" fill="none" stroke="#475569" stroke-width="2"/>
+<line x1="804" y1="309" x2="920.1" y2="255.9" stroke="#1a73e8" stroke-width="3" marker-end="url(#arr-blue)"/>
+<text x="861.0" y="272.4" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#1a73e8" text-anchor="start">r</text>
+<line x1="926.1" y1="251.9" x2="986.0" y2="153.8" stroke="#0f9d58" stroke-width="3.6" marker-end="url(#arr-green)"/>
+<circle cx="889.0" cy="295.4" r="3.4" fill="#1e293b"/>
+<text x="893.0" y="315.4" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">P<tspan dy="3" font-size="72%">0</tspan></text>
+<text x="929.6" y="289.6" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#475569" text-anchor="start" font-style="italic">s</text>
+<text x="940.1" y="263.9" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">P</text>
+<text x="972.0" y="143.8" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58" text-anchor="end" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">v = dr/dt</text>
+<text x="892.0" y="374.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f9d58" text-anchor="middle">Tangent instantaneous velocity v = dr/dt</text>
+<circle cx="926.1" cy="251.9" r="6" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.3"/>
+<circle cx="804" cy="309" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2"/>
+</svg>

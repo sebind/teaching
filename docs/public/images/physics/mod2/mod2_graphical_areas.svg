@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 440" width="1060" height="440" role="img" aria-label="Graphical integration via definite areas under a-t and v-t curves with smooth connecting arrows">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="1060" height="440" fill="#ffffff"/>
+<rect x="18" y="16" width="1024" height="408" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="42.0" y="46.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="start">Graphical Integration: Definite Areas Under Motion Curves</text>
+<path d="M 124.92,345.00 L 124.92,189.53 L 128.07,191.57 L 131.22,193.62 L 134.38,195.66 L 137.53,197.71 L 140.68,199.75 L 143.84,201.80 L 146.99,203.85 L 150.14,205.89 L 153.30,207.94 L 156.45,209.99 L 159.60,212.03 L 162.76,214.08 L 165.91,216.12 L 169.06,218.17 L 172.22,220.21 L 175.37,222.26 L 178.52,224.31 L 181.68,226.35 L 184.83,228.40 L 187.98,230.44 L 191.14,232.49 L 194.29,234.54 L 197.44,236.58 L 200.60,238.63 L 203.75,240.68 L 203.75,345.00 Z" fill="#fee2e2" stroke="none"/>
+<line x1="124.9" y1="345.0" x2="124.9" y2="189.5" stroke="#dc2626" stroke-width="1.5"/>
+<line x1="203.8" y1="345.0" x2="203.8" y2="240.7" stroke="#dc2626" stroke-width="1.5"/>
+<path d="M 64.00,150.00 L 67.40,152.21 L 70.81,154.42 L 74.21,156.63 L 77.62,158.84 L 81.02,161.04 L 84.43,163.25 L 87.83,165.46 L 91.23,167.67 L 94.64,169.88 L 98.04,172.09 L 101.45,174.30 L 104.85,176.50 L 108.25,178.71 L 111.66,180.92 L 115.06,183.13 L 118.47,185.34 L 121.87,187.55 L 125.28,189.76 L 128.68,191.97 L 132.08,194.18 L 135.49,196.38 L 138.89,198.59 L 142.30,200.80 L 145.70,203.01 L 149.10,205.22 L 152.51,207.43 L 155.91,209.64 L 159.32,211.84 L 162.72,214.05 L 166.12,216.26 L 169.53,218.47 L 172.93,220.68 L 176.34,222.89 L 179.74,225.10 L 183.15,227.31 L 186.55,229.51 L 189.95,231.72 L 193.36,233.93 L 196.76,236.14 L 200.17,238.35 L 203.57,240.56 L 206.97,242.77 L 210.38,244.98 L 213.78,247.19 L 217.19,249.39 L 220.59,251.60 L 224.00,253.81 L 227.40,256.02 L 230.80,258.23 L 234.21,260.44 L 237.61,262.65 L 241.02,264.86 L 244.42,267.06 L 247.82,269.27 L 251.23,271.48 L 254.63,273.69 L 258.04,275.90 L 261.44,278.11 L 264.85,280.32 L 268.25,282.52" fill="none" stroke="#dc2626" stroke-width="2.2"/>
+<path d="M 124.92,189.53 L 128.07,191.57 L 131.22,193.62 L 134.38,195.66 L 137.53,197.71 L 140.68,199.75 L 143.84,201.80 L 146.99,203.85 L 150.14,205.89 L 153.30,207.94 L 156.45,209.99 L 159.60,212.03 L 162.76,214.08 L 165.91,216.12 L 169.06,218.17 L 172.22,220.21 L 175.37,222.26 L 178.52,224.31 L 181.68,226.35 L 184.83,228.40 L 187.98,230.44 L 191.14,232.49 L 194.29,234.54 L 197.44,236.58 L 200.60,238.63 L 203.75,240.68" fill="none" stroke="#dc2626" stroke-width="5" stroke-linecap="round"/>
+<text x="164.3" y="303.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#dc2626" text-anchor="middle">Area</text>
+<path d="M 465.92,345.00 L 465.92,254.38 L 469.07,250.86 L 472.22,247.39 L 475.38,243.97 L 478.53,240.60 L 481.68,237.27 L 484.84,233.99 L 487.99,230.75 L 491.14,227.56 L 494.30,224.42 L 497.45,221.32 L 500.60,218.27 L 503.76,215.27 L 506.91,212.31 L 510.06,209.40 L 513.22,206.54 L 516.37,203.72 L 519.52,200.95 L 522.68,198.23 L 525.83,195.55 L 528.98,192.92 L 532.14,190.34 L 535.29,187.80 L 538.44,185.31 L 541.60,182.87 L 544.75,180.47 L 544.75,345.00 Z" fill="#dcfce7" stroke="none"/>
+<line x1="465.9" y1="345.0" x2="465.9" y2="254.4" stroke="#0f9d58" stroke-width="1.5"/>
+<line x1="544.8" y1="345.0" x2="544.8" y2="180.5" stroke="#0f9d58" stroke-width="1.5"/>
+<line x1="405.0" y1="254.4" x2="544.8" y2="254.4" stroke="#475569" stroke-width="1.3" stroke-dasharray="5,4"/>
+<line x1="405.0" y1="180.5" x2="544.8" y2="180.5" stroke="#475569" stroke-width="1.3" stroke-dasharray="5,4"/>
+<line x1="544.8" y1="254.4" x2="544.8" y2="180.5" stroke="#0f9d58" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M 405.00,331.42 L 408.40,326.66 L 411.81,321.95 L 415.21,317.29 L 418.62,312.69 L 422.02,308.15 L 425.43,303.65 L 428.83,299.22 L 432.23,294.83 L 435.64,290.50 L 439.04,286.23 L 442.45,282.01 L 445.85,277.84 L 449.25,273.73 L 452.66,269.67 L 456.06,265.66 L 459.47,261.71 L 462.87,257.82 L 466.27,253.98 L 469.68,250.19 L 473.08,246.46 L 476.49,242.78 L 479.89,239.15 L 483.30,235.58 L 486.70,232.07 L 490.10,228.61 L 493.51,225.20 L 496.91,221.85 L 500.32,218.55 L 503.72,215.30 L 507.12,212.11 L 510.53,208.98 L 513.93,205.90 L 517.34,202.87 L 520.74,199.90 L 524.15,196.98 L 527.55,194.11 L 530.95,191.30 L 534.36,188.55 L 537.76,185.85 L 541.17,183.20 L 544.57,180.60 L 547.98,178.07 L 551.38,175.58 L 554.78,173.15 L 558.19,170.77 L 561.59,168.45 L 565.00,166.19 L 568.40,163.97 L 571.80,161.81 L 575.21,159.71 L 578.61,157.66 L 582.02,155.66 L 585.42,153.72 L 588.83,151.83 L 592.23,150.00 L 595.63,148.22 L 599.04,146.49 L 602.44,144.82 L 605.85,143.21 L 609.25,141.65" fill="none" stroke="#0f9d58" stroke-width="2.2"/>
+<path d="M 465.92,254.38 L 469.07,250.86 L 472.22,247.39 L 475.38,243.97 L 478.53,240.60 L 481.68,237.27 L 484.84,233.99 L 487.99,230.75 L 491.14,227.56 L 494.30,224.42 L 497.45,221.32 L 500.60,218.27 L 503.76,215.27 L 506.91,212.31 L 510.06,209.40 L 513.22,206.54 L 516.37,203.72 L 519.52,200.95 L 522.68,198.23 L 525.83,195.55 L 528.98,192.92 L 532.14,190.34 L 535.29,187.80 L 538.44,185.31 L 541.60,182.87 L 544.75,180.47" fill="none" stroke="#0f9d58" stroke-width="5" stroke-linecap="round"/>
+<text x="505.3" y="309.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#0f9d58" text-anchor="middle">Area</text>
+<text x="395.0" y="259.4" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">v<tspan dy="3" font-size="72%">1</tspan></text>
+<text x="395.0" y="185.5" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">v<tspan dy="3" font-size="72%">2</tspan></text>
+<path d="M 553.8,180.5 Q 562.8,180.5 562.8,198.9 Q 562.8,217.4 569.8,217.4 Q 562.8,217.4 562.8,235.9 Q 562.8,254.4 553.8,254.4" fill="none" stroke="#dc2626" stroke-width="1.8"/>
+<text x="575.8" y="222.4" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#dc2626" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">v<tspan dy="3" font-size="72%">2</tspan><tspan dy="-3"> − v</tspan><tspan dy="3" font-size="72%">1</tspan><tspan dy="-3"> =</tspan></text>
+<text x="643.8" y="228.4" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" fill="#dc2626" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">∫</text>
+<text x="654.8" y="203.4" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="400" fill="#dc2626" text-anchor="start" font-style="italic">t<tspan dy="3" font-size="72%">2</tspan></text>
+<text x="652.8" y="238.4" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="400" fill="#dc2626" text-anchor="start" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+<text x="668.8" y="222.4" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#dc2626" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">a dt</text>
+<line x1="810.9" y1="345.0" x2="810.9" y2="310.3" stroke="#475569" stroke-width="1.4"/>
+<line x1="889.8" y1="345.0" x2="889.8" y2="229.0" stroke="#475569" stroke-width="1.4"/>
+<line x1="750.0" y1="310.3" x2="889.8" y2="310.3" stroke="#475569" stroke-width="1.3" stroke-dasharray="5,4"/>
+<line x1="750.0" y1="229.0" x2="889.8" y2="229.0" stroke="#475569" stroke-width="1.3" stroke-dasharray="5,4"/>
+<line x1="889.8" y1="310.3" x2="889.8" y2="229.0" stroke="#1a73e8" stroke-width="5.5" stroke-linecap="round"/>
+<path d="M 750.00,336.18 L 753.28,335.76 L 756.57,335.23 L 759.85,334.58 L 763.14,333.81 L 766.42,332.93 L 769.71,331.93 L 772.99,330.82 L 776.28,329.60 L 779.56,328.27 L 782.85,326.83 L 786.13,325.29 L 789.42,323.63 L 792.70,321.88 L 795.99,320.02 L 799.27,318.05 L 802.56,315.99 L 805.84,313.83 L 809.12,311.57 L 812.41,309.21 L 815.69,306.76 L 818.98,304.21 L 822.26,301.57 L 825.55,298.84 L 828.83,296.02 L 832.12,293.11 L 835.40,290.11 L 838.69,287.03 L 841.97,283.86 L 845.26,280.60 L 848.54,277.27 L 851.83,273.85 L 855.11,270.36 L 858.40,266.78 L 861.68,263.13 L 864.97,259.40 L 868.25,255.60 L 871.53,251.73 L 874.82,247.78 L 878.10,243.76 L 881.39,239.68 L 884.67,235.52 L 887.96,231.30 L 891.24,227.02 L 894.53,222.67 L 897.81,218.26 L 901.10,213.79 L 904.38,209.25 L 907.67,204.66 L 910.95,200.01 L 914.24,195.31 L 917.52,190.55 L 920.81,185.73 L 924.09,180.87 L 927.38,175.95 L 930.66,170.99 L 933.94,165.98 L 937.23,160.92 L 940.51,155.81 L 943.80,150.66 L 947.08,145.47" fill="none" stroke="#1a73e8" stroke-width="2.2"/>
+<path d="M 810.92,310.29 L 814.07,307.98 L 817.22,305.58 L 820.38,303.10 L 823.53,300.53 L 826.68,297.88 L 829.84,295.14 L 832.99,292.32 L 836.14,289.42 L 839.30,286.44 L 842.45,283.39 L 845.60,280.26 L 848.76,277.05 L 851.91,273.76 L 855.06,270.41 L 858.22,266.98 L 861.37,263.48 L 864.52,259.91 L 867.68,256.27 L 870.83,252.56 L 873.98,248.79 L 877.14,244.95 L 880.29,241.05 L 883.44,237.09 L 886.60,233.06 L 889.75,228.98" fill="none" stroke="#1a73e8" stroke-width="5" stroke-linecap="round"/>
+<text x="740.0" y="315.3" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x<tspan dy="3" font-size="72%">1</tspan></text>
+<text x="740.0" y="234.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">x<tspan dy="3" font-size="72%">2</tspan></text>
+<path d="M 898.8,229.0 Q 907.8,229.0 907.8,249.3 Q 907.8,269.6 914.8,269.6 Q 907.8,269.6 907.8,290.0 Q 907.8,310.3 898.8,310.3" fill="none" stroke="#0f9d58" stroke-width="1.8"/>
+<text x="920.8" y="274.6" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#0f9d58" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">x<tspan dy="3" font-size="72%">2</tspan><tspan dy="-3"> − x</tspan><tspan dy="3" font-size="72%">1</tspan><tspan dy="-3"> =</tspan></text>
+<text x="988.8" y="280.6" font-family="Georgia, 'Times New Roman', serif" font-size="34" font-weight="400" fill="#0f9d58" text-anchor="start" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">∫</text>
+<text x="999.8" y="255.6" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="400" fill="#0f9d58" text-anchor="start" font-style="italic">t<tspan dy="3" font-size="72%">2</tspan></text>
+<text x="997.8" y="290.6" font-family="Georgia, 'Times New Roman', serif" font-size="11.5" font-weight="400" fill="#0f9d58" text-anchor="start" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+<text x="1013.8" y="274.6" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#0f9d58" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">v dt</text>
+<line x1="64.0" y1="345.0" x2="64.0" y2="104.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<line x1="64.0" y1="345.0" x2="297.0" y2="345.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<text x="50.0" y="116.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="end" font-style="italic">a</text>
+<text x="293.0" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t</text>
+<text x="124.9" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+<text x="203.8" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">2</tspan></text>
+<line x1="405.0" y1="345.0" x2="405.0" y2="104.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<line x1="405.0" y1="345.0" x2="638.0" y2="345.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<text x="391.0" y="116.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="end" font-style="italic">v</text>
+<text x="634.0" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t</text>
+<text x="465.9" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+<text x="544.8" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">2</tspan></text>
+<line x1="750.0" y1="345.0" x2="750.0" y2="104.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<line x1="750.0" y1="345.0" x2="983.0" y2="345.0" stroke="#1e293b" stroke-width="2" marker-end="url(#arr-ink-sm)"/>
+<text x="736.0" y="116.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="end" font-style="italic">x</text>
+<text x="979.0" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t</text>
+<text x="810.9" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">1</tspan></text>
+<text x="889.8" y="367.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1e293b" text-anchor="middle" font-style="italic">t<tspan dy="3" font-size="72%">2</tspan></text>
+<path d="M 164.3,207.1 C 188.3,58 506.8,52 631.8,179.4" fill="none" stroke="#dc2626" stroke-width="2.2" marker-end="url(#arr-red)"/>
+<text x="405.0" y="78.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#dc2626" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Shaded area under a–t  ⇒  velocity change Δv</text>
+<path d="M 505.3,351.0 C 547.3,422 910.8,426 985.8,305.6" fill="none" stroke="#0f9d58" stroke-width="2.2" marker-end="url(#arr-green)"/>
+<text x="712.0" y="392.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f9d58" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">Shaded area under v–t  ⇒  displacement Δx</text>
+</svg>

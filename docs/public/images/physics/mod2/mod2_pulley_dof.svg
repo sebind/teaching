@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 480" width="1020" height="480" role="img" aria-label="Two-panel pulley constraint diagram comparing 1-DOF system (x_A + 2x_B = const) and 2-DOF system (2x_A + 2x_B + x_C = const)">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="1020" height="480" fill="#ffffff"/>
+<rect x="24" y="24" width="472" height="432" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="260.0" y="54.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="middle">1-DOF System   (x<tspan dy="3" font-size="72%">A</tspan><tspan dy="-3"> + 2x</tspan><tspan dy="3" font-size="72%">B</tspan><tspan dy="-3"> = const)</tspan></text>
+<rect x="66" y="84.0" width="388" height="18" fill="url(#steel-grad)" stroke="#475569" stroke-width="1.5"/><rect x="66" y="84.0" width="388" height="18" fill="url(#hatch)" opacity="0.45"/><line x1="66" y1="102.0" x2="454" y2="102.0" stroke="#1e293b" stroke-width="2.2"/>
+<text x="450.0" y="78.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="end">Fixed Datum (x = 0)</text>
+<line x1="229.0" y1="102.0" x2="229.0" y2="146.0" stroke="#475569" stroke-width="3.2"/>
+<line x1="271.0" y1="300.0" x2="271.0" y2="340.0" stroke="#475569" stroke-width="3.2"/>
+<path d="M 208.0,262.0 L 208.0,146.0 A 21.0,21.0 0 0,1 250.0,146.0 L 250.0,300.0 A 21.0,21.0 0 0,0 292.0,300.0 L 292.0,108.0" fill="none" stroke="#1a73e8" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="229.0" cy="108.0" r="5.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/><circle cx="229.0" cy="108.0" r="2" fill="#334155"/>
+<circle cx="292.0" cy="108.0" r="5.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/><circle cx="292.0" cy="108.0" r="2" fill="#334155"/>
+<circle cx="229.0" cy="146.0" r="21.0" fill="url(#pulley-grad)" stroke="#475569" stroke-width="1.8"/><circle cx="229.0" cy="146.0" r="16.0" fill="none" stroke="#94a3b8" stroke-width="1.2"/><circle cx="229.0" cy="146.0" r="4.2" fill="#334155" stroke="#f8fafc" stroke-width="1.2"/>
+<circle cx="271.0" cy="300.0" r="21.0" fill="url(#pulley-grad)" stroke="#475569" stroke-width="1.8"/><circle cx="271.0" cy="300.0" r="16.0" fill="none" stroke="#94a3b8" stroke-width="1.2"/><circle cx="271.0" cy="300.0" r="4.2" fill="#334155" stroke="#f8fafc" stroke-width="1.2"/>
+<circle cx="208.0" cy="266.0" r="5" fill="none" stroke="#047857" stroke-width="2.2"/><polygon points="192.0,270.0 224.0,270.0 232.0,310.0 184.0,310.0" fill="url(#block-green)" stroke="#047857" stroke-width="2" stroke-linejoin="round"/><text x="208.0" y="296.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#064e3b" text-anchor="middle" font-style="italic">A</text>
+<circle cx="271.0" cy="344.0" r="5" fill="none" stroke="#047857" stroke-width="2.2"/><polygon points="255.0,348.0 287.0,348.0 295.0,388.0 247.0,388.0" fill="url(#block-green)" stroke="#047857" stroke-width="2" stroke-linejoin="round"/><text x="271.0" y="374.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#064e3b" text-anchor="middle" font-style="italic">B</text>
+<text x="196.0" y="151.0" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">C</text>
+<text x="260.0" y="151.0" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">D</text>
+<text x="304.0" y="120.0" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">G</text>
+<text x="242.0" y="284.0" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">E</text>
+<text x="302.0" y="305.0" font-family="Georgia, 'Times New Roman', serif" font-size="14.5" font-weight="400" fill="#1e293b" text-anchor="start" font-style="italic">F</text>
+<line x1="110" y1="266.0" x2="192.0" y2="266.0" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="128.0" y1="102.0" x2="128.0" y2="264.0" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-sky-sm)"/><text x="118.0" y="189.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0284c7" text-anchor="end" font-style="italic" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">x<tspan dy="3" font-size="72%">A</tspan></text>
+<line x1="306.0" y1="300.0" x2="424" y2="300.0" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="404.0" y1="102.0" x2="404.0" y2="298.0" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-sky-sm)"/><text x="414.0" y="206.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0284c7" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">x<tspan dy="3" font-size="72%">B</tspan></text>
+<rect x="58" y="412" width="404" height="30" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="260.0" y="432.0" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#1a73e8" text-anchor="middle" font-style="italic">v<tspan dy="3" font-size="72%">A</tspan><tspan dy="-3"> + 2v</tspan><tspan dy="3" font-size="72%">B</tspan><tspan dy="-3"> = 0   ·   a</tspan><tspan dy="3" font-size="72%">A</tspan><tspan dy="-3"> + 2a</tspan><tspan dy="3" font-size="72%">B</tspan><tspan dy="-3"> = 0</tspan></text>
+<rect x="524" y="24" width="472" height="432" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="760.0" y="54.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b" text-anchor="middle">2-DOF System   (2x<tspan dy="3" font-size="72%">A</tspan><tspan dy="-3"> + 2x</tspan><tspan dy="3" font-size="72%">B</tspan><tspan dy="-3"> + x</tspan><tspan dy="3" font-size="72%">C</tspan><tspan dy="-3"> = const)</tspan></text>
+<rect x="560" y="84.0" width="400" height="18" fill="url(#steel-grad)" stroke="#475569" stroke-width="1.5"/><rect x="560" y="84.0" width="400" height="18" fill="url(#hatch)" opacity="0.45"/><line x1="560" y1="102.0" x2="960" y2="102.0" stroke="#1e293b" stroke-width="2.2"/>
+<text x="956.0" y="78.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="end">Fixed Datum (x = 0)</text>
+<line x1="710.0" y1="102.0" x2="710.0" y2="144.0" stroke="#475569" stroke-width="3"/>
+<line x1="782.0" y1="102.0" x2="782.0" y2="144.0" stroke="#475569" stroke-width="3"/>
+<line x1="674.0" y1="250.0" x2="674.0" y2="288.0" stroke="#475569" stroke-width="3"/>
+<line x1="746.0" y1="320.0" x2="746.0" y2="358.0" stroke="#475569" stroke-width="3"/>
+<path d="M 656.0,108.0 L 656.0,250.0 A 18.0,18.0 0 0,0 692.0,250.0 L 692.0,144.0 A 18.0,18.0 0 0,1 728.0,144.0 L 728.0,320.0 A 18.0,18.0 0 0,0 764.0,320.0 L 764.0,144.0 A 18.0,18.0 0 0,1 800.0,144.0 L 800.0,236.0" fill="none" stroke="#1a73e8" stroke-width="3" stroke-linecap="round"/>
+<circle cx="656.0" cy="108.0" r="5.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/><circle cx="656.0" cy="108.0" r="2" fill="#334155"/>
+<circle cx="710.0" cy="108.0" r="5.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/><circle cx="710.0" cy="108.0" r="2" fill="#334155"/>
+<circle cx="782.0" cy="108.0" r="5.5" fill="#e2e8f0" stroke="#475569" stroke-width="1.8"/><circle cx="782.0" cy="108.0" r="2" fill="#334155"/>
+<circle cx="710.0" cy="144.0" r="18.0" fill="url(#pulley-grad)" stroke="#475569" stroke-width="1.8"/><circle cx="710.0" cy="144.0" r="13.0" fill="none" stroke="#94a3b8" stroke-width="1.2"/><circle cx="710.0" cy="144.0" r="4.2" fill="#334155" stroke="#f8fafc" stroke-width="1.2"/>
+<circle cx="782.0" cy="144.0" r="18.0" fill="url(#pulley-grad)" stroke="#475569" stroke-width="1.8"/><circle cx="782.0" cy="144.0" r="13.0" fill="none" stroke="#94a3b8" stroke-width="1.2"/><circle cx="782.0" cy="144.0" r="4.2" fill="#334155" stroke="#f8fafc" stroke-width="1.2"/>
+<circle cx="674.0" cy="250.0" r="18.0" fill="url(#pulley-grad)" stroke="#475569" stroke-width="1.8"/><circle cx="674.0" cy="250.0" r="13.0" fill="none" stroke="#94a3b8" stroke-width="1.2"/><circle cx="674.0" cy="250.0" r="4.2" fill="#334155" stroke="#f8fafc" stroke-width="1.2"/>
+<circle cx="746.0" cy="320.0" r="18.0" fill="url(#pulley-grad)" stroke="#475569" stroke-width="1.8"/><circle cx="746.0" cy="320.0" r="13.0" fill="none" stroke="#94a3b8" stroke-width="1.2"/><circle cx="746.0" cy="320.0" r="4.2" fill="#334155" stroke="#f8fafc" stroke-width="1.2"/>
+<circle cx="674.0" cy="290.0" r="5" fill="none" stroke="#047857" stroke-width="2.2"/><polygon points="660.0,294.0 688.0,294.0 695.0,330.0 653.0,330.0" fill="url(#block-green)" stroke="#047857" stroke-width="2" stroke-linejoin="round"/><text x="674.0" y="318.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#064e3b" text-anchor="middle" font-style="italic">A</text>
+<circle cx="746.0" cy="360.0" r="5" fill="none" stroke="#047857" stroke-width="2.2"/><polygon points="732.0,364.0 760.0,364.0 767.0,400.0 725.0,400.0" fill="url(#block-green)" stroke="#047857" stroke-width="2" stroke-linejoin="round"/><text x="746.0" y="388.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#064e3b" text-anchor="middle" font-style="italic">B</text>
+<circle cx="800.0" cy="240.0" r="5" fill="none" stroke="#047857" stroke-width="2.2"/><polygon points="786.0,244.0 814.0,244.0 821.0,280.0 779.0,280.0" fill="url(#block-green)" stroke="#047857" stroke-width="2" stroke-linejoin="round"/><text x="800.0" y="268.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#064e3b" text-anchor="middle" font-style="italic">C</text>
+<line x1="586" y1="250.0" x2="650.0" y2="250.0" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="604.0" y1="102.0" x2="604.0" y2="248.0" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-sky-sm)"/><text x="594.0" y="181.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0284c7" text-anchor="end" font-style="italic" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">x<tspan dy="3" font-size="72%">A</tspan></text>
+<line x1="818.0" y1="240.0" x2="888" y2="240.0" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="868.0" y1="102.0" x2="868.0" y2="238.0" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-sky-sm)"/><text x="876.0" y="176.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0284c7" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">x<tspan dy="3" font-size="72%">C</tspan></text>
+<line x1="772.0" y1="320.0" x2="946" y2="320.0" stroke="#0284c7" stroke-width="1.3" stroke-dasharray="4,3"/>
+<line x1="928.0" y1="102.0" x2="928.0" y2="318.0" stroke="#0284c7" stroke-width="2" marker-end="url(#arr-sky-sm)"/><text x="936.0" y="216.0" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0284c7" text-anchor="start" font-style="italic" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">x<tspan dy="3" font-size="72%">B</tspan></text>
+<rect x="554" y="412" width="412" height="30" rx="8" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="760.0" y="432.0" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#1a73e8" text-anchor="middle" font-style="italic">2v<tspan dy="3" font-size="72%">A</tspan><tspan dy="-3"> + 2v</tspan><tspan dy="3" font-size="72%">B</tspan><tspan dy="-3"> + v</tspan><tspan dy="3" font-size="72%">C</tspan><tspan dy="-3"> = 0   ·   2a</tspan><tspan dy="3" font-size="72%">A</tspan><tspan dy="-3"> + 2a</tspan><tspan dy="3" font-size="72%">B</tspan><tspan dy="-3"> + a</tspan><tspan dy="3" font-size="72%">C</tspan><tspan dy="-3"> = 0</tspan></text>
+</svg>

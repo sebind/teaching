@@ -20,28 +20,28 @@
     <div v-if="showRef" class="slide-ref-panel" :class="{ 'wide-gallery': activeTab === 'baseball' }">
       <div v-if="activeTab === 'boats'" class="slide-ref-img-wrap">
         <img
-          :src="withBase('/images/physics/mod5/mod5_fig13_18_two_boats_momentum.png')"
+          :src="withBase('/images/physics/mod5/mod5_fig13_18_two_boats_momentum.svg')"
           alt="Beer and Johnston Fig 13.18 Two Boats Momentum Conservation"
         />
       </div>
       <div v-else class="slide-ref-multi-wrap">
         <div class="ref-subfig">
           <img
-            :src="withBase('/images/physics/mod5/mod5_fig13_17_impulse_momentum_diagram.png')"
+            :src="withBase('/images/physics/mod5/mod5_fig13_17_impulse_momentum_diagram.svg')"
             alt="Fig 13.17 Impulse Momentum Vector Diagram"
           />
           <span>Fig. 13.17: <em>m</em><strong>v</strong><sub>1</sub> + <strong>Imp</strong><sub>1&rarr;2</sub> = <em>m</em><strong>v</strong><sub>2</sub></span>
         </div>
         <div class="ref-subfig">
           <img
-            :src="withBase('/images/physics/mod5/mod5_fig13_19_baseball_impulsive.png')"
+            :src="withBase('/images/physics/mod5/mod5_fig13_19_baseball_impulsive.svg')"
             alt="Fig 13.19 Baseball Impulsive Motion"
           />
           <span>Fig. 13.19: Impulsive Bat Strike (<strong>W</strong>&Delta;<em>t</em> &approx; 0)</span>
         </div>
         <div class="ref-subfig">
           <img
-            :src="withBase('/images/physics/mod5/mod5_fig13_16_impulse_components.png')"
+            :src="withBase('/images/physics/mod5/mod5_fig13_16_impulse_components.svg')"
             alt="Fig 13.16 Force Time Impulse Area"
           />
           <span>Fig. 13.16: Force–Time Impulse Area</span>

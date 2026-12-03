@@ -1,0 +1,201 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 560" width="780" height="560" role="img" aria-label="Collar of mass 2 kg sliding 6 m down a smooth vertical guide rod restrained by a linear spring anchored at pin O 8 m away">
+  <defs>
+    <!-- Crisp tapered arrowheads (shaft never protrudes past tip) -->
+    <marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-slate" markerWidth="9" markerHeight="7" refX="7.8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.7 L8.5,3.5 L0,6.3 L2.0,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-slate-start" markerWidth="9" markerHeight="7" refX="1.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8.5,0.7 L0,3.5 L8.5,6.3 L6.5,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-red-sm" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-sky" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-green" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-amber-start" markerWidth="10" markerHeight="8" refX="1.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,0.8 L0,4 L9.5,7.2 L7.3,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-violet" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#7c3aed"/>
+    </marker>
+
+    <!-- Diagonal Hatching for fixed ground/walls -->
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="hatch-warm" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f8fafc"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#cbd5e1" stroke-width="1.8"/>
+    </pattern>
+
+    <!-- Metallic Steel Gradients -->
+    <linearGradient id="steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="28%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="85%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="steel-v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="rod-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="32%" stop-color="#eff6ff"/>
+      <stop offset="68%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="collar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="30%" stop-color="#6ee7b7"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="wood-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="car-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="glass-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="55%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="45%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+    <radialGradient id="sphere-cyan" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="38%" stop-color="#38bdf8"/>
+      <stop offset="85%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="pulley-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="coral-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect width="780" height="560" fill="#ffffff"/>
+  <!-- Subtle clean outer frame -->
+  <rect x="20" y="18" width="740" height="524" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Horizontal Datum dashed line through Position 1 -->
+  <line x1="88" y1="166.0" x2="686" y2="166.0" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="6,5"/>
+  <text x="688" y="156.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748b">Datum (y<tspan dy="3" font-size="76%">1</tspan><tspan dy="-3"> = 0)</tspan></text>
+
+  <!-- Fixed wall/shelf support under clevis O -->
+  <rect x="74" y="198" width="142" height="24" fill="url(#hatch)" stroke="none"/>
+  <line x1="74" y1="198" x2="216" y2="198" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+  <!-- Clevis Bracket at O -->
+  <path d="M122,198 L122,166 A26,26 0 0,1 174,166 L174,198 Z" fill="url(#steel-v)" stroke="#334155" stroke-width="2"/>
+  <text x="108" y="172" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" font-weight="700" fill="#1e293b">O</text>
+
+  <!-- Smooth Vertical Guide Rod -->
+  <rect x="535.0" y="58" width="26" height="466" rx="4" fill="url(#rod-grad)" stroke="#1d4ed8" stroke-width="1.8"/>
+  <!-- Top & bottom rod caps -->
+  <line x1="526.0" y1="58" x2="570.0" y2="58" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+  <line x1="526.0" y1="524" x2="570.0" y2="524" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="526.0" y="330" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1d4ed8" paint-order="stroke" stroke="#ffffff" stroke-width="4">Smooth vertical rod</text>
+
+  <!-- Collar at Position 2 (Translucent ghost) -->
+  <g opacity="0.52">
+    <rect x="521.0" y="432.0" width="54" height="68" rx="7" fill="url(#collar-grad)" stroke="#047857" stroke-width="2"/>
+    <line x1="535.0" y1="432.0" x2="535.0" y2="500.0" stroke="#064e3b" stroke-width="1.4" stroke-dasharray="4,3"/>
+    <line x1="561.0" y1="432.0" x2="561.0" y2="500.0" stroke="#064e3b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  </g>
+  <!-- Spring at Position 2 (Diagonal, translucent stretched) -->
+  <path d="M148.00,166.00 L194.40,200.80 L194.20,214.40 L220.20,206.40 L219.80,233.60 L245.80,225.60 L245.40,252.80 L271.40,244.80 L271.00,272.00 L297.00,264.00 L296.60,291.20 L322.60,283.20 L322.20,310.40 L348.20,302.40 L347.80,329.60 L373.80,321.60 L373.40,348.80 L399.40,340.80 L399.00,368.00 L425.00,360.00 L424.60,387.20 L450.60,379.20 L450.20,406.40 L476.20,398.40 L475.80,425.60 L501.80,417.60 L501.60,431.20 L548.00,466.00" fill="none" stroke="#38bdf8" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.45"/>
+  <path d="M148.00,166.00 L194.40,200.80 L194.20,214.40 L220.20,206.40 L219.80,233.60 L245.80,225.60 L245.40,252.80 L271.40,244.80 L271.00,272.00 L297.00,264.00 L296.60,291.20 L322.60,283.20 L322.20,310.40 L348.20,302.40 L347.80,329.60 L373.80,321.60 L373.40,348.80 L399.40,340.80 L399.00,368.00 L425.00,360.00 L424.60,387.20 L450.60,379.20 L450.20,406.40 L476.20,398.40 L475.80,425.60 L501.80,417.60 L501.60,431.20 L548.00,466.00" fill="none" stroke="#0284c7" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" opacity="0.65"/>
+  <circle cx="548.0" cy="466.0" r="6.5" fill="#e2e8f0" stroke="#334155" stroke-width="1.8" opacity="0.8"/>
+
+  <!-- Diagonal spring length label -->
+  <g transform="translate(330.0,344.0) rotate(36.87)">
+    <text x="0" y="0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#0369a1" paint-order="stroke" stroke="#ffffff" stroke-width="5">
+      <tspan font-style="italic" font-weight="700">l</tspan><tspan dy="4" font-size="72%">2</tspan><tspan dy="-4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600"> = 10 m  (x</tspan><tspan dy="4" font-size="72%">2</tspan><tspan dy="-4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600"> = 6 m)</tspan>
+    </text>
+  </g>
+
+  <!-- Collar at Position 1 (Solid emerald) -->
+  <rect x="521.0" y="132.0" width="54" height="68" rx="7" fill="url(#collar-grad)" stroke="#065f46" stroke-width="2"/>
+  <line x1="535.0" y1="132.0" x2="535.0" y2="200.0" stroke="#064e3b" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <line x1="561.0" y1="132.0" x2="561.0" y2="200.0" stroke="#064e3b" stroke-width="1.4" stroke-dasharray="4,3"/>
+
+  <!-- Spring at Position 1 (Horizontal, crisp solid) -->
+  <path d="M148.00,166.00 L202.00,166.00 L208.08,178.50 L220.25,153.50 L232.42,178.50 L244.58,153.50 L256.75,178.50 L268.92,153.50 L281.08,178.50 L293.25,153.50 L305.42,178.50 L317.58,153.50 L329.75,178.50 L341.92,153.50 L354.08,178.50 L366.25,153.50 L378.42,178.50 L390.58,153.50 L402.75,178.50 L414.92,153.50 L427.08,178.50 L439.25,153.50 L451.42,178.50 L463.58,153.50 L475.75,178.50 L487.92,153.50 L494.00,166.00 L548.00,166.00" fill="none" stroke="#bae6fd" stroke-width="5.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M148.00,166.00 L202.00,166.00 L208.08,178.50 L220.25,153.50 L232.42,178.50 L244.58,153.50 L256.75,178.50 L268.92,153.50 L281.08,178.50 L293.25,153.50 L305.42,178.50 L317.58,153.50 L329.75,178.50 L341.92,153.50 L354.08,178.50 L366.25,153.50 L378.42,178.50 L390.58,153.50 L402.75,178.50 L414.92,153.50 L427.08,178.50 L439.25,153.50 L451.42,178.50 L463.58,153.50 L475.75,178.50 L487.92,153.50 L494.00,166.00 L548.00,166.00" fill="none" stroke="#0284c7" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <!-- Pins at O and Position 1 -->
+  <circle cx="148.0" cy="166.0" r="7" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <circle cx="548.0" cy="166.0" r="7" fill="#e2e8f0" stroke="#1e293b" stroke-width="2"/>
+
+  <!-- Horizontal spring label -->
+  <text x="348.0" y="144.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16" fill="#0369a1" paint-order="stroke" stroke="#ffffff" stroke-width="4">
+    <tspan font-style="italic" font-weight="700">l</tspan><tspan dy="4" font-size="72%">1</tspan><tspan dy="-4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600"> = 8 m  (x</tspan><tspan dy="4" font-size="72%">1</tspan><tspan dy="-4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600"> = 4 m)</tspan>
+  </text>
+
+  <!-- Position 1 & 2 badges -->
+  <circle cx="594.0" cy="132.0" r="14" fill="#10b981" stroke="#065f46" stroke-width="1.5"/>
+  <text x="594.0" y="138.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#ffffff">1</text>
+
+  <circle cx="596.0" cy="492.0" r="14" fill="#d1fae5" stroke="#059669" stroke-width="1.5"/>
+  <text x="596.0" y="498.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#065f46">2</text>
+
+  <!-- Downward motion arrow beside Position 2 -->
+  <line x1="548.0" y1="504.0" x2="548.0" y2="542.0" stroke="#0f9d58" stroke-width="3" marker-end="url(#arr-green)" opacity="0.0"/>
+  <!-- Actually show subtle green velocity arrow beside Position 2 collar on left -->
+  <line x1="506.0" y1="448.0" x2="506.0" y2="500.0" stroke="#0f9d58" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <text x="494.0" y="484.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#0f9d58">v<tspan dy="4" font-size="72%">2</tspan></text>
+
+  <!-- Top Horizontal Dimension: 8 m -->
+  <line x1="148.0" y1="134" x2="148.0" y2="72" stroke="#475569" stroke-width="1.4"/>
+  <line x1="548.0" y1="126" x2="548.0" y2="72" stroke="#475569" stroke-width="1.4"/>
+  <line x1="151.0" y1="86" x2="314.0" y2="86" stroke="#475569" stroke-width="1.7" marker-start="url(#arr-slate-start)"/>
+  <line x1="382.0" y1="86" x2="545.0" y2="86" stroke="#475569" stroke-width="1.7" marker-end="url(#arr-slate)"/>
+  <text x="348.0" y="92" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">8 m</text>
+
+  <!-- Right Vertical Dimension: 6 m -->
+  <line x1="580.0" y1="166.0" x2="684" y2="166.0" stroke="#475569" stroke-width="1.4"/>
+  <line x1="580.0" y1="466.0" x2="684" y2="466.0" stroke="#475569" stroke-width="1.4"/>
+  <line x1="666" y1="169.0" x2="666" y2="294.0" stroke="#475569" stroke-width="1.7" marker-start="url(#arr-slate-start)"/>
+  <line x1="666" y1="338.0" x2="666" y2="463.0" stroke="#475569" stroke-width="1.7" marker-end="url(#arr-slate)"/>
+  <text x="666" y="322.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#1e293b">6 m</text>
+
+  <!-- Clean Engineering Parameter Card (bottom-left open area) -->
+  <rect x="48" y="378" width="256" height="136" rx="10" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+  <rect x="48" y="378" width="256" height="28" rx="10" fill="#eff6ff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="64" y="397" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.4" fill="#1e40af">SYSTEM PARAMETERS</text>
+  <text x="64" y="427" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#1e293b">Collar mass:  <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">m</tspan> = <tspan font-weight="700">2 kg</tspan></text>
+  <text x="64" y="451" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#1e293b">Spring stiffness:  <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">k</tspan> = <tspan font-weight="700">3 N/m</tspan></text>
+  <text x="64" y="475" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" fill="#1e293b">Unstretched length:  <tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">l</tspan><tspan dy="3" font-size="74%">0</tspan><tspan dy="-3"> = </tspan><tspan font-weight="700">4 m</tspan></text>
+  <text x="64" y="499" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Released from rest at Pos. 1 (v<tspan dy="3" font-size="74%">1</tspan><tspan dy="-3"> = 0)</tspan></text>
+</svg>

@@ -22,12 +22,12 @@ In this chapter (Beer & Johnston, *Dynamics*, Chapter 13, Section 13.4), we mast
 A collision between two bodies $A$ and $B$ occurring in a very small time interval $\Delta t$, during which the two bodies exert relatively large impulsive forces on each other, is called an **impact** (Section 13.4).
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_20_direct_vs_oblique.png"
+  src="/images/physics/mod5/mod5_fig13_20_direct_vs_oblique.svg"
   alt="Central impacts: (a) direct head-on central impact and (b) oblique central impact along the Line of impact"
-  caption="Fig. 13.20: Types of central impact: (a) Direct ('head-on') central impact where v_A and v_B are collinear with the Line of impact; (b) Oblique central impact where one or both velocities are inclined to the Line of impact."
+  caption="Fig. 13.20: Types of central impact: (a) Direct ('head-on') central impact where vA and vB are collinear with the Line of impact; (b) Oblique central impact where one or both velocities are inclined to the Line of impact."
   slide="Sec. 13.4 · Fig. 13.20 (p. 883)"
   badge="📖 Textbook Figure"
-  maxWidth="620px"
+  maxWidth="820px"
 />
 
 ### Key Geometric Definitions
@@ -51,12 +51,12 @@ A collision between two bodies $A$ and $B$ occurring in a very small time interv
 Consider two particles $A$ and $B$ of masses $m_A$ and $m_B$ moving in the same straight line to the right with known velocities $v_A$ and $v_B$ (*Fig. 13.21a*). Assuming $v_A > v_B$, particle $A$ eventually strikes particle $B$, and the collision unfolds across two consecutive microscopic intervals:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_21_three_stages_impact.png"
+  src="/images/physics/mod5/mod5_fig13_21_three_stages_impact.svg"
   alt="Three stages of direct central impact: before impact, at maximum deformation, and after impact"
-  caption="Fig. 13.21: Three stages of a direct central impact: (a) Before impact (v_A > v_B); (b) At maximum deformation, both bodies move momentarily with common velocity u; (c) After impact, the bodies separate with final velocities v'_A and v'_B."
+  caption="Fig. 13.21: Three stages of a direct central impact: (a) Before impact (vA > vB); (b) At maximum deformation, both bodies move momentarily with common velocity u; (c) After impact, the bodies separate with final velocities v′A and v′B."
   slide="Sec. 13.4A · Fig. 13.21 (p. 883)"
   badge="📖 Textbook Figure"
-  maxWidth="420px"
+  maxWidth="840px"
 />
 
 ### 2.1 Period of Deformation ($t_0 \to t^*$)
@@ -67,12 +67,12 @@ $$m_A v_A - \int P\,dt = m_A u \quad \Longrightarrow \quad \int P\,dt = m_A(v_A 
 *(Similarly, for particle $B$: $m_B v_B + \int P\,dt = m_B u \implies \int P\,dt = m_B(u - v_B)$).*
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_22_deformation_restitution.png"
+  src="/images/physics/mod5/mod5_fig13_22_deformation_restitution.svg"
   alt="Impulse-momentum diagrams for particle A during the period of deformation and period of restitution"
-  caption="Fig. 13.22: Free-particle impulse–momentum diagrams for body A during (a) the period of deformation (opposing impulse ∫ P dt reduces m_A v_A to m_A u) and (b) the period of restitution (restoring impulse ∫ R dt further changes m_A u to m_A v'_A)."
+  caption="Fig. 13.22: Free-particle impulse–momentum diagrams for body A during (a) the period of deformation (opposing impulse ∫ P dt reduces mA vA to mA u) and (b) the period of restitution (restoring impulse ∫ R dt further changes mA u to mA v′A)."
   slide="Sec. 13.4A · Fig. 13.22 (p. 884)"
   badge="📖 Textbook Figure"
-  maxWidth="620px"
+  maxWidth="820px"
 />
 
 ### 2.2 Period of Restitution ($t^* \to t_f$)
@@ -123,12 +123,12 @@ After $n$ successive bounces, the peak rebound height decays geometrically accor
 $$h_n = e^{2n} h_0$$
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_photo13_5_tennis_ball_bounce.png"
+  src="/images/physics/mod5/mod5_photo13_5_tennis_ball_bounce.jpg"
   alt="Stroboscopic photograph of a bouncing tennis ball showing decreasing rebound height"
-  caption="Photo 13.5: Stroboscopic photograph of a bouncing tennis ball. Because e < 1, mechanical energy is dissipated into internal heat and acoustic waves during each floor contact, causing successive peak heights h_n = e^(2n) h_0 to decrease geometrically."
+  caption="Photo 13.5: Stroboscopic photograph of a bouncing tennis ball. Because e < 1, mechanical energy is dissipated into internal heat and acoustic waves during each floor contact, causing successive peak heights hₙ = e²ⁿ h₀ to decrease geometrically."
   slide="Sec. 13.4A · Photo 13.5 (p. 885)"
   badge="📖 Textbook Figure"
-  maxWidth="440px"
+  maxWidth="640px"
 />
 
 ---
@@ -187,11 +187,11 @@ Since no external impulsive force acts along the line of impact, solving for the
 Now consider an **oblique central impact** (*Section 13.4B, p. 886*) in which the velocities of the two colliding spheres are *not* directed along the line of impact. Because neither the direction nor the magnitude of $\mathbf{v}'_A$ and $\mathbf{v}'_B$ is known in advance, their determination requires **four independent equations** for the four scalar components $(v'_A)_n, (v'_A)_t, (v'_B)_n, (v'_B)_t$.
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_23_oblique_velocities.png"
-  src2="/images/physics/mod5/mod5_photo13_6_pool_balls.png"
+  src="/images/physics/mod5/mod5_fig13_23_oblique_velocities.svg"
+  src2="/images/physics/mod5/mod5_photo13_6_pool_balls.jpg"
   alt="Oblique central impact geometry showing n and t axes with velocity vectors before and after impact"
-  alt2="Stroboscopic photograph of an oblique collision between pool balls"
-  caption="(Left) Fig. 13.23: Coordinate axes for oblique central impact — the n-axis lies along the Line of impact and the t-axis lies along the common tangent. (Right) Photo 13.6: Stroboscopic photograph of colliding pool balls demonstrating 2D oblique momentum transfer."
+  alt2="High-speed flash-motion photograph of an oblique collision between pool balls"
+  caption="(Left) Fig. 13.23: Coordinate axes for oblique central impact — the n-axis lies along the Line of impact and the t-axis lies along the common tangent. (Right) Photo 13.6: High-speed flash-motion photograph of colliding pool balls demonstrating 2D oblique momentum transfer."
   slide="Sec. 13.4B · Fig. 13.23 & Photo 13.6 (p. 886)"
   badge="📖 Textbook Figure"
 />
@@ -199,12 +199,12 @@ Now consider an **oblique central impact** (*Section 13.4B, p. 886*) in which th
 Choosing coordinate axes **along the line of impact ($n$-axis)** and **along the common tangent ($t$-axis)**, and assuming the particles are perfectly **smooth and frictionless**, the only impulses exerted during the impact are due to internal forces $\pm \mathbf{F}\Delta t$ directed **strictly along the line of impact $n$**:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_24_oblique_impulse_diagram.png"
+  src="/images/physics/mod5/mod5_fig13_24_oblique_impulse_diagram.svg"
   alt="Impulse-momentum diagram for an oblique central impact showing equal-and-opposite internal impulses along the n-axis"
   caption="Fig. 13.24: Two-body impulse–momentum diagram for an unconstrained oblique central impact. Because the smooth surfaces exert impulses ±F Δt strictly along the n-axis, tangential momentum is conserved for each sphere individually, while total normal momentum is conserved for the combined system."
   slide="Sec. 13.4B · Fig. 13.24 (p. 886)"
   badge="📖 Textbook Figure"
-  maxWidth="720px"
+  maxWidth="840px"
 />
 
 Inspecting **Fig. 13.24** immediately yields the **4-Step Solution Protocol**:
@@ -219,10 +219,10 @@ Inspecting **Fig. 13.24** immediately yields the **4-Step Solution Protocol**:
    $$(v'_B)_n - (v'_A)_n = e\left[(v_A)_n - (v_B)_n\right]$$
 
 #### Special Case: Oblique Rebound from a Fixed Smooth Wall ($m_B \to \infty, \mathbf{v}_B = \mathbf{0}$)
-When a smooth ball strikes a stationary rigid wall or inclined plate at incidence angle $\theta$ measured from the surface normal $n$:
-- Along $t$: $v'_t = v_t = v\sin\theta$
-- Along $n$: $v'_n = -e\,v_n = +e\,v\cos\theta$
-- Rebound angle $\theta'$ measured from the normal:
+When a smooth ball strikes a stationary rigid wall or inclined plate at incidence angle $\theta$ measured from the surface normal $n$, choose $+n$ along the **outward surface normal** (pointing away from the wall) and $+t$ parallel to the wall in the direction of tangential motion:
+- Along $t$: $v'_t = v_t = +v\sin\theta$
+- Along $n$: incoming normal velocity is $v_n = -v\cos\theta$, hence $v'_n = -e\,v_n = +e\,v\cos\theta$
+- Rebound angle $\theta'$ measured from the outward normal:
 
 $$\tan\theta' = \frac{v'_t}{v'_n} = \frac{v\sin\theta}{e\,v\cos\theta} = \frac{\tan\theta}{e} \quad \Longrightarrow \quad \theta' \ge \theta$$
 
@@ -235,24 +235,24 @@ Our previous analysis assumed *both* colliding particles move freely without ext
 Consider the classic textbook problem (**Figs. 13.25 & 13.26**, pp. 887–888): a collision between **block $A$**, which is constrained to move horizontally on frictionless rollers, and **ball $B$**, which is free to move anywhere in the vertical plane. Assuming no friction between the block and the ball, or between the block and the horizontal floor, notice how constraints alter the physics:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_25_constrained_block_ball.png"
+  src="/images/physics/mod5/mod5_fig13_25_constrained_block_ball.svg"
   alt="Constrained oblique impact between block A moving on horizontal rollers and ball B moving in the vertical plane"
   caption="Fig. 13.25: Constrained oblique impact between wedge-block A (constrained to horizontal motion on smooth rollers) and unconstrained ball B moving freely in the vertical plane."
   slide="Sec. 13.4B · Fig. 13.25 (p. 887)"
   badge="📖 Textbook Figure"
-  maxWidth="420px"
+  maxWidth="680px"
 />
 
 - **Counting the Unknowns (3 Unknowns):** Because block $A$ is constrained to move horizontally, the direction of $\mathbf{v}'_A$ is already known! Thus, there are only **three scalar unknowns**: the magnitude $v'_A$ of the block's final horizontal velocity, and the two scalar components (magnitude and direction) of the ball's final velocity $\mathbf{v}'_B$.
 - **Crucial Warning — External Impulsive Support Reaction $\mathbf{F}_{\text{ext}}\Delta t$:** When ball $B$ strikes the inclined face of block $A$, the floor rollers must prevent block $A$ from plunging downward. Consequently, the horizontal plane exerts a **large vertical impulsive reaction $\mathbf{F}_{\text{ext}}\Delta t$** on block $A$!
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.png"
+  src="/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.svg"
   alt="System impulse-momentum diagram for constrained impact between block A and ball B showing vertical external floor impulse"
-  caption="Fig. 13.26: System impulse–momentum diagram for constrained block A + ball B. The horizontal floor exerts a vertical external impulse F_ext Δt on block A! Consequently, total momentum is conserved ONLY along the horizontal x-axis (perpendicular to F_ext Δt) — NOT along the inclined normal n."
+  caption="Fig. 13.26: System impulse–momentum diagram for constrained block A + ball B. The horizontal floor exerts a vertical external impulse Fext Δt on block A! Consequently, total momentum is conserved ONLY along the horizontal x-axis (perpendicular to Fext Δt) — NOT along the inclined normal n."
   slide="Sec. 13.4B · Fig. 13.26 (p. 887)"
   badge="📖 Textbook Figure"
-  maxWidth="720px"
+  maxWidth="860px"
 />
 
 ::: warning Why Normal System Momentum Fails Here!
@@ -277,19 +277,19 @@ Because $\mathbf{F}_{\text{ext}}\Delta t$ acts vertically upward, it has nonzero
    $$(v'_B)_n - (v'_A)_n = e\left[(v_A)_n - (v_B)_n\right]$$
 
 ::: details Rigorous Proof: Why Restitution Eq. (13.49) Remains Valid Despite External Floor Impulse (Fig. 13.27)
-At first glance, one might wonder whether the external floor impulse $\mathbf{F}_{\text{ext}}\Delta t$ invalidates our earlier derivation of $e = \frac{(v'_B)_n - (v'_A)_n}{(v_A)_n - (v'_B)_n}$! Let us prove (following Beer & Johnston, p. 888, **Fig. 13.27**) that Eq. (13.49) remains **100% exact**:
+At first glance, one might wonder whether the external floor impulse $\mathbf{F}_{\text{ext}}\Delta t$ invalidates our earlier derivation of $e = \frac{(v'_B)_n - (v'_A)_n}{(v_A)_n - (v_B)_n}$! Let us prove (following Beer & Johnston, p. 888, **Fig. 13.27**) that Eq. (13.49) remains **100% exact**:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_27_block_deformation_diagram.png"
+  src="/images/physics/mod5/mod5_fig13_27_block_deformation_diagram.svg"
   alt="Impulse-momentum diagram for constrained block A during the period of deformation"
-  caption="Fig. 13.27: Impulse–momentum diagram for constrained block A alone during the period of deformation. Projecting onto the horizontal x-axis eliminates the vertical floor impulse F'_ext Δt entirely!"
+  caption="Fig. 13.27: Impulse–momentum diagram for constrained block A alone during the period of deformation. Projecting onto the horizontal x-axis eliminates the vertical floor impulse ∫ Pext dt entirely!"
   slide="Sec. 13.4B · Fig. 13.27 (p. 888)"
   badge="📖 Textbook Figure"
-  maxWidth="680px"
+  maxWidth="840px"
 />
 
-1. Draw the impulse–momentum diagram for **block $A$ alone** during the **period of deformation** (*Fig. 13.27*), where $\int \mathbf{P}\,dt$ acts inward along the normal $n$ (making angle $\theta$ with the horizontal $x$-axis) and $\mathbf{F}'_{\text{ext}}\Delta t$ acts vertically upward. At maximum deformation, block $A$ has horizontal velocity $\mathbf{u}$ whose normal component matches ball $B$'s normal component: $u_n = u\cos\theta = (u_B)_n$.
-2. Projecting **Fig. 13.27** onto the **horizontal $x$-axis** eliminates the vertical floor impulse $\mathbf{F}'_{\text{ext}}\Delta t$ completely (Eq. 13.52):
+1. Draw the impulse–momentum diagram for **block $A$ alone** during the **period of deformation** (*Fig. 13.27*), where $\int \mathbf{P}\,dt$ acts inward along the normal $n$ (making angle $\theta$ with the horizontal $x$-axis) and $\int \mathbf{P}_{\text{ext}}\,dt$ acts vertically upward. At maximum deformation, block $A$ has horizontal velocity $\mathbf{u}$ whose normal component matches ball $B$'s normal component: $u_n = u\cos\theta = (u_B)_n$.
+2. Projecting **Fig. 13.27** onto the **horizontal $x$-axis** eliminates the vertical floor impulse $\int \mathbf{P}_{\text{ext}}\,dt$ completely (Eq. 13.52):
    $$m_A v_A - \left(\int P\,dt\right)\cos\theta = m_A u$$
 3. Proceeding identically for the **period of restitution** along the horizontal $x$-axis (Eq. 13.53):
    $$m_A u - \left(\int R\,dt\right)\cos\theta = m_A v'_A$$
@@ -522,18 +522,18 @@ In practical engineering design, mechanics problems rarely belong to a single is
 Consider the textbook's four-stage **Two-Pendulum Impact** benchmark (**Fig. 13.28**, p. 889), where pendulum bob $A$ is released from rest at $A_1$ and strikes stationary pendulum bob $B$, causing $B$ to swing upward through maximum angle $\theta$:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.png"
+  src="/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.svg"
   alt="Four-stage analysis (a)-(d) of an impact between two pendulum bobs combining Energy and Momentum"
-  caption="Fig. 13.28: Multi-principle analysis of colliding pendulums: (a) Conservation of Energy gives bob A's pre-impact speed at A₂; (b–c) Momentum Conservation along x + Restitution gives post-impact speeds at A₃ and B₃ (while ΣF_n = m v²/l gives peak cord tension); (d) Conservation of Energy gives bob B's maximum swing angle θ at B₄."
+  caption="Fig. 13.28: Multi-principle analysis of colliding pendulums: (a) Conservation of Energy gives bob A's pre-impact speed at A₂; (b–c) Momentum Conservation along x + Restitution gives post-impact speeds at A₃ and B₃ (while ΣFn = m v²/l gives peak cord tension); (d) Conservation of Energy gives bob B's maximum swing angle θ at B₄."
   slide="Sec. 13.4C · Fig. 13.28 (p. 889)"
   badge="📖 Textbook Figure"
-  maxWidth="740px"
+  maxWidth="860px"
 />
 
 ---
 
 ### Worked Problem 5.8: Two-Pendulum Impact, Maximum Swing Angle $\theta$ & Peak Cord Tension
-Two smooth pendulum bobs $A$ ($m_A = 2.0\text{ kg}$) and $B$ ($m_B = 3.0\text{ kg}$) hang from parallel inextensible cords of equal length $l = 1.50\text{ m}$ (as in **Fig. 13.28**). Bob $A$ is pulled aside to an initial angle $\theta_0 = 60^\circ$ from the vertical and released from rest, striking stationary bob $B$ directly at the bottom of its swing with coefficient of restitution $e = 0.80$. Take $g = 9.81\text{ m/s}^2$.
+Two smooth pendulum bobs $A$ ($m_A = 2.0\text{ kg}$) and $B$ ($m_B = 3.0\text{ kg}$) hang from parallel inextensible cords of equal length $l = 1.50\text{ m}$ (a variant of **Fig. 13.28**, released here from $\theta_0 = 60^\circ$ rather than the horizontal $\theta_0 = 90^\circ$ shown in the figure). Bob $A$ is pulled aside to an initial angle $\theta_0 = 60^\circ$ from the vertical and released from rest, striking stationary bob $B$ directly at the bottom of its swing with coefficient of restitution $e = 0.80$. Take $g = 9.81\text{ m/s}^2$.
 Determine:
 1. The speed $v_A$ of bob $A$ just before impact (*Fig. 13.28a*).
 2. The velocities $v'_A$ and $v'_B$ of both bobs immediately after impact (*Figs. 13.28b–c*), and the mechanical energy dissipated during the collision.
@@ -599,12 +599,13 @@ Adjust drop angle $\theta_0$, masses $m_A, m_B$, cord length $l$, and restitutio
 We now have at our disposal **three fundamental methods** for solving particle kinetics problems across Modules 3, 4, and 5! Each originates from Newton's Second Law, yet each excels in a distinct engineering domain:
 
 <LectureFigure
-  src="/images/physics/mod5/mod5_fig13_29_smart_kinetics_summary.png"
-  alt="Master comparison of the three kinetics principles: Force-Mass-Acceleration, Work-Energy, and Impulse-Momentum"
-  caption="Fig. 13.29: Master comparison of the three fundamental methods of kinetic analysis — (a) Newton's Second Law (ΣF = ma), (b) Method of Work and Energy (T₁ + U₁→₂ = T₂), and (c) Method of Impulse and Momentum (mv₁ + Imp₁→₂ = mv₂)."
+  src="/images/physics/mod5/mod5_fig13_29_smart_kinetics_summary.svg"
+  alt="S-M-A-R-T Kinetics Problem-Solving Matrix comparing Newton's Second Law, Work-Energy, and Impulse-Momentum"
+  caption="Fig. 13.29: S-M-A-R-T Kinetics Problem-Solving Matrix comparing the three fundamental methods of kinetic analysis — Newton's Second Law (ΣF = ma), Work–Energy (T₁ + V₁ + U₁→₂^(NC) = T₂ + V₂), and Impulse–Momentum (mv₁ + Imp₁→₂ = mv₂)."
   slide="Sec. 13.4C · Fig. 13.29 (p. 890)"
   badge="📖 Textbook Figure"
-  maxWidth="780px"
+  maxWidth="880px"
+  :tall="true"
 />
 
 Applying the **S-M-A-R-T Problem-Solving Methodology** (Beer & Johnston, p. 890) ensures you always choose the cleanest analytical tool:

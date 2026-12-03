@@ -1,0 +1,286 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 680" width="1040" height="680" role="img" aria-label="Four-panel schematic, free-body diagrams, and kinetic diagrams of the 600 N dumbwaiter D and 800 N counterweight C hoisting system">
+  <defs>
+    <!-- Crisp tapered arrowheads (shaft never protrudes past tip) -->
+    <marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-slate" markerWidth="9" markerHeight="7" refX="7.8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.7 L8.5,3.5 L0,6.3 L2.0,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-slate-start" markerWidth="9" markerHeight="7" refX="1.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8.5,0.7 L0,3.5 L8.5,6.3 L6.5,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-red-sm" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-sky" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-green" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-amber-start" markerWidth="10" markerHeight="8" refX="1.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,0.8 L0,4 L9.5,7.2 L7.3,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-violet" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#7c3aed"/>
+    </marker>
+
+    <!-- Diagonal Hatching for fixed ground/walls -->
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="hatch-warm" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f8fafc"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#cbd5e1" stroke-width="1.8"/>
+    </pattern>
+
+    <!-- Metallic Steel Gradients -->
+    <linearGradient id="steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="28%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="85%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="steel-v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="rod-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="32%" stop-color="#eff6ff"/>
+      <stop offset="68%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="collar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="30%" stop-color="#6ee7b7"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="wood-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="car-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="glass-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="55%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="45%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+    <radialGradient id="sphere-cyan" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="38%" stop-color="#38bdf8"/>
+      <stop offset="85%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="pulley-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="coral-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1040" height="680" fill="#ffffff"/>
+  <!-- ============ PANEL (a) TOP-LEFT: SYSTEM SCHEMATIC ============ -->
+  <rect x="24" y="20" width="486" height="316" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="40" y="32" width="188" height="25" rx="12.5" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1"/>
+  <text x="134" y="49" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1e40af">(a) System Schematic</text>
+
+  <!-- Fixed Ceiling Beam -->
+  <rect x="76" y="66" width="232" height="14" fill="url(#hatch)" stroke="none"/>
+  <line x1="76" y1="80" x2="308" y2="80" stroke="#334155" stroke-width="2.6"/>
+
+  <!-- Anchor clevis under ceiling -->
+  <path d="M114,80 L122,92 L130,80 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="122" cy="89" r="3" fill="#1e293b"/>
+
+  <!-- Vertical Guide Rails for Dumbwaiter D -->
+  <rect x="155" y="132" width="7" height="184" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.3"/>
+  <rect x="238" y="132" width="7" height="184" fill="#e0f2fe" stroke="#0284c7" stroke-width="1.3"/>
+
+  <!-- Blue Counterweight Cable (anchor -> under movable pulley -> over P1 -> to D) -->
+  <path d="M122,89 L122,188 A12,12 0 0,0 146,188 L146,106 A16,16 0 0,1 178,106 L178,170"
+        fill="none" stroke="#0284c7" stroke-width="2.6" stroke-linejoin="round"/>
+  <!-- Blue Motor Hoist Cable (from D -> over P2 -> down to Motor M) -->
+  <path d="M222,170 L222,106 A16,16 0 0,1 254,106 L254,286"
+        fill="none" stroke="#1a73e8" stroke-width="2.6" stroke-linejoin="round"/>
+
+  <!-- Pulleys -->
+  <rect x="146" y="80" width="32" height="5" fill="#64748b"/>
+  <path d="M154,85 L157,106 L167,106 L170,85 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="162" cy="106" r="16" fill="url(#pulley-grad)" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="162" cy="106" r="12" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="162" cy="106" r="3.2" fill="#1e293b"/>
+
+  <rect x="222" y="80" width="32" height="5" fill="#64748b"/>
+  <path d="M230,85 L233,106 L243,106 L246,85 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="238" cy="106" r="16" fill="url(#pulley-grad)" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="238" cy="106" r="12" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="238" cy="106" r="3.2" fill="#1e293b"/>
+
+  <circle cx="134" cy="188" r="12" fill="url(#pulley-grad)" stroke="#334155" stroke-width="1.8"/>
+  <circle cx="134" cy="188" r="8" fill="none" stroke="#64748b" stroke-width="1"/>
+  <circle cx="134" cy="188" r="3.2" fill="#1e293b"/>
+  <line x1="134" y1="188" x2="134" y2="210" stroke="#334155" stroke-width="2.4"/>
+
+
+  <!-- Counterweight C -->
+  <rect x="122" y="210" width="24" height="62" rx="3" fill="url(#steel-h)" stroke="#334155" stroke-width="1.8"/>
+  <text x="108" y="246" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" font-weight="700" fill="#1e293b">C</text>
+
+  <!-- Dumbwaiter D -->
+  <circle cx="178" cy="168" r="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <circle cx="222" cy="168" r="4" fill="none" stroke="#334155" stroke-width="1.6"/>
+  <rect x="167" y="171" width="66" height="68" rx="4" fill="url(#steel-h)" stroke="#334155" stroke-width="1.9"/>
+  <text x="200" y="212" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" font-weight="700" fill="#1e293b">D</text>
+
+  <!-- Floor Motor M -->
+  <rect x="252" y="302" width="52" height="18" fill="url(#hatch)" stroke="none"/>
+  <line x1="252" y1="302" x2="304" y2="302" stroke="#334155" stroke-width="2.4"/>
+  <path d="M259,302 L264,286 L272,286 L277,302 Z" fill="#94a3b8" stroke="#334155" stroke-width="1.4"/>
+  <circle cx="268" cy="286" r="14" fill="url(#pulley-grad)" stroke="#1d4ed8" stroke-width="2"/>
+  <circle cx="268" cy="286" r="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.5"/>
+  <text x="292" y="292" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="19" font-weight="700" fill="#1e293b">M</text>
+
+  <!-- Info summary box inside Panel (a) right side -->
+  <rect x="322" y="72" width="174" height="222" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="334" y="96" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#1e40af" letter-spacing="0.4">GIVEN DATA</text>
+  <line x1="334" y1="104" x2="484" y2="104" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="334" y="126" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1e293b"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">W</tspan><tspan dy="3" font-size="72%">C</tspan><tspan dy="-3"> = </tspan><tspan font-weight="700">800 N</tspan></text>
+  <text x="334" y="148" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#1e293b"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">W</tspan><tspan dy="3" font-size="72%">D</tspan><tspan dy="-3"> = </tspan><tspan font-weight="700">600 N</tspan></text>
+  <text x="334" y="170" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#0f9d58"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700">v</tspan><tspan dy="3" font-size="72%">D</tspan><tspan dy="-3"> = </tspan><tspan font-weight="700">8 m/s ↑</tspan></text>
+  <line x1="334" y1="184" x2="484" y2="184" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="334" y="205" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#475569">CABLE CONSTRAINT</text>
+  <text x="334" y="224" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#64748b">(y<tspan dy="3" font-size="74%">D</tspan><tspan dy="-3">, y</tspan><tspan dy="3" font-size="74%">C</tspan><tspan dy="-3"> downward)</tspan></text>
+  <text x="334" y="246" font-family="Georgia, 'Times New Roman', serif" font-size="14" fill="#1e293b"><tspan font-style="italic">y</tspan><tspan dy="3" font-size="72%">D</tspan><tspan dy="-3"> + 2</tspan><tspan font-style="italic">y</tspan><tspan dy="3" font-size="72%">C</tspan><tspan dy="-3"> = const</tspan></text>
+  <text x="334" y="270" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#0369a1"><tspan font-style="italic">v</tspan><tspan dy="3" font-size="72%">D</tspan><tspan dy="-3"> = −2</tspan><tspan font-style="italic">v</tspan><tspan dy="3" font-size="72%">C</tspan></text>
+
+  <!-- ============ PANEL (b) TOP-RIGHT: KINEMATICS & FBDs ============ -->
+  <rect x="530" y="20" width="486" height="316" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="546" y="32" width="380" height="25" rx="12.5" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1"/>
+  <text x="736" y="49" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#065f46">(b) Kinematics &amp; FBDs (v<tspan dy="3" font-size="74%">D</tspan><tspan dy="-3"> = 8 m/s, v</tspan><tspan dy="3" font-size="74%">C</tspan><tspan dy="-3"> = 4 m/s)</tspan></text>
+
+  <!-- Counterweight C FBD (left half of Panel b, cx=664) -->
+  <rect x="652" y="148" width="24" height="68" rx="3" fill="url(#steel-h)" stroke="#334155" stroke-width="1.8"/>
+  <text x="688" y="188" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">C</text>
+  <!-- 2T up -->
+  <line x1="664" y1="148" x2="664" y2="92" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="664" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#dc2626">2<tspan font-style="italic">T</tspan></text>
+  <!-- W_C = 800 N down -->
+  <line x1="664" y1="216" x2="664" y2="270" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="664" y="290" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#dc2626"><tspan font-style="italic">W</tspan><tspan dy="3" font-size="72%">C</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14"> = 800 N</tspan></text>
+  <!-- v_C down arrow -->
+  <line x1="630" y1="156" x2="630" y2="208" stroke="#0f9d58" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <text x="620" y="187" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0f9d58"><tspan font-style="italic">v</tspan><tspan dy="3" font-size="72%">C</tspan></text>
+  <text x="620" y="204" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f9d58">4 m/s</text>
+
+  <!-- Subtle divider between C and D -->
+  <line x1="744" y1="78" x2="744" y2="288" stroke="#cbd5e1" stroke-width="1.2" stroke-dasharray="4,4"/>
+
+  <!-- Dumbwaiter D FBD (right half of Panel b, cx=844) -->
+  <rect x="812" y="148" width="64" height="68" rx="4" fill="url(#steel-h)" stroke="#334155" stroke-width="1.8"/>
+  <text x="798" y="188" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">D</text>
+  <!-- T up (left) and F up (right) -->
+  <line x1="828" y1="148" x2="828" y2="92" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="828" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" font-weight="700" fill="#dc2626">T</text>
+  <line x1="860" y1="148" x2="860" y2="92" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="860" y="82" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" font-weight="700" fill="#dc2626">F</text>
+  <!-- W_D = 600 N down -->
+  <line x1="844" y1="216" x2="844" y2="270" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="844" y="290" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#dc2626"><tspan font-style="italic">W</tspan><tspan dy="3" font-size="72%">D</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14"> = 600 N</tspan></text>
+  <!-- v_D up arrow -->
+  <line x1="898" y1="208" x2="898" y2="156" stroke="#0f9d58" stroke-width="2.8" marker-end="url(#arr-green)"/>
+  <text x="910" y="182" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#0f9d58"><tspan font-style="italic">v</tspan><tspan dy="3" font-size="72%">D</tspan></text>
+  <text x="910" y="199" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#0f9d58">8 m/s</text>
+
+  <!-- Bottom note inside Panel b -->
+  <text x="773" y="322" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">Uniform motion (a = 0):  T = 400 N,  F = 200 N,  P = F · v<tspan dy="3" font-size="74%">D</tspan><tspan dy="-3"> = 1600 W</tspan></text>
+
+  <!-- ============ PANEL (c) BOTTOM-LEFT: COUNTERWEIGHT C FBD = KD ============ -->
+  <rect x="24" y="354" width="486" height="306" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="40" y="366" width="332" height="25" rx="12.5" fill="#fef3c7" stroke="#fde68a" stroke-width="1"/>
+  <text x="206" y="383" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#92400e">(c) Counterweight C: FBD = KD (a<tspan dy="3" font-size="74%">C</tspan><tspan dy="-3"> = 1.25 m/s² ↓)</tspan></text>
+
+  <!-- FBD of C (cx=164) -->
+  <rect x="152" y="476" width="24" height="64" rx="3" fill="url(#steel-h)" stroke="#334155" stroke-width="1.8"/>
+  <text x="138" y="514" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">C</text>
+  <line x1="164" y1="476" x2="164" y2="426" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="164" y="417" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#dc2626">2<tspan font-style="italic">T</tspan></text>
+  <line x1="164" y1="540" x2="164" y2="590" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="164" y="610" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#dc2626">800 N</text>
+  <text x="164" y="629" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b">FBD</text>
+
+  <!-- Equals sign & +y downward axis (cx=267) -->
+  <line x1="250" y1="503" x2="284" y2="503" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="250" y1="514" x2="284" y2="514" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="267" y1="430" x2="267" y2="478" stroke="#334155" stroke-width="2" marker-end="url(#arr-ink)"/>
+  <text x="276" y="462" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15.5" font-weight="700" fill="#334155">+y</text>
+
+  <!-- KD of C (cx=370) -->
+  <rect x="358" y="476" width="24" height="64" rx="3" fill="url(#steel-h)" stroke="#334155" stroke-width="1.8"/>
+  <text x="394" y="514" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">C</text>
+  <line x1="370" y1="508" x2="370" y2="590" stroke="#7c3aed" stroke-width="3.6" marker-end="url(#arr-violet)"/>
+  <text x="370" y="610" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#7c3aed"><tspan font-style="italic">m</tspan><tspan dy="4" font-size="70%">C</tspan><tspan dy="-4"> </tspan><tspan font-style="italic">a</tspan><tspan dy="4" font-size="70%">C</tspan></text>
+  <text x="370" y="629" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b">KD</text>
+
+  <!-- Equation strip bottom BL -->
+  <text x="267" y="650" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">ΣF<tspan dy="3" font-size="74%">y</tspan><tspan dy="-3"> = m</tspan><tspan dy="3" font-size="74%">C</tspan><tspan dy="-3">a</tspan><tspan dy="3" font-size="74%">C</tspan><tspan dy="-3">  ⇒  800 − 2T = m</tspan><tspan dy="3" font-size="74%">C</tspan><tspan dy="-3">a</tspan><tspan dy="3" font-size="74%">C</tspan></text>
+
+  <!-- ============ PANEL (d) BOTTOM-RIGHT: DUMBWAITER D FBD = KD ============ -->
+  <rect x="530" y="354" width="486" height="306" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="546" y="366" width="320" height="25" rx="12.5" fill="#ede9fe" stroke="#ddd6fe" stroke-width="1"/>
+  <text x="706" y="383" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#5b21b6">(d) Dumbwaiter D: FBD = KD (a<tspan dy="3" font-size="74%">D</tspan><tspan dy="-3"> = 2.5 m/s² ↑)</tspan></text>
+
+  <!-- FBD of D (cx=668) -->
+  <rect x="636" y="476" width="64" height="64" rx="4" fill="url(#steel-h)" stroke="#334155" stroke-width="1.8"/>
+  <text x="622" y="514" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">D</text>
+  <line x1="652" y1="476" x2="652" y2="426" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="652" y="417" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" font-weight="700" fill="#dc2626">T</text>
+  <line x1="684" y1="476" x2="684" y2="426" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="684" y="417" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="17" font-weight="700" fill="#dc2626">F</text>
+  <line x1="668" y1="540" x2="668" y2="590" stroke="#dc2626" stroke-width="3.4" marker-end="url(#arr-red)"/>
+  <text x="668" y="610" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="#dc2626">600 N</text>
+  <text x="668" y="629" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b">FBD</text>
+
+  <!-- Equals sign & +y upward axis (cx=774) -->
+  <line x1="757" y1="503" x2="791" y2="503" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="757" y1="514" x2="791" y2="514" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round"/>
+  <line x1="774" y1="478" x2="774" y2="430" stroke="#334155" stroke-width="2" marker-end="url(#arr-ink)"/>
+  <text x="783" y="458" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="15.5" font-weight="700" fill="#334155">+y</text>
+
+  <!-- KD of D (cx=882) -->
+  <rect x="850" y="476" width="64" height="64" rx="4" fill="url(#steel-h)" stroke="#334155" stroke-width="1.8"/>
+  <text x="926" y="514" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="18" font-weight="700" fill="#1e293b">D</text>
+  <line x1="882" y1="510" x2="882" y2="426" stroke="#7c3aed" stroke-width="3.6" marker-end="url(#arr-violet)"/>
+  <text x="882" y="415" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="700" fill="#7c3aed"><tspan font-style="italic">m</tspan><tspan dy="4" font-size="70%">D</tspan><tspan dy="-4"> </tspan><tspan font-style="italic">a</tspan><tspan dy="4" font-size="70%">D</tspan></text>
+  <text x="882" y="629" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="700" fill="#64748b">KD</text>
+
+  <!-- Equation strip bottom BR -->
+  <text x="773" y="650" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#334155">ΣF<tspan dy="3" font-size="74%">y</tspan><tspan dy="-3"> = m</tspan><tspan dy="3" font-size="74%">D</tspan><tspan dy="-3">a</tspan><tspan dy="3" font-size="74%">D</tspan><tspan dy="-3">  ⇒  F + T − 600 = m</tspan><tspan dy="3" font-size="74%">D</tspan><tspan dy="-3">a</tspan><tspan dy="3" font-size="74%">D</tspan></text>
+</svg>

@@ -1,0 +1,93 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 460" width="1040" height="460" role="img" aria-label="Fig. 13.21: Three stages of direct central impact: before impact, maximum deformation, and after impact">
+  <defs>
+    <marker id="arr-green" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#0f9d58"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1040" height="460" fill="#ffffff"/>
+  <rect x="28" y="28" width="984" height="124" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="52" y="82" font-family="'Times New Roman', Georgia, serif" font-size="17.5" font-weight="700" fill="#1e293b">(a) Before impact</text>
+  <text x="52.00" y="108.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="15.5" fill="#475569"><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Approach: </tspan><tspan font-style="italic">v</tspan><tspan font-style="italic" font-weight="400" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5"> &gt; </tspan><tspan font-style="italic">v</tspan><tspan font-style="italic" font-weight="400" dy="4.5" font-size="72%">B</tspan></text>
+  <line x1="288" y1="46" x2="288" y2="134" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="316" y1="106.0" x2="966" y2="106.0" stroke="#0284c7" stroke-width="2.0" stroke-dasharray="8,5"/>
+  <text x="982.00" y="111.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#1e293b"><tspan font-style="italic">x</tspan></text>
+  <circle cx="415.00" cy="106.00" r="34.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="405.48" cy="95.80" rx="7.48" ry="4.76" fill="#ffffff" opacity="0.38" transform="rotate(-30 405.48 95.80)"/>
+  <text x="415.00" y="126.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <circle cx="585.00" cy="106.00" r="34.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="575.48" cy="95.80" rx="7.48" ry="4.76" fill="#ffffff" opacity="0.38" transform="rotate(-30 575.48 95.80)"/>
+  <text x="585.00" y="126.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">B</text>
+  <line x1="371.00" y1="60.00" x2="472.00" y2="60.00" stroke="#0f9d58" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="425.00" y="51.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <line x1="557.00" y1="60.00" x2="614.00" y2="60.00" stroke="#0f9d58" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="589.00" y="51.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan></text>
+  <line x1="340" y1="106.0" x2="940" y2="106.0" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="6,5" opacity="0.55"/>
+  <rect x="28" y="168" width="984" height="124" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="52" y="222" font-family="'Times New Roman', Georgia, serif" font-size="17.5" font-weight="700" fill="#1e293b">(b) Maximum deformation</text>
+  <text x="52.00" y="248.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="15.5" fill="#475569"><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Common velocity </tspan><tspan font-weight="700" font-style="normal">u</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#64748b"> (t = t*)</tspan></text>
+  <line x1="288" y1="186" x2="288" y2="274" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="316" y1="246.0" x2="966" y2="246.0" stroke="#0284c7" stroke-width="2.0" stroke-dasharray="8,5"/>
+  <text x="982.00" y="251.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#1e293b"><tspan font-style="italic">x</tspan></text>
+  <path d="M 626.00 266.40 A 34.00 34.00 0 1 1 626.00 225.60 L 626.00 266.40 Z" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <ellipse cx="590.64" cy="235.80" rx="6.80" ry="4.42" fill="#ffffff" opacity="0.35" transform="rotate(-28 590.64 235.80)"/>
+  <text x="595.80" y="266.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <path d="M 626.00 225.60 A 34.00 34.00 0 1 1 626.00 266.40 L 626.00 225.60 Z" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <ellipse cx="645.04" cy="235.80" rx="6.80" ry="4.42" fill="#ffffff" opacity="0.35" transform="rotate(-28 645.04 235.80)"/>
+  <text x="656.20" y="266.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">B</text>
+  <line x1="626.0" y1="225.6" x2="626.0" y2="266.4" stroke="#dc2626" stroke-width="2.2"/>
+  <line x1="584.00" y1="200.00" x2="665.00" y2="200.00" stroke="#0f9d58" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="628.00" y="191.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">u</tspan></text>
+  <line x1="340" y1="246.0" x2="940" y2="246.0" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="6,5" opacity="0.55"/>
+  <rect x="28" y="308" width="984" height="124" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="52" y="362" font-family="'Times New Roman', Georgia, serif" font-size="17.5" font-weight="700" fill="#1e293b">(c) After impact</text>
+  <text x="52.00" y="388.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="15.5" fill="#475569"><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#475569">Separation: </tspan><tspan font-style="italic">v</tspan><tspan dy="-1.5">′</tspan><tspan font-style="italic" font-weight="400" dy="6.0" dx="-2.5" font-size="72%">B</tspan><tspan dy="-4.5"> &gt; </tspan><tspan font-style="italic">v</tspan><tspan dy="-1.5">′</tspan><tspan font-style="italic" font-weight="400" dy="6.0" dx="-2.5" font-size="72%">A</tspan></text>
+  <line x1="288" y1="326" x2="288" y2="414" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="316" y1="386.0" x2="966" y2="386.0" stroke="#0284c7" stroke-width="2.0" stroke-dasharray="8,5"/>
+  <text x="982.00" y="391.00" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="18" fill="#1e293b"><tspan font-style="italic">x</tspan></text>
+  <circle cx="678.00" cy="386.00" r="34.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="668.48" cy="375.80" rx="7.48" ry="4.76" fill="#ffffff" opacity="0.38" transform="rotate(-30 668.48 375.80)"/>
+  <text x="678.00" y="406.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <circle cx="868.00" cy="386.00" r="34.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="858.48" cy="375.80" rx="7.48" ry="4.76" fill="#ffffff" opacity="0.38" transform="rotate(-30 858.48 375.80)"/>
+  <text x="868.00" y="406.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="18" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="3.0" stroke-linejoin="round">B</text>
+  <line x1="648.00" y1="340.00" x2="707.00" y2="340.00" stroke="#0f9d58" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="681.00" y="331.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">A</tspan></text>
+  <line x1="820.00" y1="340.00" x2="921.00" y2="340.00" stroke="#0f9d58" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="874.00" y="331.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">B</tspan></text>
+  <line x1="340" y1="386.0" x2="940" y2="386.0" stroke="#0284c7" stroke-width="1.6" stroke-dasharray="6,5" opacity="0.55"/>
+</svg>

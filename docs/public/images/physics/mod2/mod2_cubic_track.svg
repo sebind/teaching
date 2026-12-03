@@ -1,0 +1,179 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 560" width="980" height="560" role="img" aria-label="1D rectilinear reversal track and synchronized x(t), v(t), a(t) motion curves for x = t^3 - 6t^2 - 15t + 40">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="980" height="560" fill="#ffffff"/>
+<rect x="24" y="20" width="932" height="152" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="46.0" y="48.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="start">1D Rectilinear Reversal Track</text>
+<text x="934.0" y="48.0" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-weight="400" fill="#1a73e8" text-anchor="end" font-style="italic">x(t) = t³ − 6t² − 15t + 40  (ft)</text>
+<line x1="65" y1="128.0" x2="922" y2="128.0" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-ink)"/>
+<text x="932.0" y="133.0" font-family="Georgia, 'Times New Roman', serif" font-size="17" font-weight="700" fill="#1e293b" text-anchor="start" font-style="italic">x</text>
+<line x1="200.7" y1="122.0" x2="200.7" y2="134.0" stroke="#1e293b" stroke-width="1.6"/>
+<text x="200.7" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle">−60</text>
+<line x1="316.4" y1="122.0" x2="316.4" y2="134.0" stroke="#1e293b" stroke-width="1.6"/>
+<text x="316.4" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">−40</text>
+<line x1="432.1" y1="122.0" x2="432.1" y2="134.0" stroke="#1e293b" stroke-width="1.6"/>
+<text x="432.1" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">−20</text>
+<line x1="547.9" y1="122.0" x2="547.9" y2="134.0" stroke="#1e293b" stroke-width="1.6"/>
+<text x="547.9" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle">0 (O)</text>
+<line x1="663.6" y1="122.0" x2="663.6" y2="134.0" stroke="#1e293b" stroke-width="1.6"/>
+<text x="663.6" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle">+20</text>
+<line x1="779.3" y1="122.0" x2="779.3" y2="134.0" stroke="#1e293b" stroke-width="1.6"/>
+<text x="779.3" y="152.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" text-anchor="middle">+40</text>
+<circle cx="547.9" cy="128.0" r="5.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+<line x1="779.3" y1="84.0" x2="214.7" y2="84.0" stroke="#1a73e8" stroke-width="3" marker-end="url(#arr-blue)"/>
+<path d="M 210.7,84.0 C 182.7,84.0 182.7,104.0 210.7,104.0" fill="none" stroke="#dc2626" stroke-width="3"/>
+<line x1="210.7" y1="104.0" x2="490.0" y2="104.0" stroke="#0f9d58" stroke-width="3" marker-end="url(#arr-green)"/>
+<line x1="779.3" y1="84.0" x2="779.3" y2="128.0" stroke="#1a73e8" stroke-width="1.4" stroke-dasharray="4,3"/>
+<line x1="200.7" y1="84.0" x2="200.7" y2="128.0" stroke="#dc2626" stroke-width="1.4" stroke-dasharray="4,3"/>
+<circle cx="779.3" cy="84.0" r="6.5" fill="url(#sphere-blue)" stroke="#1a73e8" stroke-width="1.4"/>
+<circle cx="200.7" cy="94.0" r="6.5" fill="url(#sphere-red)" stroke="#dc2626" stroke-width="1.4"/>
+<text x="779.3" y="71.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#1a73e8" text-anchor="middle">t = 0  (x = +40 ft)</text>
+<text x="205.7" y="71.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#dc2626" text-anchor="start">Reversal: t = 5 s, v = 0</text>
+<text x="530.0" y="75.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">Moving left (v &lt; 0) · 100 ft</text>
+<text x="530.9" y="108.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#0f9d58" text-anchor="start">Turns right (v &gt; 0, t &gt; 5 s)</text>
+<rect x="24" y="190" width="296" height="350" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="42.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1a73e8" text-anchor="start">Position x(t)</text>
+<text x="304.0" y="218.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="400" fill="#475569" text-anchor="end" font-style="italic">t³−6t²−15t+40</text>
+<line x1="80.0" y1="467.4" x2="294.0" y2="467.4" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="467.4" x2="80.0" y2="467.4" stroke="#1e293b" stroke-width="1.4"/>
+<text x="72.0" y="471.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">−60</text>
+<line x1="80.0" y1="410.2" x2="294.0" y2="410.2" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="410.2" x2="80.0" y2="410.2" stroke="#1e293b" stroke-width="1.4"/>
+<text x="72.0" y="414.7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">−30</text>
+<line x1="76.0" y1="352.9" x2="80.0" y2="352.9" stroke="#1e293b" stroke-width="1.4"/>
+<text x="72.0" y="357.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">0</text>
+<line x1="80.0" y1="276.6" x2="294.0" y2="276.6" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="76.0" y1="276.6" x2="80.0" y2="276.6" stroke="#1e293b" stroke-width="1.4"/>
+<text x="72.0" y="281.1" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">40</text>
+<line x1="80.0" y1="504.0" x2="80.0" y2="236.0" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="76.0" y1="352.9" x2="304.0" y2="352.9" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="88.0" y="244.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" text-anchor="start">x (ft)</text>
+<text x="302.0" y="370.9" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t (s)</text>
+<line x1="145.8" y1="248.0" x2="145.8" y2="496.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,4"/>
+<line x1="145.8" y1="348.9" x2="145.8" y2="356.9" stroke="#1e293b" stroke-width="1.4"/>
+<text x="151.8" y="343.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">2</text>
+<line x1="244.6" y1="248.0" x2="244.6" y2="496.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,4"/>
+<line x1="244.6" y1="348.9" x2="244.6" y2="356.9" stroke="#1e293b" stroke-width="1.4"/>
+<text x="250.6" y="343.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">5</text>
+<path d="M 80.00,276.62 L 82.27,278.64 L 84.54,280.77 L 86.80,283.00 L 89.07,285.33 L 91.34,287.75 L 93.61,290.26 L 95.88,292.86 L 98.14,295.54 L 100.41,298.30 L 102.68,301.14 L 104.95,304.04 L 107.22,307.02 L 109.48,310.05 L 111.75,313.15 L 114.02,316.30 L 116.29,319.51 L 118.56,322.76 L 120.82,326.06 L 123.09,329.40 L 125.36,332.78 L 127.63,336.19 L 129.90,339.63 L 132.16,343.10 L 134.43,346.59 L 136.70,350.10 L 138.97,353.63 L 141.24,357.16 L 143.50,360.71 L 145.77,364.25 L 148.04,367.80 L 150.31,371.35 L 152.58,374.88 L 154.85,378.41 L 157.11,381.92 L 159.38,385.41 L 161.65,388.88 L 163.92,392.33 L 166.19,395.74 L 168.45,399.12 L 170.72,402.46 L 172.99,405.77 L 175.26,409.02 L 177.53,412.23 L 179.79,415.39 L 182.06,418.49 L 184.33,421.53 L 186.60,424.51 L 188.87,427.42 L 191.13,430.26 L 193.40,433.02 L 195.67,435.71 L 197.94,438.31 L 200.21,440.83 L 202.47,443.26 L 204.74,445.59 L 207.01,447.83 L 209.28,449.96 L 211.55,452.00 L 213.81,453.92 L 216.08,455.73 L 218.35,457.43 L 220.62,459.00 L 222.89,460.45 L 225.15,461.78 L 227.42,462.97 L 229.69,464.03 L 231.96,464.96 L 234.23,465.73 L 236.49,466.37 L 238.76,466.85 L 241.03,467.18 L 243.30,467.36 L 245.57,467.37 L 247.83,467.22 L 250.10,466.90 L 252.37,466.41 L 254.64,465.74 L 256.91,464.89 L 259.17,463.86 L 261.44,462.64 L 263.71,461.24 L 265.98,459.63 L 268.25,457.83 L 270.51,455.83 L 272.78,453.62 L 275.05,451.20 L 277.32,448.57 L 279.59,445.73 L 281.86,442.66 L 284.12,439.36" fill="none" stroke="#1a73e8" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="80.0" cy="276.6" r="4.8" fill="#ffffff" stroke="#1a73e8" stroke-width="2.4"/>
+<text x="92.0" y="268.6" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1a73e8" text-anchor="start" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(0, 40)</text>
+<line x1="80.0" y1="467.4" x2="244.6" y2="467.4" stroke="#1a73e8" stroke-width="1.1" stroke-dasharray="3,3" opacity="0.65"/>
+<circle cx="244.6" cy="467.4" r="4.8" fill="#ffffff" stroke="#1a73e8" stroke-width="2.4"/>
+<text x="238.6" y="489.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#1a73e8" text-anchor="middle" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(5, −60)</text>
+<rect x="342" y="190" width="296" height="350" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="360.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f9d58" text-anchor="start">Velocity v(t)</text>
+<text x="622.0" y="218.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="400" fill="#475569" text-anchor="end" font-style="italic">3t²−12t−15</text>
+<line x1="398.0" y1="466.4" x2="612.0" y2="466.4" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="394.0" y1="466.4" x2="398.0" y2="466.4" stroke="#1e293b" stroke-width="1.4"/>
+<text x="390.0" y="470.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">−27</text>
+<line x1="398.0" y1="422.0" x2="612.0" y2="422.0" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="394.0" y1="422.0" x2="398.0" y2="422.0" stroke="#1e293b" stroke-width="1.4"/>
+<text x="390.0" y="426.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">−15</text>
+<line x1="394.0" y1="366.4" x2="398.0" y2="366.4" stroke="#1e293b" stroke-width="1.4"/>
+<text x="390.0" y="370.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">0</text>
+<line x1="398.0" y1="292.4" x2="612.0" y2="292.4" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="394.0" y1="292.4" x2="398.0" y2="292.4" stroke="#1e293b" stroke-width="1.4"/>
+<text x="390.0" y="296.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">20</text>
+<line x1="398.0" y1="504.0" x2="398.0" y2="236.0" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="394.0" y1="366.4" x2="622.0" y2="366.4" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="406.0" y="244.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" text-anchor="start">v (ft/s)</text>
+<text x="620.0" y="384.4" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t (s)</text>
+<line x1="463.8" y1="248.0" x2="463.8" y2="496.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,4"/>
+<line x1="463.8" y1="362.4" x2="463.8" y2="370.4" stroke="#1e293b" stroke-width="1.4"/>
+<text x="463.8" y="357.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">2</text>
+<line x1="562.6" y1="248.0" x2="562.6" y2="496.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,4"/>
+<line x1="562.6" y1="362.4" x2="562.6" y2="370.4" stroke="#1e293b" stroke-width="1.4"/>
+<path d="M 398.00,421.97 L 400.27,424.98 L 402.54,427.88 L 404.80,430.68 L 407.07,433.37 L 409.34,435.95 L 411.61,438.43 L 413.88,440.81 L 416.14,443.08 L 418.41,445.24 L 420.68,447.30 L 422.95,449.25 L 425.22,451.10 L 427.48,452.84 L 429.75,454.48 L 432.02,456.01 L 434.29,457.44 L 436.56,458.76 L 438.82,459.97 L 441.09,461.08 L 443.36,462.09 L 445.63,462.99 L 447.90,463.78 L 450.16,464.47 L 452.43,465.05 L 454.70,465.53 L 456.97,465.90 L 459.24,466.17 L 461.50,466.33 L 463.77,466.39 L 466.04,466.34 L 468.31,466.18 L 470.58,465.92 L 472.85,465.56 L 475.11,465.09 L 477.38,464.51 L 479.65,463.83 L 481.92,463.04 L 484.19,462.15 L 486.45,461.15 L 488.72,460.05 L 490.99,458.84 L 493.26,457.53 L 495.53,456.11 L 497.79,454.58 L 500.06,452.95 L 502.33,451.22 L 504.60,449.37 L 506.87,447.43 L 509.13,445.38 L 511.40,443.22 L 513.67,440.96 L 515.94,438.59 L 518.21,436.12 L 520.47,433.54 L 522.74,430.85 L 525.01,428.06 L 527.28,425.17 L 529.55,422.17 L 531.81,419.06 L 534.08,415.85 L 536.35,412.53 L 538.62,409.11 L 540.89,405.58 L 543.15,401.95 L 545.42,398.21 L 547.69,394.37 L 549.96,390.42 L 552.23,386.37 L 554.49,382.21 L 556.76,377.94 L 559.03,373.57 L 561.30,369.10 L 563.57,364.51 L 565.83,359.83 L 568.10,355.03 L 570.37,350.14 L 572.64,345.13 L 574.91,340.03 L 577.17,334.81 L 579.44,329.49 L 581.71,324.07 L 583.98,318.54 L 586.25,312.90 L 588.51,307.16 L 590.78,301.32 L 593.05,295.37 L 595.32,289.31 L 597.59,283.15 L 599.86,276.88 L 602.12,270.51" fill="none" stroke="#0f9d58" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="398.0" cy="422.0" r="4.8" fill="#ffffff" stroke="#0f9d58" stroke-width="2.4"/>
+<text x="408.0" y="414.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f9d58" text-anchor="start" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(0, −15)</text>
+<line x1="398.0" y1="466.4" x2="463.8" y2="466.4" stroke="#0f9d58" stroke-width="1.1" stroke-dasharray="3,3" opacity="0.65"/>
+<circle cx="463.8" cy="466.4" r="4.8" fill="#ffffff" stroke="#0f9d58" stroke-width="2.4"/>
+<text x="463.8" y="486.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f9d58" text-anchor="middle" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(2, −27)</text>
+<circle cx="562.6" cy="366.4" r="4.8" fill="#ffffff" stroke="#0f9d58" stroke-width="2.4"/>
+<text x="550.6" y="354.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#0f9d58" text-anchor="end" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(5, 0)</text>
+<rect x="660" y="190" width="296" height="350" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="678.0" y="218.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#dc2626" text-anchor="start">Acceleration a(t)</text>
+<text x="940.0" y="218.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="400" fill="#475569" text-anchor="end" font-style="italic">6t − 12</text>
+<line x1="716.0" y1="463.7" x2="930.0" y2="463.7" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="712.0" y1="463.7" x2="716.0" y2="463.7" stroke="#1e293b" stroke-width="1.4"/>
+<text x="708.0" y="468.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">−12</text>
+<line x1="712.0" y1="399.0" x2="716.0" y2="399.0" stroke="#1e293b" stroke-width="1.4"/>
+<text x="708.0" y="403.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">0</text>
+<line x1="716.0" y1="301.9" x2="930.0" y2="301.9" stroke="#e2e8f0" stroke-width="1"/>
+<line x1="712.0" y1="301.9" x2="716.0" y2="301.9" stroke="#1e293b" stroke-width="1.4"/>
+<text x="708.0" y="306.4" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">18</text>
+<line x1="716.0" y1="504.0" x2="716.0" y2="236.0" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<line x1="712.0" y1="399.0" x2="940.0" y2="399.0" stroke="#1e293b" stroke-width="1.8" marker-end="url(#arr-ink-sm)"/>
+<text x="724.0" y="244.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#1e293b" text-anchor="start">a (ft/s²)</text>
+<text x="938.0" y="417.0" font-family="Georgia, 'Times New Roman', serif" font-size="12.5" font-weight="400" fill="#1e293b" text-anchor="end" font-style="italic">t (s)</text>
+<line x1="781.8" y1="248.0" x2="781.8" y2="496.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,4"/>
+<line x1="781.8" y1="395.0" x2="781.8" y2="403.0" stroke="#1e293b" stroke-width="1.4"/>
+<line x1="880.6" y1="248.0" x2="880.6" y2="496.0" stroke="#94a3b8" stroke-width="1.1" stroke-dasharray="4,4"/>
+<line x1="880.6" y1="395.0" x2="880.6" y2="403.0" stroke="#1e293b" stroke-width="1.4"/>
+<text x="880.6" y="390.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#475569" text-anchor="middle" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">5</text>
+<path d="M 716.00,463.65 L 718.27,461.42 L 720.54,459.20 L 722.80,456.97 L 725.07,454.74 L 727.34,452.51 L 729.61,450.28 L 731.88,448.05 L 734.14,445.82 L 736.41,443.60 L 738.68,441.37 L 740.95,439.14 L 743.22,436.91 L 745.48,434.68 L 747.75,432.45 L 750.02,430.23 L 752.29,428.00 L 754.56,425.77 L 756.82,423.54 L 759.09,421.31 L 761.36,419.08 L 763.63,416.86 L 765.90,414.63 L 768.16,412.40 L 770.43,410.17 L 772.70,407.94 L 774.97,405.71 L 777.24,403.49 L 779.50,401.26 L 781.77,399.03 L 784.04,396.80 L 786.31,394.57 L 788.58,392.34 L 790.85,390.11 L 793.11,387.89 L 795.38,385.66 L 797.65,383.43 L 799.92,381.20 L 802.19,378.97 L 804.45,376.74 L 806.72,374.52 L 808.99,372.29 L 811.26,370.06 L 813.53,367.83 L 815.79,365.60 L 818.06,363.37 L 820.33,361.15 L 822.60,358.92 L 824.87,356.69 L 827.13,354.46 L 829.40,352.23 L 831.67,350.00 L 833.94,347.78 L 836.21,345.55 L 838.47,343.32 L 840.74,341.09 L 843.01,338.86 L 845.28,336.63 L 847.55,334.40 L 849.81,332.18 L 852.08,329.95 L 854.35,327.72 L 856.62,325.49 L 858.89,323.26 L 861.15,321.03 L 863.42,318.81 L 865.69,316.58 L 867.96,314.35 L 870.23,312.12 L 872.49,309.89 L 874.76,307.66 L 877.03,305.44 L 879.30,303.21 L 881.57,300.98 L 883.83,298.75 L 886.10,296.52 L 888.37,294.29 L 890.64,292.06 L 892.91,289.84 L 895.17,287.61 L 897.44,285.38 L 899.71,283.15 L 901.98,280.92 L 904.25,278.69 L 906.51,276.47 L 908.78,274.24 L 911.05,272.01 L 913.32,269.78 L 915.59,267.55 L 917.86,265.32 L 920.12,263.10" fill="none" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round"/>
+<circle cx="716.0" cy="463.7" r="4.8" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="726.0" y="479.7" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="start" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(0, −12)</text>
+<circle cx="781.8" cy="399.0" r="4.8" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="787.8" y="417.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="start" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(2, 0)</text>
+<line x1="716.0" y1="301.9" x2="880.6" y2="301.9" stroke="#dc2626" stroke-width="1.1" stroke-dasharray="3,3" opacity="0.65"/>
+<circle cx="880.6" cy="301.9" r="4.8" fill="#ffffff" stroke="#dc2626" stroke-width="2.4"/>
+<text x="872.6" y="289.9" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" fill="#dc2626" text-anchor="end" paint-order="stroke" stroke="#f8fafc" stroke-width="4" stroke-linejoin="round">(5, +18)</text>
+</svg>

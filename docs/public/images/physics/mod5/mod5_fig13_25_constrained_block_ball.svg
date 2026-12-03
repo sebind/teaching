@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 460" width="760" height="460" role="img" aria-label="Fig. 13.25: Constrained oblique impact between wedge-block A on floor rollers and unconstrained sphere B">
+  <defs>
+    <marker id="arr-green" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-axis" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="760" height="460" fill="#ffffff"/>
+  <rect x="20" y="20" width="720" height="420" rx="16" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="52" y="376.0" width="656" height="34" fill="url(#hatch-ground)" stroke="none"/>
+  <line x1="52" y1="376.0" x2="708" y2="376.0" stroke="#1e293b" stroke-width="2.4"/>
+  <circle cx="214.0" cy="368.0" r="8.0" fill="url(#grad-steel)" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="260.4" cy="368.0" r="8.0" fill="url(#grad-steel)" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="306.8" cy="368.0" r="8.0" fill="url(#grad-steel)" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="353.2" cy="368.0" r="8.0" fill="url(#grad-steel)" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="399.6" cy="368.0" r="8.0" fill="url(#grad-steel)" stroke="#475569" stroke-width="1.5"/>
+  <circle cx="446.0" cy="368.0" r="8.0" fill="url(#grad-steel)" stroke="#475569" stroke-width="1.5"/>
+  <clipPath id="clip-wedge-25"><path d="M 192.0 360.0 L 468.0 360.0 L 378.0 204.0 L 192.0 204.0 Z"/></clipPath>
+  <path d="M 192.0 360.0 L 468.0 360.0 L 378.0 204.0 L 192.0 204.0 Z" fill="url(#grad-wood)" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <g clip-path="url(#clip-wedge-25)" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.28">
+    <path d="M 182.0 222.0 C 274.8 208.0, 371.4 238.0, 478.0 218.0"/>
+    <path d="M 182.0 252.0 C 274.8 238.0, 371.4 268.0, 478.0 248.0"/>
+    <path d="M 182.0 282.0 C 274.8 268.0, 371.4 298.0, 478.0 278.0"/>
+    <path d="M 182.0 312.0 C 274.8 298.0, 371.4 328.0, 478.0 308.0"/>
+    <path d="M 182.0 342.0 C 274.8 328.0, 371.4 358.0, 478.0 338.0"/>
+  </g>
+  <path d="M 192.0 360.0 L 468.0 360.0 L 378.0 204.0 L 192.0 204.0 Z" fill="none" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round"/>
+  <text x="356.6" y="280.6" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#fde68a" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <circle cx="469.77" cy="255.01" r="54.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="454.65" cy="238.81" rx="11.88" ry="7.56" fill="#ffffff" opacity="0.38" transform="rotate(-30 454.65 238.81)"/>
+  <line x1="433.99" y1="301.06" x2="317.31" y2="98.80" stroke="#1e293b" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <line x1="327.72" y1="336.97" x2="632.18" y2="161.32" stroke="#1e293b" stroke-width="2.0" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <polyline points="432.53,276.50 427.03,266.98 417.50,272.47" fill="none" stroke="#475569" stroke-width="1.3"/>
+  <circle cx="423.0" cy="282.0" r="3.6" fill="#1e293b"/>
+  <text x="303.06" y="108.37" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">t</tspan></text>
+  <text x="642.88" y="178.07" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">n</tspan></text>
+  <line x1="92.00" y1="314.00" x2="279.00" y2="314.00" stroke="#0f9d58" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="128.00" y1="272.00" x2="279.00" y2="272.00" stroke="#1a73e8" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <text x="82.00" y="320.00" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <text x="118.00" y="278.00" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">A</tspan></text>
+  <line x1="532.34" y1="147.34" x2="473.29" y2="248.96" stroke="#0f9d58" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <line x1="469.77" y1="255.01" x2="556.25" y2="271.43" stroke="#1a73e8" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <text x="456.78" y="237.49" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#1e293b" paint-order="stroke" stroke="#e2c39a" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">B</tspan></text>
+  <text x="492.82" y="179.49" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan></text>
+  <text x="573.12" y="286.74" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="21" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">B</tspan></text>
+  <rect x="44" y="42" width="184" height="58" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+  <line x1="58.00" y1="61.00" x2="83.50" y2="61.00" stroke="#0f9d58" stroke-width="3.4" stroke-linecap="butt" marker-end="url(#arr-green)"/>
+  <text x="100" y="66" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">Before impact (v)</text>
+  <line x1="58.00" y1="84.00" x2="83.50" y2="84.00" stroke="#1a73e8" stroke-width="3.4" stroke-linecap="butt" marker-end="url(#arr-blue)"/>
+  <text x="100" y="89" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#1e293b">After impact (v′)</text>
+  <text x="380" y="426" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">Smooth horizontal floor rollers constrain wedge A to horizontal motion only</text>
+</svg>

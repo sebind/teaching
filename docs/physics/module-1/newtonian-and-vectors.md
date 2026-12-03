@@ -1,3 +1,8 @@
+---
+title: 1.1 Newtonian Foundations & Vector Mechanics
+description: Aristotle vs. Galileo, Newton's Three Laws of Motion, particle idealization, principle of transmissibility, Parallelogram Law proof, and vector resultants.
+---
+
 # 1.1 Newtonian Foundations & Vector Mechanics
 
 Welcome to **23IM102 – Physics**, instructed by **Dr. Sebin Devasia** (Department of Physics, PSG Institute of Advanced Studies). This course bridges classical physical principles with rigorous analytical mechanics, providing the engineering foundation necessary to analyze everything from micro-mechanisms to aerospace structures.
@@ -26,7 +31,7 @@ To explain why a thrown arrow continues through the air after leaving the bowstr
 Aristotle's fundamental flaw was confusing an **environmental resistance (friction and drag)** with an **inherent requirement of motion**.
 
 ### Galileo's Frictionless Thought Experiment (1564–1642)
-Galileo Galilei demolished Aristotle's view using idealized thought experiments (*gedankenexperimenten*) verified on smooth inclined planes:
+Galileo Galilei demolished Aristotle's view using idealized thought experiments (*Gedankenexperimente*) verified on smooth inclined planes:
 
 1. **Downhill Ramp:** A ball rolling down an incline accelerates because gravity assists its motion.
 2. **Uphill Ramp:** A ball rolling up an incline decelerates because gravity opposes its motion.
@@ -79,10 +84,10 @@ Consider a stone of mass $m$ whirling in a horizontal circle of radius $r$ at co
 :::
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_circular_momentum.png"
-  caption="Newton's Second Law in circular motion: a stone whirled on a string experiences an inward centripetal force producing a continuous rate of change of momentum toward the center."
+  src="/images/physics/mod1/mod1_circular_momentum.svg"
+  caption="Newton's Second Law in circular motion: (a) perspective orbit with inward cord tension T = mv²/r and tangent velocity v; (b) top view showing centripetal acceleration aₙ and straight tangent fly-off when the cord snaps (T = 0)."
   slide="Mod 1 Part 1 · Slide 9"
-  max-width="340px"
+  maxWidth="780px"
 />
 
 ### Newton's Third Law (Action and Reaction)
@@ -94,10 +99,10 @@ $$
 $$
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_spring_third_law.png"
-  caption="Newton's Third Law: mutual action-reaction force pairs (F and -F) when compressing a coiled spring and between interacting bodies."
+  src="/images/physics/mod1/mod1_spring_third_law.svg"
+  caption="Newton's Third Law: equal and opposite action–reaction pairs (F and −F) in (a) a compressed coiled spring, (b) interlocked spring scales, and (c) Earth–Satellite mutual gravity."
   slide="Mod 1 Part 1 · Slide 10"
-  max-width="760px"
+  maxWidth="840px"
 />
 
 ::: warning The Action-Reaction Fallacy: Why They Never Cancel
@@ -126,7 +131,7 @@ The following four foundational problems from Dr. Sebin Devasia's lecture illust
    $$
 2. **Kinetics (Newton's Second Law):**
    $$
-   F_{brake} = m a = (63\text{ kg})(-2.833\text{ m/s}^2) = -178.5\text{ N}
+   F_{\text{brake}} = m a = (63\text{ kg})(-2.833\text{ m/s}^2) = -178.5\text{ N}
    $$
 3. **Engineering Conclusion:**
    The retarding braking force has a magnitude of **$178.5\text{ N}$** and acts in the direction opposite to the bicycle's forward velocity.
@@ -137,10 +142,10 @@ The following four foundational problems from Dr. Sebin Devasia's lecture illust
 
 **Step-by-Step Solution:**
 1. **System Identification:** Consider firearm + bullet as a single closed system.
-2. **External Forces:** Over the infinitesimal duration of the explosion, the horizontal net external force is zero ($\sum F_{ext,x} = 0$).
+2. **External Forces:** Over the infinitesimal duration of the explosion, the horizontal net external force is zero ($\sum F_{\text{ext},x} = 0$).
 3. **Conservation of Linear Momentum:**
    $$
-   P_{initial} = P_{final} \implies 0 = M V + m v
+   P_{\text{initial}} = P_{\text{final}} \implies 0 = M V + m v
    $$
 4. **Solving for Recoil Velocity $V$:**
    $$
@@ -188,11 +193,11 @@ Calculate:
 :::
 
 ::: details Problem 4: Calculus Kinematic Trajectory & Force Derivation
-**Statement:** A particle of mass $m$ moves along a vertical axis such that its position as a function of time is given by:
+**Statement:** A particle of mass $m$ moves along a vertical axis (with the $+y$ axis oriented downward) such that its position as a function of time is given by:
 $$
 y(t) = ut + \frac{1}{2}gt^2
 $$
-where $u$ is the initial velocity and $g$ is a constant. Use differential calculus to determine the velocity, acceleration, and the net force acting on the particle.
+where $u$ is the initial downward velocity and $g$ is the constant downward gravitational acceleration. Use differential calculus to determine the velocity, acceleration, and the net force acting on the particle.
 
 **Step-by-Step Solution:**
 1. **Instantaneous Velocity:** Differentiating position with respect to time:
@@ -201,14 +206,14 @@ where $u$ is the initial velocity and $g$ is a constant. Use differential calcul
    $$
 2. **Instantaneous Acceleration:** Differentiating velocity with respect to time:
    $$
-   a(t) = \frac{dv}{dt} = \frac{d}{dt}(u + gt) = g
+   a(t) = \frac{dv}{dt} = \frac{d}{dt}(u + gt) = +g
    $$
-3. **Net Dynamic Force:** Applying Newton's Second Law:
+3. **Net Dynamic Force:** Applying Newton's Second Law along the downward $+y$ axis:
    $$
-   F_{net} = m a = m g
+   F_{\text{net}} = m a = +m g
    $$
 4. **Engineering Conclusion:**
-   The particle experiences a constant downward gravitational force of magnitude **$mg$**, producing a linear velocity growth rate of **$g$**.
+   Because $+y$ points downward, the positive result $F_{\text{net}} = +mg$ represents a constant downward gravitational force of magnitude **$mg$**, producing a linear downward velocity growth rate of **$g$**.
 :::
 
 ---
@@ -251,14 +256,14 @@ In mechanics, vectors are classified according to how their point of application
 | :--- | :--- | :--- |
 | **Fixed (Bound) Vector** | Tied permanently to a specific point of application. Cannot be shifted without altering the physical phenomenon. | Stress and strain vectors at a point inside a deformed structural beam. |
 | **Sliding Vector** | Can slide anywhere along its unique **line of action** without altering the external effect on a rigid body. | An external pushing or pulling force on a rigid chassis (**Principle of Transmissibility**). |
-| **Free Vector** | Can be moved anywhere in space parallel to itself without change. | The couple moment $\mathbf{M}$, or angular velocity $\boldsymbol{\omega}$ of a translating body. |
+| **Free Vector** | Can be moved anywhere in space parallel to itself without change. | The couple moment $\mathbf{M}$, or angular velocity $\boldsymbol{\omega}$ of a rotating rigid body. |
 | **Concurrent Vectors** | Multiple vectors whose lines of action all intersect at a single mutual point. | All forces acting on a particle. |
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_vector_concurrent.png"
-  caption="Vector operations comparing collinear and non-collinear vectors alongside concurrent forces intersecting at a common point O."
+  src="/images/physics/mod1/mod1_vector_concurrent.svg"
+  caption="Vector classification: (a) non-collinear vectors, (b–c) true collinear vectors sharing a single line of action in the same or opposite sense, and (d) concurrent forces intersecting at a common point O."
   slide="Mod 1 Part 1 · Slide 15"
-  max-width="440px"
+  maxWidth="820px"
 />
 
 ### The Principle of Transmissibility
@@ -277,7 +282,7 @@ Whether you push a stalled car from behind with $500\text{ N}$ at bumper point $
 
 ## 6. The Parallelogram Law & Triangle Rule
 
-Vectors do not combine according to simple scalar arithmetic. If you pull a stake with $3\text{ N}$ north and $4\text{ N}$ east, the total force is not $7\text{ N}$, but $5\text{ N}$ at $53.13^\circ$.
+Vectors do not combine according to simple scalar arithmetic. If you pull a stake with $3\text{ N}$ north and $4\text{ N}$ east, the total force is not $7\text{ N}$, but $5\text{ N}$ at $36.87^\circ$ north of east (since $\tan^{-1}(3/4) = 36.87^\circ$).
 
 Vector addition is governed by the **Parallelogram Law of Addition**, an experimental axiom first formulated by Simon Stevin (1586) and Sir Isaac Newton.
 
@@ -286,42 +291,43 @@ Vector addition is governed by the **Parallelogram Law of Addition**, an experim
 The **Triangle Rule** is the direct tip-to-tail equivalent: translate vector $\mathbf{Q}$ parallel to itself until its tail meets the tip of $\mathbf{P}$. The closing vector from the tail of $\mathbf{P}$ to the tip of $\mathbf{Q}$ is the resultant $\mathbf{R}$.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_resultants_infographic.png"
-  caption="Finding the 'Net Effect' (Resultants): visual comparison of the Parallelogram Law (tail-to-tail diagonal) and the Triangle Rule (tip-to-tail chaining)."
+  src="/images/physics/mod1/mod1_resultants_infographic.svg"
+  caption="Finding the Net Effect (Resultants): visual comparison of the Parallelogram Law (tail-to-tail diagonal) and the Triangle Rule (tip-to-tail chaining P followed by Q)."
   slide="Mod 1 Part 2 · Slide 3"
-  max-width="760px"
+  maxWidth="840px"
 />
 
 ### Full Geometric Derivation via the Pythagorean Theorem
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_parallelogram_proof.png"
-  caption="Geometric derivation of the Law of Cosines on parallelogram OACB with perpendicular drop CD onto the extended baseline."
+  src="/images/physics/mod1/mod1_parallelogram_proof.svg"
+  caption="Geometric derivation of the Law of Cosines on parallelogram OACB showing forces P and Q, resultant diagonal R, included angle θ, inclination α, and perpendicular drop CD."
   slide="Mod 1 Part 1 · Slide 17"
-  max-width="540px"
+  maxWidth="720px"
 />
 
-Consider two vectors $\mathbf{P}$ and $\mathbf{Q}$ originating from point $O$ (labeled $A$ in our equations below) with an included angle $\theta$ between their lines of action.
-1. Let $\vec{AB} = \mathbf{P}$ along the horizontal reference axis.
-2. Let $\vec{BC} = \mathbf{Q}$ inclined at angle $\theta$ to the horizontal.
-3. Drop a perpendicular from vertex $C$ to intersect the extended line $AB$ at point $D$.
+Consider two concurrent forces $\mathbf{P}$ and $\mathbf{Q}$ originating from point $O$ with an included angle $\theta$ between their lines of action:
+1. Let $\vec{OA} = \mathbf{P}$ along the horizontal reference axis (length $OA = P$).
+2. Let $\vec{OB} = \mathbf{Q}$ inclined at angle $\theta$ above $OA$ (length $OB = Q$).
+3. Complete parallelogram $OACB$ so that side $AC$ is parallel and equal to $\mathbf{Q}$ ($AC = Q$) and diagonal $\vec{OC} = \mathbf{R}$ is the resultant.
+4. Extend baseline $OA$ horizontally and drop a perpendicular from vertex $C$ meeting the extended line at point $D$.
 
-From the right-angled triangle $\triangle BDC$:
+In right triangle $\triangle ADC$ (with exterior angle $\angle CAD = \theta$):
 $$
-BD = Q \cos\theta
+AD = Q \cos\theta
 $$
 $$
 CD = Q \sin\theta
 $$
 
-Now examine the large right-angled triangle $\triangle ADC$:
-- Base: $AD = AB + BD = P + Q \cos\theta$
+Now examine the large right triangle $\triangle ODC$:
+- Base: $OD = OA + AD = P + Q \cos\theta$
 - Height: $CD = Q \sin\theta$
-- Hypotenuse: $AC = R$
+- Hypotenuse: $OC = R$
 
-Applying the Pythagorean Theorem to $\triangle ADC$:
+Applying the Pythagorean Theorem to $\triangle ODC$:
 $$
-(AC)^2 = (AD)^2 + (CD)^2
+(OC)^2 = (OD)^2 + (CD)^2
 $$
 $$
 R^2 = (P + Q \cos\theta)^2 + (Q \sin\theta)^2
@@ -343,16 +349,16 @@ R = \sqrt{P^2 + Q^2 + 2PQ\cos\theta}
 $$
 
 ### Direction of the Resultant ($\alpha$)
-Let $\alpha$ be the angle between the resultant $\mathbf{R}$ and the component vector $\mathbf{P}$. In right triangle $\triangle ADC$:
+Let $\alpha$ be the angle between the resultant $\mathbf{R}$ and vector $\mathbf{P}$ ($\angle COD = \alpha$). In right triangle $\triangle ODC$:
 $$
-\tan\alpha = \frac{\text{Opposite}}{\text{Adjacent}} = \frac{CD}{AD} = \frac{Q \sin\theta}{P + Q \cos\theta}
+\tan\alpha = \frac{\text{Opposite}}{\text{Adjacent}} = \frac{CD}{OD} = \frac{Q \sin\theta}{P + Q \cos\theta}
 $$
 $$
 \alpha = \tan^{-1}\left( \frac{Q \sin\theta}{P + Q \cos\theta} \right)
 $$
 
 ### Law of Sines Formulation
-In any closed force triangle formed by $\mathbf{P}$, $\mathbf{Q}$, and $\mathbf{R}$, the internal angles opposite to the sides allow solving unknowns directly via the **Law of Sines**:
+In force triangle $\triangle OAC$ formed by $\mathbf{P}$, $\mathbf{Q}$, and $\mathbf{R}$, let $\alpha$ be the angle between $\mathbf{R}$ and $\mathbf{P}$ (opposite side $AC = Q$) and let $\beta = \theta - \alpha$ be the angle between $\mathbf{R}$ and $\mathbf{Q}$ (equal to $\angle ACO$, opposite side $OA = P$). Since the interior angle opposite $OC = R$ is $\angle OAC = 180^\circ - \theta$, the **Law of Sines** yields:
 $$
 \frac{P}{\sin\beta} = \frac{Q}{\sin\alpha} = \frac{R}{\sin(180^\circ - \theta)} = \frac{R}{\sin\theta}
 $$
@@ -378,19 +384,19 @@ $$
 When multiple tugboats act simultaneously on an ocean liner, vector mechanics reduces the complex system of forces into a single equivalent resultant $\mathbf{R} = \sum \mathbf{F}$ that produces the exact same external rigid-body effect:
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_tugboat_case_study.png"
-  caption="Case Study — The Tugboat Resultant: reducing multiple concurrent tugboat forces into one net resultant vector R = ΣF."
+  src="/images/physics/mod1/mod1_tugboat_case_study.svg"
+  caption="Case Study — Equivalent Tugboat Resultant: four concurrent tugboat forces P₁, P₂, P₃, and P₄ acting at bow O replaced by one equivalent resultant R = P₁ + P₂ + P₃ + P₄."
   slide="Mod 1 Part 2 · Slide 7"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 Conversely, any single force $\mathbf{F}$ inclined at angle $\theta$ can be decomposed into two mutually perpendicular rectangular components $F_x = F\cos\theta$ and $F_y = F\sin\theta$—the analytical foundation we expand in Chapter 1.2:
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_force_resolution.png"
-  caption="Resolving a single force vector F into orthogonal rectangular components F cos θ (horizontal) and F sin θ (vertical)."
+  src="/images/physics/mod1/mod1_force_resolution.svg"
+  caption="Preview of rectangular decomposition (expanded analytically in Chapter 1.2): resolving force F into orthogonal components Fₓ = F cos θ and Fᵧ = F sin θ."
   slide="Mod 1 Part 1 · Slide 19"
-  max-width="680px"
+  maxWidth="800px"
 />
 
 ---
@@ -410,6 +416,6 @@ Experiment with the vector summation principles derived above. Adjust the slider
 | **Newton's First Law** | $\sum \mathbf{F} = \mathbf{0} \implies \mathbf{v} = \text{const.}$ | Holds in Inertial Reference Frames |
 | **Newton's Second Law** | $\mathbf{F} = \frac{d\mathbf{p}}{dt} = m\mathbf{a}$ | Invariant mass $m$ |
 | **Newton's Third Law** | $\mathbf{F}_{AB} = -\mathbf{F}_{BA}$ | Simultaneous, acts on two distinct bodies |
-| **Resultant Magnitude** | $R = \sqrt{P^2 + Q^2 + 2PQ\cos\theta}$ | Derived via $\triangle ADC$ Pythagorean proof |
+| **Resultant Magnitude** | $R = \sqrt{P^2 + Q^2 + 2PQ\cos\theta}$ | Derived via $\triangle ODC$ Pythagorean proof |
 | **Resultant Inclination** | $\tan\alpha = \frac{Q\sin\theta}{P + Q\cos\theta}$ | Measured relative to vector $\mathbf{P}$ |
-| **Law of Sines** | $\frac{P}{\sin\beta} = \frac{Q}{\sin\alpha} = \frac{R}{\sin\theta}$ | Applied to closed force triangle |
+| **Law of Sines** | $\frac{P}{\sin\beta} = \frac{Q}{\sin\alpha} = \frac{R}{\sin\theta}$ | Applied to force triangle $\triangle OAC$ ($\beta = \theta - \alpha$) |

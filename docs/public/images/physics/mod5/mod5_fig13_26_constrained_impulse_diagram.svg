@@ -1,0 +1,138 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 400" width="1080" height="400" role="img" aria-label="Fig. 13.26: System impulse-momentum diagram for constrained wedge-block A and sphere B showing vertical external floor impulse F_ext Δt">
+  <defs>
+    <marker id="arr-red" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-axis" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1080" height="400" fill="#ffffff"/>
+  <rect x="22" y="24" width="316" height="352" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="180.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.05em" fill="#475569">1. INITIAL MOMENTUM</text>
+  <clipPath id="clip-w26-0"><path d="M 102.0 266.0 L 244.0 266.0 L 189.7 172.0 L 102.0 172.0 Z"/></clipPath>
+  <path d="M 102.0 266.0 L 244.0 266.0 L 189.7 172.0 L 102.0 172.0 Z" fill="url(#grad-wood)" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <g clip-path="url(#clip-w26-0)" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.28">
+    <path d="M 92.0 182.8 C 144.6 168.8, 194.3 198.8, 254.0 178.8"/>
+    <path d="M 92.0 200.9 C 144.6 186.9, 194.3 216.9, 254.0 196.9"/>
+    <path d="M 92.0 219.0 C 144.6 205.0, 194.3 235.0, 254.0 215.0"/>
+    <path d="M 92.0 237.1 C 144.6 223.1, 194.3 253.1, 254.0 233.1"/>
+    <path d="M 92.0 255.2 C 144.6 241.2, 194.3 271.2, 254.0 251.2"/>
+  </g>
+  <path d="M 102.0 266.0 L 244.0 266.0 L 189.7 172.0 L 102.0 172.0 Z" fill="none" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round"/>
+  <text x="185.5" y="207.4" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#fde68a" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <circle cx="245.43" cy="202.49" r="33.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="236.19" cy="192.59" rx="7.26" ry="4.62" fill="#ffffff" opacity="0.38" transform="rotate(-30 236.19 192.59)"/>
+  <line x1="221.85" y1="227.66" x2="159.58" y2="119.85" stroke="#1e293b" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <line x1="131.99" y1="268.02" x2="314.26" y2="162.73" stroke="#1e293b" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <text x="149.83" y="128.29" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">t</tspan></text>
+  <text x="321.83" y="174.98" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">n</tspan></text>
+  <line x1="102.00" y1="172.00" x2="102.00" y2="99.50" stroke="#1e293b" stroke-width="1.7" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <line x1="248.00" y1="266.00" x2="310.50" y2="266.00" stroke="#1e293b" stroke-width="1.7" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <text x="90.00" y="110.00" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="17" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">y</tspan></text>
+  <text x="308.00" y="286.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">x</tspan></text>
+  <path d="M 177.5 266.0 A 42.0 42.0 0 0 0 171.9 245.0" fill="none" stroke="#d97706" stroke-width="2.0"/>
+  <text x="189.49" y="255.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#92400e" paint-order="stroke" stroke="#fde68a" stroke-width="2.5" stroke-linejoin="round"><tspan font-style="italic">θ</tspan></text>
+  <line x1="46.00" y1="222.00" x2="155.00" y2="222.00" stroke="#dc2626" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="70.00" y="206.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <line x1="286.76" y1="130.11" x2="248.90" y2="196.41" stroke="#dc2626" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="262.49" y="138.59" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="17.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan></text>
+  <text x="238.42" y="195.37" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#e2c39a" stroke-width="2.0" stroke-linejoin="round"><tspan font-style="italic">B</tspan></text>
+  <rect x="382" y="24" width="316" height="352" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="540.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.05em" fill="#475569">2. INTERNAL + EXTERNAL FLOOR IMPULSE</text>
+  <clipPath id="clip-w26-1"><path d="M 450.0 266.0 L 592.0 266.0 L 537.7 172.0 L 450.0 172.0 Z"/></clipPath>
+  <path d="M 450.0 266.0 L 592.0 266.0 L 537.7 172.0 L 450.0 172.0 Z" fill="url(#grad-wood)" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <g clip-path="url(#clip-w26-1)" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.28">
+    <path d="M 440.0 182.8 C 492.6 168.8, 542.3 198.8, 602.0 178.8"/>
+    <path d="M 440.0 200.9 C 492.6 186.9, 542.3 216.9, 602.0 196.9"/>
+    <path d="M 440.0 219.0 C 492.6 205.0, 542.3 235.0, 602.0 215.0"/>
+    <path d="M 440.0 237.1 C 492.6 223.1, 542.3 253.1, 602.0 233.1"/>
+    <path d="M 440.0 255.2 C 492.6 241.2, 542.3 271.2, 602.0 251.2"/>
+  </g>
+  <path d="M 450.0 266.0 L 592.0 266.0 L 537.7 172.0 L 450.0 172.0 Z" fill="none" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round"/>
+  <text x="503.5" y="207.4" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#fde68a" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <circle cx="593.43" cy="202.49" r="33.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="584.19" cy="192.59" rx="7.26" ry="4.62" fill="#ffffff" opacity="0.38" transform="rotate(-30 584.19 192.59)"/>
+  <line x1="569.85" y1="227.66" x2="507.58" y2="119.85" stroke="#1e293b" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <line x1="479.99" y1="268.02" x2="662.26" y2="162.73" stroke="#1e293b" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <text x="497.83" y="128.29" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">t</tspan></text>
+  <text x="669.83" y="174.98" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">n</tspan></text>
+  <line x1="564.85" y1="219.00" x2="517.22" y2="246.51" stroke="#dc2626" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <line x1="564.85" y1="219.00" x2="612.48" y2="191.49" stroke="#dc2626" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <circle cx="564.9" cy="219.0" r="4.2" fill="#1e293b"/>
+  <text x="603.43" y="218.88" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#d6b385" stroke-width="2.0" stroke-linejoin="round"><tspan font-style="italic">B</tspan></text>
+  <text x="499.16" y="240.01" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#dc2626" paint-order="stroke" stroke="#fde68a" stroke-width="3.2" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">F</tspan><tspan dx="1">Δ</tspan><tspan font-style="italic">t</tspan></text>
+  <text x="612.54" y="153.99" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan>− </tspan><tspan font-weight="700" font-style="normal">F</tspan><tspan dx="1">Δ</tspan><tspan font-style="italic">t</tspan></text>
+  <line x1="513.90" y1="332.00" x2="513.90" y2="275.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="565.90" y="318.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-weight="700" font-style="normal">F</tspan><tspan font-style="normal" font-weight="600" dy="4.5" font-size="68%">ext</tspan><tspan dy="-4.5" dx="2">Δ</tspan><tspan font-style="italic">t</tspan></text>
+  <rect x="742" y="24" width="316" height="352" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="900.0" y="362" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.05em" fill="#475569">3. FINAL MOMENTUM</text>
+  <clipPath id="clip-w26-2"><path d="M 822.0 266.0 L 964.0 266.0 L 909.7 172.0 L 822.0 172.0 Z"/></clipPath>
+  <path d="M 822.0 266.0 L 964.0 266.0 L 909.7 172.0 L 822.0 172.0 Z" fill="url(#grad-wood)" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <g clip-path="url(#clip-w26-2)" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.28">
+    <path d="M 812.0 182.8 C 864.6 168.8, 914.3 198.8, 974.0 178.8"/>
+    <path d="M 812.0 200.9 C 864.6 186.9, 914.3 216.9, 974.0 196.9"/>
+    <path d="M 812.0 219.0 C 864.6 205.0, 914.3 235.0, 974.0 215.0"/>
+    <path d="M 812.0 237.1 C 864.6 223.1, 914.3 253.1, 974.0 233.1"/>
+    <path d="M 812.0 255.2 C 864.6 241.2, 914.3 271.2, 974.0 251.2"/>
+  </g>
+  <path d="M 822.0 266.0 L 964.0 266.0 L 909.7 172.0 L 822.0 172.0 Z" fill="none" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round"/>
+  <text x="905.5" y="207.4" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#fde68a" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <circle cx="965.43" cy="202.49" r="33.00" fill="url(#grad-tan)" stroke="#7c5730" stroke-width="1.6" filter="url(#soft-shadow)"/>
+  <ellipse cx="956.19" cy="192.59" rx="7.26" ry="4.62" fill="#ffffff" opacity="0.38" transform="rotate(-30 956.19 192.59)"/>
+  <line x1="941.85" y1="227.66" x2="879.58" y2="119.85" stroke="#1e293b" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <line x1="851.99" y1="268.02" x2="1034.26" y2="162.73" stroke="#1e293b" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <text x="869.83" y="128.29" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">t</tspan></text>
+  <text x="1041.83" y="174.98" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">n</tspan></text>
+  <line x1="768.00" y1="222.00" x2="863.00" y2="222.00" stroke="#dc2626" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="790.00" y="206.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">A</tspan></text>
+  <line x1="965.43" y1="202.49" x2="1030.71" y2="210.71" stroke="#dc2626" stroke-width="4.0" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="1035.66" y="237.58" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">B</tspan></text>
+  <text x="958.42" y="195.37" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="16.5" fill="#1e293b" paint-order="stroke" stroke="#e2c39a" stroke-width="2.0" stroke-linejoin="round"><tspan font-style="italic">B</tspan></text>
+  <g stroke="#0284c7" stroke-width="4.0" stroke-linecap="round">
+    <line x1="347.00" y1="200.00" x2="373.00" y2="200.00"/>
+    <line x1="360.00" y1="187.00" x2="360.00" y2="213.00"/>
+  </g>
+  <g stroke="#0284c7" stroke-width="4.0" stroke-linecap="round">
+    <line x1="707.00" y1="194.00" x2="733.00" y2="194.00"/>
+    <line x1="707.00" y1="206.00" x2="733.00" y2="206.00"/>
+  </g>
+</svg>

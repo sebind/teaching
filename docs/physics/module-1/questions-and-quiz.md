@@ -1,11 +1,12 @@
 ---
 title: 1.4 Module 1 — Important Questions & Self-Check Quiz
+description: Conceptual and numerical examination questions with full model solutions and an interactive 8-question mastery quiz for Module 1 (Statics of Particles).
 ---
 
 <script setup>
 const questions = [
   {
-    question: "Under Newtonian mechanics, which condition strictly defines mechanical static equilibrium for a particle?",
+    question: "Under Newtonian mechanics, which condition strictly defines mechanical equilibrium for a particle?",
     options: [
       "The particle must have zero velocity (v = 0) and zero acceleration (a = 0).",
       "The particle must experience zero net external force (∑F = 0), ensuring zero acceleration (a = 0).",
@@ -24,18 +25,18 @@ const questions = [
       "50 N"
     ],
     answer: 2,
-    explanation: "Using R = √(P² + Q² + 2PQ cos θ): R = √(100² + 100² + 2(100)(100) cos 120°) = √(10000 + 10000 - 10000) = √10000 = 100 N. When two equal forces have an included angle of 120°, their resultant equals the magnitude of either force."
+    explanation: "Using R = √(P² + Q² + 2PQ cos θ): R = √(100² + 100² + 2(100)(100) cos 120°) = √(10000 + 10000 − 10000) = √10000 = 100 N. When two equal forces have an included angle of 120°, their resultant equals the magnitude of either force."
   },
   {
-    question: "A tensile force of F = 200 N is oriented at an angle θ = 150° measured counter-clockwise from the positive x-axis. What are its rectangular components (Fx, Fy)?",
+    question: "A tensile force of F = 200 N is oriented at an angle θ = 150° measured counter-clockwise from the positive x-axis. What are its rectangular components (Fₓ, Fᵧ)?",
     options: [
-      "Fx = -173.2 N, Fy = +100.0 N",
-      "Fx = +173.2 N, Fy = -100.0 N",
-      "Fx = -100.0 N, Fy = +173.2 N",
-      "Fx = +100.0 N, Fy = +173.2 N"
+      "Fₓ = −173.2 N, Fᵧ = +100.0 N",
+      "Fₓ = +173.2 N, Fᵧ = −100.0 N",
+      "Fₓ = −100.0 N, Fᵧ = +173.2 N",
+      "Fₓ = +100.0 N, Fᵧ = +173.2 N"
     ],
     answer: 0,
-    explanation: "With θ measured CCW from +x: Fx = F cos 150° = 200(-0.8660) = -173.2 N. Fy = F sin 150° = 200(+0.5000) = +100.0 N."
+    explanation: "With θ measured CCW from +x: Fₓ = F cos 150° = 200(−0.8660) = −173.2 N. Fᵧ = F sin 150° = 200(+0.5000) = +100.0 N."
   },
   {
     question: "When applying the Boundary Tracing Protocol to construct a Free-Body Diagram, how must a reaction from an ideal smooth surface be represented?",
@@ -49,7 +50,7 @@ const questions = [
     explanation: "An ideal smooth surface cannot develop shear friction forces. Therefore, it can only exert a compressive contact force perpendicular (normal) to the tangent plane of contact."
   },
   {
-    question: "Three concurrent coplanar forces form a closed equilibrium force triangle. Force F1 is opposite an internal angle of 30°, and Force F2 is opposite 60°. What is the ratio F2 / F1?",
+    question: "Three concurrent coplanar forces form a closed equilibrium force triangle. Force F₁ is opposite an internal angle of 30°, and Force F₂ is opposite 60°. What is the ratio F₂ / F₁?",
     options: [
       "0.500",
       "1.000",
@@ -57,10 +58,10 @@ const questions = [
       "2.000"
     ],
     answer: 2,
-    explanation: "By the Law of Sines: F1 / sin 30° = F2 / sin 60°. Thus F2 / F1 = sin 60° / sin 30° = (√3 / 2) / (1 / 2) = √3 ≈ 1.732."
+    explanation: "By the Law of Sines: F₁ / sin 30° = F₂ / sin 60°. Thus F₂ / F₁ = sin 60° / sin 30° = (√3 / 2) / (1 / 2) = √3 ≈ 1.732."
   },
   {
-    question: "A 3D force vector has direction angles θx = 60° and θy = 60°. If its z-component is known to be positive, what is the direction angle θz?",
+    question: "A 3D force vector has direction angles θₓ = 60° and θᵧ = 60°. If its z-component is known to be positive, what is the direction angle θz?",
     options: [
       "30°",
       "45°",
@@ -68,18 +69,18 @@ const questions = [
       "90°"
     ],
     answer: 1,
-    explanation: "By the fundamental identity: cos² θx + cos² θy + cos² θz = 1. cos² 60° + cos² 60° + cos² θz = 0.25 + 0.25 + cos² θz = 1. Thus cos² θz = 0.50, giving cos θz = +√(0.50) ≈ 0.7071 (since Fz > 0), which corresponds to θz = 45°."
+    explanation: "By the fundamental identity: cos² θₓ + cos² θᵧ + cos² θz = 1. cos² 60° + cos² 60° + cos² θz = 0.25 + 0.25 + cos² θz = 1. Thus cos² θz = 0.50, giving cos θz = +√(0.50) ≈ 0.7071 (since Fz > 0), which corresponds to θz = 45°."
   },
   {
-    question: "A guy wire extends from pole joint A(0, 0, 0) to anchor B(3 m, -4 m, 0). What is the unit vector λ_AB along the line of action?",
+    question: "A guy wire extends from pole joint A(0, 0, 0) to anchor B(3 m, −4 m, 0). What is the unit vector λ(AB) along the line of action?",
     options: [
-      "λ = 0.60 i - 0.80 j",
-      "λ = 0.80 i - 0.60 j",
-      "λ = 3 i - 4 j",
-      "λ = -0.60 i + 0.80 j"
+      "λ = 0.60 i − 0.80 j",
+      "λ = 0.80 i − 0.60 j",
+      "λ = 3 i − 4 j",
+      "λ = −0.60 i + 0.80 j"
     ],
     answer: 0,
-    explanation: "Length AB = √(3² + (-4)²) = √25 = 5 m. The unit vector is λ_AB = r_AB / AB = (3 i - 4 j) / 5 = 0.60 i - 0.80 j."
+    explanation: "Length AB = √(3² + (−4)²) = √25 = 5 m. The unit vector is λ(AB) = r(AB) / AB = (3 i − 4 j) / 5 = 0.60 i − 0.80 j."
   },
   {
     question: "The Principle of Transmissibility allows shifting a force's point of application along its line of action without altering:",
@@ -114,7 +115,7 @@ This comprehensive assessment module consists of two parts:
 - **Galileo Galilei (1564–1642):** Proved through frictionless inclined plane experiments that rest and uniform rectilinear motion are dynamically equivalent states. Both correspond to zero net force ($\sum \mathbf{F} = \mathbf{0}$). Force is needed only to *change* velocity (to accelerate or decelerate), not to maintain it.
 
 #### Deep Space Application:
-In interstellar space, atmospheric drag and gravitational field gradients are negligible ($\sum \mathbf{F}_{ext} \approx \mathbf{0}$). By Newton's First Law (formalizing Galileo's principle):
+In interstellar space, atmospheric drag and gravitational field gradients are negligible ($\sum \mathbf{F}_{\text{ext}} \approx \mathbf{0}$). By Newton's First Law (formalizing Galileo's principle):
 $$
 \sum \mathbf{F} = m\frac{d\mathbf{v}}{dt} = \mathbf{0} \implies \frac{d\mathbf{v}}{dt} = \mathbf{0} \implies \mathbf{v} = \text{constant}
 $$
@@ -127,10 +128,10 @@ The spacecraft preserves its linear momentum indefinitely without expending prop
 **Question:** A student argues: *"If Newton's third law guarantees that for every action there is an equal and opposite reaction ($\mathbf{F}_{AB} = -\mathbf{F}_{BA}$), their vector sum is always zero ($\mathbf{F}_{AB} + \mathbf{F}_{BA} = \mathbf{0}$). Therefore, nothing in the universe should ever be able to accelerate."* Identify and dismantle the student's conceptual error.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_spring_third_law.png"
-  caption="Action-reaction pairs (F and -F) act simultaneously on two distinct physical bodies, never cancelling on a single isolated Free-Body Diagram."
+  src="/images/physics/mod1/mod1_spring_third_law.svg"
+  caption="Action–reaction pairs (F and −F) act simultaneously on two distinct physical bodies, never cancelling on a single isolated Free-Body Diagram."
   slide="Mod 1 Part 1 · Slide 10"
-  max-width="700px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Model Answer
@@ -157,21 +158,21 @@ The student erroneously attempts to superimpose forces acting on **two distinctl
 **Question:** Two concurrent coplanar forces $\mathbf{P}$ and $\mathbf{Q}$ act at point $O$ with an included angle $\theta$. Using a right-triangle geometric construction, derive the formula for the magnitude of the resultant $R = \sqrt{P^2 + Q^2 + 2PQ\cos\theta}$ and its angle of inclination $\alpha$ relative to vector $\mathbf{P}$.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_parallelogram_proof.png"
-  caption="Reference construction for the Parallelogram Law proof: parallelogram OACB with perpendicular CD dropped onto the extended line of action of P."
+  src="/images/physics/mod1/mod1_parallelogram_proof.svg"
+  caption="Reference construction for the Parallelogram Law proof: parallelogram OACB showing P, Q, resultant R, angle θ, inclination α, and perpendicular CD dropped onto the extended line of action of P."
   slide="Mod 1 Part 1 · Slide 17"
-  max-width="500px"
+  maxWidth="700px"
 />
 
 ::: details Click to view Model Answer
 #### Geometric Construction:
 1. Lay vector $\mathbf{P}$ horizontally along line segment $OA$, with length $OA = P$.
 2. Draw vector $\mathbf{Q}$ along line segment $OB$ inclined at angle $\theta$ to $OA$, with length $OB = Q$.
-3. Complete parallelogram $OACB$, where diagonal $OC$ represents the resultant $\mathbf{R}$.
+3. Complete parallelogram $OACB$, where diagonal $OC$ represents the resultant $\mathbf{R}$ and side $AC$ is parallel and equal to $\mathbf{Q}$ ($AC = Q$).
 4. Extend line $OA$ horizontally and drop a perpendicular from vertex $C$ meeting the extended baseline at point $D$, forming right triangle $\triangle ADC$.
 
 #### Trigonometric Leg Lengths:
-In right triangle $\triangle BDC$ (or $\triangle ADC$ projection):
+In right triangle $\triangle ADC$ (with exterior angle $\angle CAD = \theta$):
 - $AD = Q \cos\theta$
 - $CD = Q \sin\theta$
 - Total base: $OD = OA + AD = P + Q \cos\theta$
@@ -209,21 +210,22 @@ $$
 ---
 
 ### Question 4: Free-Body Diagrams & The Boundary Tracing Protocol
-**Question:** Explain the four-step **Boundary Tracing Protocol** for constructing a Free-Body Diagram. Specify the exact mathematical and physical direction rules for: (a) a cut flexible steel cable, (b) a smooth surface contact, and (c) a rough surface contact.
+**Question:** Explain the five-step **Boundary Tracing Protocol** for constructing a Free-Body Diagram. Specify the exact mathematical and physical direction rules for: (a) a cut flexible steel cable, (b) a smooth surface contact, and (c) a rough surface contact.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_fbd_xray.png"
-  caption="Isolating a body from its physical rigging into a clean Free-Body Diagram showing all active weights and tensile cable reactions."
+  src="/images/physics/mod1/mod1_fbd_xray.svg"
+  caption="Isolating ring A from its physical two-cable rigging into a clean Free-Body Diagram showing active weight W and tensile cable reactions T₁ and T₂."
   slide="Mod 1 Part 2 · Slide 14"
-  max-width="680px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Model Answer
-#### The 4-Step Protocol:
+#### The 5-Step Protocol:
 1. **Isolate the System:** Sketch an imaginary closed boundary loop completely surrounding the particle or body of interest, severing it from all mechanical supports and neighboring elements.
 2. **Establish Coordinate Axes:** Draw an explicit Cartesian coordinate system ($x, y, z$) with positive directional senses indicated.
 3. **Apply Non-Contact Field Forces:** Place the gravitational body force vector ($W = mg$) acting strictly vertically downward from the center of mass.
-4. **Trace the Boundary Loop Clockwise:** Identify every location where the boundary cut through physical connections and replace each severed element with its equivalent reaction force vector:
+4. **Trace the Boundary Loop & Replace Severed Supports:** Identify every location where the boundary cuts through physical connections and replace each severed element with its equivalent reaction force vector.
+5. **Label Dimensions & Orientations:** Clearly annotate every vector's magnitude (known or unknown) and spatial reference angle or slope triangle ($3:4:5$).
 
 #### Reaction Direction Rules:
 - **(a) Cut Flexible Steel Cable:** Must always be represented as a **tensile force pulling directly away** from the isolated body along the cable centerline. Flexible cables buckle under compression; therefore, $T \ge 0$ is a strict physical constraint.
@@ -239,10 +241,10 @@ $$
 **Question:** Define the direction cosines of a force vector $\mathbf{F}$ in 3D space. Prove that the sum of the squares of the direction cosines is identically equal to one ($\cos^2\theta_x + \cos^2\theta_y + \cos^2\theta_z = 1$), and explain the geometric meaning of the unit vector $\boldsymbol{\lambda}$.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_3d_direction_angles.png"
-  caption="Spatial force F oriented by coordinate direction angles θx, θy, and θz relative to the positive Cartesian axes."
+  src="/images/physics/mod1/mod1_3d_direction_angles.svg"
+  caption="Spatial force F oriented by coordinate direction angles θₓ, θᵧ, and θz relative to the positive Cartesian axes within rectangular cuboid OABCDE."
   slide="Mod 1 Part 2 · Slide 26"
-  max-width="660px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Model Answer
@@ -283,10 +285,10 @@ The vector $\boldsymbol{\lambda}$ is a pure, dimensionless vector of length $|\b
 **Question:** A municipal traffic signal of weight $W = 500\text{ N}$ is suspended in equilibrium by two cables tied to a central ring $A$. Cable $AB$ makes an angle of $30^\circ$ with the horizontal ceiling, and cable $AC$ makes an angle of $45^\circ$ with the horizontal ceiling. Determine the tension in cable $AB$ ($T_{AB}$) and cable $AC$ ($T_{AC}$).
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q2_auto_diagram.png"
-  src2="/images/physics/mod1/mod1_q2_fbd_triangle.png"
-  caption="Reference three-force equilibrium methodology from lecture (Q2): isolating concurrent ring A into a closed force triangle solved via the Law of Sines."
-  slide="Mod 1 Part 2 · Slide 21"
+  src="/images/physics/mod1/mod1_crate_fbd.svg"
+  src2="/images/physics/mod1/mod1_crate_triangle.svg"
+  caption="Reference two-cable three-force equilibrium geometry (Ch. 1.2 Q5): isolating central ring A into an FBD and closed force triangle solved via the Law of Sines (here W = 500 N at 30° and 45°)."
+  slide="Mod 1 Part 2 · Slide 24"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -316,12 +318,12 @@ The vector $\boldsymbol{\lambda}$ is a pure, dimensionless vector of length $|\b
   T_{AB}(0.5000 + 0.86603) = 500
   $$
   $$
-  1.36603\, T_{AB} = 500 \implies T_{AB} = \frac{500}{1.36603} \approx 366.02\text{ N} \approx 366\text{ N}
+  1.36603\, T_{AB} = 500 \implies T_{AB} = \frac{500}{1.36603} \approx 366.03\text{ N} \approx 366\text{ N}
   $$
 
 - **Compute $T_{AC}$:**
   $$
-  T_{AC} = 1.22474(366.02) \approx 448.28\text{ N} \approx 448\text{ N}
+  T_{AC} = 1.22474(366.03) \approx 448.29\text{ N} \approx 448\text{ N}
   $$
 
 #### 3. Verification via Law of Sines:
@@ -351,10 +353,10 @@ $$
 Calculate the magnitude $R$ of the resultant force and its counter-clockwise inclination angle $\theta$ relative to the positive $x$-axis.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q1_bolt_800n.png"
-  caption="Reference lecture technique (Q1): measuring standard CCW angle θ from +x automatically assigns exact algebraic signs to rectangular components."
+  src="/images/physics/mod1/mod1_q1_bolt_800n.svg"
+  caption="Reference lecture technique (Ch. 1.2 Q1): measuring standard CCW angle θ from +x automatically assigns exact algebraic signs to rectangular components Fₓ and Fᵧ."
   slide="Mod 1 Part 2 · Slide 20"
-  max-width="340px"
+  maxWidth="780px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -468,10 +470,10 @@ $$
 2. The force vector $\mathbf{F}_A$ exerted by the wire on tower collar $A$.
 
 <LectureFigure
-  src="/images/physics/mod1/mod1_q5_cylinder_3d.png"
-  caption="Reference 3D spatial cable formulation from lecture (Q5): expressing cable tensions via two-point unit vectors λAB and λAC in 3D Cartesian space."
+  src="/images/physics/mod1/mod1_q5_cylinder_3d.svg"
+  caption="Reference 3D spatial cable formulation from lecture (Ch. 1.3 Q6): expressing cable tensions via two-point unit vectors λ(AB) and λ(AC) in 3D Cartesian space."
   slide="Mod 1 Part 2 · Slide 28"
-  max-width="720px"
+  maxWidth="840px"
 />
 
 ::: details Click to view Step-by-Step Solution

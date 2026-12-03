@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 380" width="1060" height="380" role="img" aria-label="Fig. 13.27: Impulse-momentum diagram for isolated wedge-block A during the period of deformation">
+  <defs>
+    <marker id="arr-red" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-axis" markerWidth="10" markerHeight="8" refX="6.0" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <radialGradient id="grad-tan" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fffbeb"/>
+      <stop offset="28%" stop-color="#e7c697"/>
+      <stop offset="72%" stop-color="#b88c5a"/>
+      <stop offset="100%" stop-color="#7c5730"/>
+    </radialGradient>
+    <radialGradient id="grad-blue" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="28%" stop-color="#60a5fa"/>
+      <stop offset="72%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e40af"/>
+    </radialGradient>
+    <radialGradient id="grad-crimson" cx="35%" cy="30%" r="68%" fx="30%" fy="26%">
+      <stop offset="0%" stop-color="#fff1f2"/>
+      <stop offset="28%" stop-color="#f87171"/>
+      <stop offset="72%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </radialGradient>
+    <radialGradient id="grad-steel" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="45%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5c96b"/>
+    </linearGradient>
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <filter id="soft-shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.12"/>
+    </filter>
+  </defs>
+  <rect width="1060" height="380" fill="#ffffff"/>
+  <rect x="24" y="24" width="312" height="332" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="180.0" y="342" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.05em" fill="#475569">1. INITIAL MOMENTUM OF BLOCK A</text>
+  <clipPath id="clip-w27-0"><path d="M 108.0 248.0 L 256.0 248.0 L 198.3 148.0 L 108.0 148.0 Z"/></clipPath>
+  <path d="M 108.0 248.0 L 256.0 248.0 L 198.3 148.0 L 108.0 148.0 Z" fill="url(#grad-wood)" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <g clip-path="url(#clip-w27-0)" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.28">
+    <path d="M 98.0 159.5 C 152.4 145.5, 204.2 175.5, 266.0 155.5"/>
+    <path d="M 98.0 178.8 C 152.4 164.8, 204.2 194.8, 266.0 174.8"/>
+    <path d="M 98.0 198.0 C 152.4 184.0, 204.2 214.0, 266.0 194.0"/>
+    <path d="M 98.0 217.2 C 152.4 203.2, 204.2 233.2, 266.0 213.2"/>
+    <path d="M 98.0 236.5 C 152.4 222.5, 204.2 252.5, 266.0 232.5"/>
+  </g>
+  <path d="M 108.0 248.0 L 256.0 248.0 L 198.3 148.0 L 108.0 148.0 Z" fill="none" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round"/>
+  <text x="198.9" y="182.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#fde68a" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="108.00" y1="148.00" x2="108.00" y2="77.50" stroke="#1e293b" stroke-width="1.7" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <line x1="260.00" y1="248.00" x2="314.50" y2="248.00" stroke="#1e293b" stroke-width="1.7" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <text x="96.00" y="88.00" text-anchor="end" font-family="'Times New Roman', Georgia, serif" font-size="17" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">y</tspan></text>
+  <text x="312.00" y="268.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">x</tspan></text>
+  <line x1="50.00" y1="202.00" x2="171.00" y2="202.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="74.00" y="184.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan></text>
+  <rect x="374" y="24" width="312" height="332" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="530.0" y="342" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.05em" fill="#475569">2. DEFORMATION IMPULSES ON BLOCK A</text>
+  <clipPath id="clip-w27-1"><path d="M 410.0 248.0 L 558.0 248.0 L 539.1 215.3 Q 519.2 203.7 519.2 180.7 L 500.3 148.0 L 410.0 148.0 Z"/></clipPath>
+  <path d="M 410.0 248.0 L 558.0 248.0 L 539.1 215.3 Q 519.2 203.7 519.2 180.7 L 500.3 148.0 L 410.0 148.0 Z" fill="url(#grad-wood)" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <g clip-path="url(#clip-w27-1)" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.28">
+    <path d="M 400.0 159.5 C 454.4 145.5, 506.2 175.5, 568.0 155.5"/>
+    <path d="M 400.0 178.8 C 454.4 164.8, 506.2 194.8, 568.0 174.8"/>
+    <path d="M 400.0 198.0 C 454.4 184.0, 506.2 214.0, 568.0 194.0"/>
+    <path d="M 400.0 217.2 C 454.4 203.2, 506.2 233.2, 568.0 213.2"/>
+    <path d="M 400.0 236.5 C 454.4 222.5, 506.2 252.5, 568.0 232.5"/>
+  </g>
+  <path d="M 410.0 248.0 L 558.0 248.0 L 539.1 215.3 Q 519.2 203.7 519.2 180.7 L 500.3 148.0 L 410.0 148.0 Z" fill="none" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round"/>
+  <text x="500.9" y="182.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#fde68a" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="525.69" y1="200.00" x2="650.85" y2="127.78" stroke="#1e293b" stroke-width="1.6" stroke-linecap="butt" marker-end="url(#arr-axis)"/>
+  <text x="656.14" y="141.03" text-anchor="start" font-family="'Times New Roman', Georgia, serif" font-size="17" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">n</tspan></text>
+  <line x1="531.7" y1="200.0" x2="621.7" y2="200.0" stroke="#1e293b" stroke-width="1.5" stroke-dasharray="5,3"/>
+  <path d="M 581.7 200.0 A 56.0 56.0 0 0 0 574.2 172.0" fill="none" stroke="#d97706" stroke-width="2.0"/>
+  <text x="595.69" y="188.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="17" fill="#92400e" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">θ</tspan></text>
+  <line x1="619.23" y1="146.02" x2="533.48" y2="195.50" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="555.80" y="144.01" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-size="122%">∫</tspan><tspan dx="2" font-weight="700">P</tspan><tspan dx="3" font-style="italic">dt</tspan></text>
+  <line x1="481.04" y1="316.00" x2="481.04" y2="257.00" stroke="#dc2626" stroke-width="4.4" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="535.04" y="300.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-size="122%">∫</tspan><tspan dx="2" font-weight="700">P</tspan><tspan font-style="normal" font-weight="600" dy="4.5" font-size="68%">ext</tspan><tspan dy="-4.5" dx="3" font-style="italic">dt</tspan></text>
+  <rect x="724" y="24" width="312" height="332" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+  <text x="880.0" y="342" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.05em" fill="#475569">3. AT MAXIMUM DEFORMATION</text>
+  <clipPath id="clip-w27-2"><path d="M 808.0 248.0 L 956.0 248.0 L 937.1 215.3 Q 917.2 203.7 917.2 180.7 L 898.3 148.0 L 808.0 148.0 Z"/></clipPath>
+  <path d="M 808.0 248.0 L 956.0 248.0 L 937.1 215.3 Q 917.2 203.7 917.2 180.7 L 898.3 148.0 L 808.0 148.0 Z" fill="url(#grad-wood)" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round" filter="url(#soft-shadow)"/>
+  <g clip-path="url(#clip-w27-2)" fill="none" stroke="#d97706" stroke-width="1.3" opacity="0.28">
+    <path d="M 798.0 159.5 C 852.4 145.5, 904.2 175.5, 966.0 155.5"/>
+    <path d="M 798.0 178.8 C 852.4 164.8, 904.2 194.8, 966.0 174.8"/>
+    <path d="M 798.0 198.0 C 852.4 184.0, 904.2 214.0, 966.0 194.0"/>
+    <path d="M 798.0 217.2 C 852.4 203.2, 904.2 233.2, 966.0 213.2"/>
+    <path d="M 798.0 236.5 C 852.4 222.5, 904.2 252.5, 966.0 232.5"/>
+  </g>
+  <path d="M 808.0 248.0 L 956.0 248.0 L 937.1 215.3 Q 917.2 203.7 917.2 180.7 L 898.3 148.0 L 808.0 148.0 Z" fill="none" stroke="#92400e" stroke-width="2.0" stroke-linejoin="round"/>
+  <text x="898.9" y="182.0" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-style="italic" font-weight="700" font-size="20" fill="#1e293b" paint-order="stroke" stroke="#fde68a" stroke-width="3.0" stroke-linejoin="round">A</text>
+  <line x1="754.00" y1="202.00" x2="861.00" y2="202.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="776.00" y="184.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="18.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">u</tspan></text>
+  <g stroke="#dc2626" stroke-width="4.0" stroke-linecap="round">
+    <line x1="342.00" y1="196.00" x2="368.00" y2="196.00"/>
+    <line x1="355.00" y1="183.00" x2="355.00" y2="209.00"/>
+  </g>
+  <g stroke="#dc2626" stroke-width="4.0" stroke-linecap="round">
+    <line x1="692.00" y1="190.00" x2="718.00" y2="190.00"/>
+    <line x1="692.00" y1="202.00" x2="718.00" y2="202.00"/>
+  </g>
+</svg>

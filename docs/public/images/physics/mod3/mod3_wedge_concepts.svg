@@ -1,0 +1,174 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 460" width="1060" height="460" role="img" aria-label="Single-wedge assembly and separate Free-Body Diagrams of the load block and driving wedge">
+  <defs>
+    <!-- Tapered crisp arrowheads (markerUnits=userSpaceOnUse) -->
+    <marker id="arr-crimson" markerWidth="11" markerHeight="9" refX="9.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.5,4.5 L0,8.2 L2.4,4.5 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-crimson-lg" markerWidth="14" markerHeight="11" refX="12" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.0,5.5 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-crimson-sm" markerWidth="8.5" markerHeight="7" refX="7.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L8,3.5 L0,6.4 L1.9,3.5 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="11" markerHeight="9" refX="9.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.5,4.5 L0,8.2 L2.4,4.5 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-blue-sm" markerWidth="8.5" markerHeight="7" refX="7.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L8,3.5 L0,6.4 L1.9,3.5 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-emerald" markerWidth="11" markerHeight="9" refX="9.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.5,4.5 L0,8.2 L2.4,4.5 Z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-emerald-start" markerWidth="11" markerHeight="9" refX="1.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M10.5,0.8 L0,4.5 L10.5,8.2 L8.1,4.5 Z" fill="#16a34a"/>
+    </marker>
+    <marker id="arr-teal" markerWidth="12" markerHeight="10" refX="10.2" refY="5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L11.5,5 L0,9.2 L2.6,5 Z" fill="#0f766e"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="11" markerHeight="9" refX="9.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.5,4.5 L0,8.2 L2.4,4.5 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L7.5,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-amber-start" markerWidth="8" markerHeight="6.5" refX="1.2" refY="3.25" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M7.5,0.6 L0,3.25 L7.5,5.9 L5.7,3.25 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-violet" markerWidth="11" markerHeight="9" refX="9.5" refY="4.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.5,4.5 L0,8.2 L2.4,4.5 Z" fill="#7c3aed"/>
+    </marker>
+    <marker id="arr-ink" markerWidth="9" markerHeight="7.5" refX="7.8" refY="3.75" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.7 L8.5,3.75 L0,6.8 L2.0,3.75 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-ink-start" markerWidth="9" markerHeight="7.5" refX="1.2" refY="3.75" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8.5,0.7 L0,3.75 L8.5,6.8 L6.5,3.75 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-slate" markerWidth="8.5" markerHeight="7" refX="7.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.6 L8,3.5 L0,6.4 L1.8,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-slate-start" markerWidth="8.5" markerHeight="7" refX="1.3" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8,0.6 L0,3.5 L8,6.4 L6.2,3.5 Z" fill="#475569"/>
+    </marker>
+
+    <!-- Material Gradients -->
+    <linearGradient id="wood-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f5d08a"/>
+    </linearGradient>
+    <linearGradient id="copper-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#fed7aa"/>
+      <stop offset="50%" stop-color="#fdba74"/>
+      <stop offset="100%" stop-color="#ea9a61"/>
+    </linearGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="50%" stop-color="#dbe4ee"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="steel-blue-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="55%" stop-color="#dbeafe"/>
+      <stop offset="100%" stop-color="#bfdbfe"/>
+    </linearGradient>
+    <linearGradient id="steel-cyl-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="30%" stop-color="#e2e8f0"/>
+      <stop offset="55%" stop-color="#f8fafc"/>
+      <stop offset="85%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="ramp-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#f8fafc"/>
+    </linearGradient>
+    <linearGradient id="wedge-green-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="100%" stop-color="#86efac"/>
+    </linearGradient>
+    <radialGradient id="sphere-emerald" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="45%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+    <radialGradient id="drum-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </radialGradient>
+    <radialGradient id="wheel-grad" cx="38%" cy="32%" r="68%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="65%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#93c5fd"/>
+    </radialGradient>
+
+    <!-- Diagonal Hatch Patterns for Fixed Walls / Ground -->
+    <pattern id="hatch-ground" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-wall" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+  </defs>
+  <rect width="1060" height="460" fill="#ffffff"/>
+  <text x="530.0" y="34.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="20" fill="#1e293b">Single-Wedge Mechanics &amp; Interface Free-Body Diagrams</text>
+  <rect x="28" y="52" width="326" height="386" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="191.0" y="82.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="15.5" fill="#1e293b">(a) Single-Wedge Assembly</text>
+  <rect x="376" y="52" width="326" height="386" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="539.0" y="82.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="15.5" fill="#1e293b">(b) Load Block A — FBD</text>
+  <rect x="724" y="52" width="326" height="386" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <text x="887.0" y="82.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="15.5" fill="#1e293b">(c) Driving Wedge B — FBD</text>
+  <rect x="72" y="128" width="18" height="226" fill="#f1f5f9"/>
+  <rect x="72" y="128" width="18" height="226" fill="url(#hatch-wall)" opacity="0.75"/>
+  <line x1="90" y1="128" x2="90" y2="354" stroke="#1e293b" stroke-width="2"/>
+  <rect x="72" y="354" width="266" height="16" fill="url(#ground-grad)"/>
+  <rect x="72" y="354" width="266" height="16" fill="url(#hatch-ground)" opacity="0.7"/>
+  <line x1="72" y1="354" x2="338" y2="354" stroke="#1e293b" stroke-width="2"/>
+  <polygon points="94,354 278,354 278,301.2" fill="url(#steel-blue-grad)" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"/>
+  <text x="240.0" y="340.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="17" fill="#0369a1" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">B</text>
+  <path d="M140.1,340.8 A48.0,48.0 0 0,1 142.0,354.0" fill="none" stroke="#d97706" stroke-width="1.5"/>
+  <text x="156.0" y="348.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="16" fill="#d97706" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">θ</text>
+  <polygon points="90,178 196,178 196,324.8 90,355.1" fill="url(#wood-grad)" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+  <text x="143.0" y="244.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="19" fill="#92400e" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">A</text>
+  <line x1="143.0" y1="114.0" x2="143.0" y2="175.0" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-crimson-lg)"/>
+  <text x="165.0" y="134.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="18" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">W</text>
+  <line x1="340.0" y1="330.3" x2="282.0" y2="330.3" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-crimson-lg)"/>
+  <text x="320.0" y="316.3" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="19" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">P</text>
+  <line x1="216.0" y1="232.0" x2="216.0" y2="188.0" stroke="#16a34a" stroke-width="2.4" stroke-linecap="round" marker-end="url(#arr-emerald)"/>
+  <text x="240.0" y="216.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" font-size="12.5" fill="#0f766e">Lift ↑</text>
+  <text x="191.0" y="408.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" font-size="13.5" fill="#475569">Drive P ← lifts block A upward</text>
+  <polygon points="490,166 596,166 596,259.6 490,290.0" fill="url(#wood-grad)" stroke="#b45309" stroke-width="2" stroke-linejoin="round"/>
+  <text x="543.0" y="222.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="19" fill="#92400e" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">A</text>
+  <line x1="543.0" y1="108.0" x2="543.0" y2="163.0" stroke="#dc2626" stroke-width="3.4" stroke-linecap="round" marker-end="url(#arr-crimson-lg)"/>
+  <text x="563.0" y="128.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="18" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">W</text>
+  <line x1="414.0" y1="240.0" x2="487.0" y2="240.0" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+  <text x="436" y="262.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="16" fill="#dc2626">N<tspan dy="4" font-size="72%">1</tspan></text>
+  <line x1="476.0" y1="174.0" x2="476.0" y2="232.0" stroke="#1a73e8" stroke-width="3.0" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <text x="466" y="190" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="14" fill="#1a73e8">F<tspan dy="3" font-size="72%">1</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600"> = μₛN₁</tspan></text>
+  <line x1="566.7" y1="357.5" x2="544.1" y2="278.6" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+  <text x="580.7" y="363.5" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="16" fill="#dc2626">N<tspan dy="4" font-size="72%">2</tspan></text>
+  <line x1="561.7" y1="281.9" x2="498.2" y2="300.1" stroke="#1a73e8" stroke-width="3.0" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <text x="492.2" y="318.1" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="14.5" fill="#1a73e8">F<tspan dy="3" font-size="72%">2</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600"> = μₛN₂</tspan></text>
+  <line x1="592.2" y1="347.8" x2="547.0" y2="278.8" stroke="#7c3aed" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="5,3" marker-end="url(#arr-violet)"/>
+  <text x="608.2" y="341.8" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="15.5" fill="#7c3aed">R<tspan dy="3" font-size="72%">2</tspan></text>
+  <text x="539.0" y="412.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" font-size="13" fill="#475569">R₂ = N₂ + F₂  (at θ + φₛ to vertical)</text>
+  <polygon points="770,296 960,296 960,241.5" fill="url(#steel-blue-grad)" stroke="#0369a1" stroke-width="2" stroke-linejoin="round"/>
+  <text x="920.0" y="282.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="17" fill="#0369a1" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">B</text>
+  <path d="M812.3,283.9 A44.0,44.0 0 0,1 814.0,296.0" fill="none" stroke="#d97706" stroke-width="1.5"/>
+  <text x="826.0" y="291.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" font-size="15" fill="#d97706" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">θ</text>
+  <line x1="1024.0" y1="271.5" x2="964.0" y2="271.5" stroke="#dc2626" stroke-width="3.6" stroke-linecap="round" marker-end="url(#arr-crimson-lg)"/>
+  <text x="1004.0" y="257.5" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="19" fill="#dc2626" paint-order="stroke" stroke="#ffffff" stroke-width="4.5" stroke-linejoin="round">P</text>
+  <line x1="841.8" y1="188.0" x2="863.9" y2="264.9" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+  <text x="829.8" y="192.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="16" fill="#dc2626">−N<tspan dy="4" font-size="72%">2</tspan></text>
+  <line x1="840.5" y1="263.3" x2="904.0" y2="245.1" stroke="#1a73e8" stroke-width="3.0" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <text x="914.0" y="241.1" text-anchor="start" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="15.5" fill="#1a73e8">−F<tspan dy="3" font-size="72%">2</tspan></text>
+  <line x1="871.0" y1="378.0" x2="871.0" y2="300.0" stroke="#dc2626" stroke-width="3.2" stroke-linecap="round" marker-end="url(#arr-crimson)"/>
+  <text x="853.0" y="368" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="16" fill="#dc2626">N<tspan dy="4" font-size="72%">3</tspan></text>
+  <line x1="883.0" y1="314.0" x2="959.0" y2="314.0" stroke="#1a73e8" stroke-width="3.0" stroke-linecap="round" marker-end="url(#arr-blue)"/>
+  <text x="927.0" y="338" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-weight="700" font-size="14.5" fill="#1a73e8">F<tspan dy="3" font-size="72%">3</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600"> = μₛN₃</tspan></text>
+  <text x="887.0" y="412.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" font-size="13" fill="#475569">Action–reaction pairs:  (−N₂, −F₂) = −R₂</text>
+</svg>

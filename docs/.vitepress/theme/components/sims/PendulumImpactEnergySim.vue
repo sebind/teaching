@@ -20,7 +20,7 @@
     <div v-if="showRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
-          :src="withBase('/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.png')"
+          :src="withBase('/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.svg')"
           alt="Beer and Johnston Fig 13.28 Three-Part Pendulum Impact and Energy"
         />
       </div>

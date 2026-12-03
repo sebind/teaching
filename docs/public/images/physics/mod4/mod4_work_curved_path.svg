@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 500" width="780" height="500" role="img" aria-label="Particle moving along a smooth curved path from A to A prime showing position vectors r and r plus dr, infinitesimal displacement dr, force vector F at angle alpha, and differential work dU = F dot dr">
+  <defs>
+    <!-- Crisp tapered arrowheads (shaft never protrudes past tip) -->
+    <marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-slate" markerWidth="9" markerHeight="7" refX="7.8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.7 L8.5,3.5 L0,6.3 L2.0,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-slate-start" markerWidth="9" markerHeight="7" refX="1.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8.5,0.7 L0,3.5 L8.5,6.3 L6.5,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-red-sm" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-sky" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-green" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-amber-start" markerWidth="10" markerHeight="8" refX="1.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,0.8 L0,4 L9.5,7.2 L7.3,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-violet" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#7c3aed"/>
+    </marker>
+
+    <!-- Diagonal Hatching for fixed ground/walls -->
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="hatch-warm" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f8fafc"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#cbd5e1" stroke-width="1.8"/>
+    </pattern>
+
+    <!-- Metallic Steel Gradients -->
+    <linearGradient id="steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="28%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="85%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="steel-v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="rod-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="32%" stop-color="#eff6ff"/>
+      <stop offset="68%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="collar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="30%" stop-color="#6ee7b7"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="wood-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="car-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="glass-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="55%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="45%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+    <radialGradient id="sphere-cyan" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="38%" stop-color="#38bdf8"/>
+      <stop offset="85%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="pulley-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="coral-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect width="780" height="500" fill="#ffffff"/>
+  <rect x="20" y="16" width="740" height="468" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Formula Card in open upper-left -->
+  <rect x="44" y="36" width="332" height="90" rx="11" fill="#eff6ff" stroke="#bfdbfe" stroke-width="1.3"/>
+  <text x="62" y="59" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" letter-spacing="0.5" fill="#1e40af">DIFFERENTIAL WORK ALONG A CURVED PATH</text>
+  <text x="62" y="90" font-family="Georgia, 'Times New Roman', serif" font-size="19" fill="#1e293b">
+    <tspan font-style="italic" font-weight="700">dU</tspan> = <tspan font-weight="700" fill="#dc2626">F</tspan> · <tspan font-style="italic">d</tspan><tspan font-weight="700" fill="#0284c7">r</tspan> = <tspan font-style="italic">F</tspan> cos <tspan font-style="italic" fill="#b45309">α</tspan> <tspan font-style="italic">ds</tspan>
+  </text>
+  <text x="62" y="114" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">Tangential component: F<tspan dy="3" font-size="74%">t</tspan><tspan dy="-3"> = F cos α,   ds = |dr|</tspan></text>
+
+  <!-- Subtle 3D reference triad at Origin O -->
+  <g stroke="#cbd5e1" stroke-width="1.4" stroke-dasharray="4,4">
+    <line x1="104.0" y1="428.0" x2="219.0" y2="428.0"/>
+    <line x1="104.0" y1="428.0" x2="104.0" y2="313.0"/>
+    <line x1="104.0" y1="428.0" x2="68.0" y2="464.0"/>
+  </g>
+
+  <!-- Smooth Curved Space Trajectory passing through A and A' -->
+  <path d="M226,386 C284,332 346,280 408,258 C462,233 514,218 564,214 C622,209 676,216 724,244"
+        fill="none" stroke="#94a3b8" stroke-width="2.4" stroke-dasharray="7,5"/>
+  <!-- Highlighted solid curve segment through A and A' -->
+  <path d="M294,328 C334,294 372,271 408,258 C462,233 514,218 564,214 C600,211 634,213 668,221"
+        fill="none" stroke="#334155" stroke-width="2.6" stroke-linecap="round"/>
+  <text x="668" y="183" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#475569">Curved path</text>
+  <text x="668" y="199" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="500" fill="#64748b">(trajectory)</text>
+
+  <!-- Position Vector r (O -> A) -->
+  <line x1="104.0" y1="428.0" x2="400.0" y2="263.0" stroke="#1a73e8" stroke-width="3" marker-end="url(#arr-blue)"/>
+  <text x="234" y="330" font-family="Georgia, 'Times New Roman', serif" font-size="21" font-weight="700" fill="#1a73e8" paint-order="stroke" stroke="#ffffff" stroke-width="5">r</text>
+
+  <!-- Position Vector r + dr (O -> A') -->
+  <line x1="104.0" y1="428.0" x2="555.0" y2="219.0" stroke="#1a73e8" stroke-width="3" marker-end="url(#arr-blue)"/>
+  <text x="368" y="362" font-family="Georgia, 'Times New Roman', serif" font-size="20" font-weight="700" fill="#1a73e8">r + <tspan font-style="italic" font-weight="400">d</tspan><tspan dx="1">r</tspan></text>
+
+  <!-- Differential Displacement Vector dr (A -> A') -->
+  <line x1="408.0" y1="258.0" x2="554.0" y2="217.0" stroke="#0284c7" stroke-width="3.6" marker-end="url(#arr-sky)"/>
+  <!-- Clean dr label with pointer -->
+  <text x="530" y="172" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#0284c7"><tspan font-style="italic" font-weight="400">d</tspan>r <tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#475569">(|dr| = ds)</tspan></text>
+  <line x1="534" y1="180" x2="508" y2="225" stroke="#475569" stroke-width="1.3" marker-end="url(#arr-slate)"/>
+
+  <!-- Applied Force Vector F from A -->
+  <line x1="408.0" y1="258.0" x2="510.0" y2="74.0" stroke="#dc2626" stroke-width="4.4" marker-end="url(#arr-red)"/>
+  <text x="524.0" y="88.0" font-family="Georgia, 'Times New Roman', serif" font-size="22" font-weight="700" fill="#dc2626">F</text>
+
+  <!-- Angle alpha arc between F and dr -->
+  <path d="M442.3,201.6 A66.0,66.0 0 0,1 470.8,237.6"
+        fill="none" stroke="#d97706" stroke-width="2.1" marker-start="url(#arr-amber-start)" marker-end="url(#arr-amber)"/>
+  <text x="475.4" y="210.6" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" font-weight="700" fill="#b45309">α</text>
+
+  <!-- Glossy Spheres at O, A, A' -->
+  <circle cx="104.0" cy="428.0" r="8" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.6"/>
+  <text x="88.0" y="452.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" font-weight="700" fill="#1e293b">O</text>
+
+  <circle cx="408.0" cy="258.0" r="8.5" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.6"/>
+  <text x="386.0" y="254.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" font-weight="700" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="4">A</text>
+
+  <circle cx="564.0" cy="214.0" r="8.5" fill="url(#sphere-green)" stroke="#15803d" stroke-width="1.6"/>
+  <text x="580.0" y="206.0" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="21" font-weight="700" fill="#1e293b" paint-order="stroke" stroke="#ffffff" stroke-width="4">A′</text>
+</svg>

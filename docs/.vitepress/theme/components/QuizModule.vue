@@ -5,66 +5,102 @@
         <div class="quiz-badge">Interactive Assessment</div>
         <h3 class="quiz-title">{{ title || 'Concept Check & Knowledge Quiz' }}</h3>
       </div>
-      <div class="quiz-score-badge" v-if="answeredCount > 0">
-        Score: <span class="score-num">{{ score }}</span> / {{ questions.length }}
-        <span class="score-pct">({{ Math.round((score / questions.length) * 100) }}%)</span>
+      <div class="quiz-header-right">
+        <div class="quiz-score-badge" v-if="answeredCount > 0">
+          Score: <span class="score-num">{{ score }}</span> / {{ questions.length }}
+          <span class="score-pct">({{ scorePct }}%)</span>
+        </div>
+        <button
+          v-if="answeredCount > 0 && missedCount > 0"
+          type="button"
+          class="filter-btn"
+          :class="{ active: showMissedOnly }"
+          @click="showMissedOnly = !showMissedOnly"
+        >
+          {{ showMissedOnly ? 'Show All' : `Review Missed (${missedCount})` }}
+        </button>
       </div>
     </div>
 
     <!-- Progress Bar -->
     <div class="quiz-progress-track">
-      <div 
-        class="quiz-progress-fill" 
-        :style="{ width: `${(answeredCount / questions.length) * 100}%` }"
+      <div
+        class="quiz-progress-fill"
+        :style="{ width: `${questions.length ? (answeredCount / questions.length) * 100 : 0}%` }"
       ></div>
     </div>
 
+    <!-- Completion Mastery Banner -->
+    <transition name="fade">
+      <div v-if="isComplete" class="mastery-banner" :class="masteryTier.cls">
+        <div class="mastery-info">
+          <span class="mastery-tier-pill">{{ masteryTier.label }}</span>
+          <p class="mastery-msg">
+            You answered <strong>{{ score }} of {{ questions.length }}</strong> questions correctly ({{ scorePct }}%). {{ masteryTier.note }}
+          </p>
+        </div>
+        <div class="mastery-actions">
+          <button
+            v-if="missedCount > 0"
+            type="button"
+            class="retake-btn"
+            @click="retryMissed"
+          >
+            Retry Missed ({{ missedCount }})
+          </button>
+          <button type="button" class="retake-btn primary" @click="resetQuiz">
+            ↺ Retake Full Quiz
+          </button>
+        </div>
+      </div>
+    </transition>
+
     <!-- Questions List -->
     <div class="quiz-questions">
-      <div 
-        v-for="(q, qIdx) in questions" 
-        :key="qIdx" 
+      <div
+        v-for="item in visibleQuestions"
+        :key="item.idx"
         class="question-card"
         :class="{
-          'is-answered': selectedAnswers[qIdx] !== undefined,
-          'is-correct': selectedAnswers[qIdx] === q.answer,
-          'is-incorrect': selectedAnswers[qIdx] !== undefined && selectedAnswers[qIdx] !== q.answer
+          'is-answered': selectedAnswers[item.idx] !== undefined,
+          'is-correct': selectedAnswers[item.idx] === item.q.answer,
+          'is-incorrect': selectedAnswers[item.idx] !== undefined && selectedAnswers[item.idx] !== item.q.answer
         }"
       >
         <div class="question-meta">
-          <span class="question-number">Question {{ qIdx + 1 }} of {{ questions.length }}</span>
-          <span 
-            v-if="selectedAnswers[qIdx] !== undefined"
+          <span class="question-number">Question {{ item.idx + 1 }} of {{ questions.length }}</span>
+          <span
+            v-if="selectedAnswers[item.idx] !== undefined"
             class="result-pill"
-            :class="selectedAnswers[qIdx] === q.answer ? 'pill-correct' : 'pill-incorrect'"
+            :class="selectedAnswers[item.idx] === item.q.answer ? 'pill-correct' : 'pill-incorrect'"
           >
-            {{ selectedAnswers[qIdx] === q.answer ? '✓ Correct' : '✗ Review Solution' }}
+            {{ selectedAnswers[item.idx] === item.q.answer ? '✓ Correct' : '✗ Review Solution' }}
           </span>
         </div>
 
-        <p class="question-text">{{ q.question }}</p>
+        <p class="question-text">{{ item.q.question }}</p>
 
         <div class="options-grid">
           <button
-            v-for="(opt, optIdx) in q.options"
+            v-for="(opt, optIdx) in item.q.options"
             :key="optIdx"
             type="button"
             class="option-btn"
             :class="{
-              'opt-selected': selectedAnswers[qIdx] === optIdx,
-              'opt-correct': selectedAnswers[qIdx] !== undefined && optIdx === q.answer,
-              'opt-wrong': selectedAnswers[qIdx] === optIdx && optIdx !== q.answer,
-              'opt-dimmed': selectedAnswers[qIdx] !== undefined && optIdx !== q.answer && selectedAnswers[qIdx] !== optIdx
+              'opt-selected': selectedAnswers[item.idx] === optIdx,
+              'opt-correct': selectedAnswers[item.idx] !== undefined && optIdx === item.q.answer,
+              'opt-wrong': selectedAnswers[item.idx] === optIdx && optIdx !== item.q.answer,
+              'opt-dimmed': selectedAnswers[item.idx] !== undefined && optIdx !== item.q.answer && selectedAnswers[item.idx] !== optIdx
             }"
-            :disabled="selectedAnswers[qIdx] !== undefined"
-            @click="selectOption(qIdx, optIdx)"
+            :disabled="selectedAnswers[item.idx] !== undefined"
+            @click="selectOption(item.idx, optIdx)"
           >
             <span class="opt-indicator">
-              <span v-if="selectedAnswers[qIdx] === undefined">
+              <span v-if="selectedAnswers[item.idx] === undefined">
                 {{ ['A', 'B', 'C', 'D', 'E'][optIdx] || optIdx + 1 }}
               </span>
-              <span v-else-if="optIdx === q.answer">✓</span>
-              <span v-else-if="selectedAnswers[qIdx] === optIdx">✗</span>
+              <span v-else-if="optIdx === item.q.answer">✓</span>
+              <span v-else-if="selectedAnswers[item.idx] === optIdx">✗</span>
               <span v-else>{{ ['A', 'B', 'C', 'D', 'E'][optIdx] || optIdx + 1 }}</span>
             </span>
             <span class="opt-label">{{ opt }}</span>
@@ -73,16 +109,16 @@
 
         <!-- Explanation Drawer -->
         <transition name="fade">
-          <div 
-            v-if="selectedAnswers[qIdx] !== undefined" 
+          <div
+            v-if="selectedAnswers[item.idx] !== undefined"
             class="explanation-box"
-            :class="selectedAnswers[qIdx] === q.answer ? 'exp-correct' : 'exp-incorrect'"
+            :class="selectedAnswers[item.idx] === item.q.answer ? 'exp-correct' : 'exp-incorrect'"
           >
             <div class="exp-title">
-              <span class="exp-icon">{{ selectedAnswers[qIdx] === q.answer ? '💡' : '📌' }}</span>
-              <strong>Solution & Explanation:</strong>
+              <span class="exp-dot" :class="selectedAnswers[item.idx] === item.q.answer ? 'dot-ok' : 'dot-err'"></span>
+              <strong>Solution &amp; Explanation</strong>
             </div>
-            <p class="exp-content">{{ q.explanation }}</p>
+            <p class="exp-content">{{ item.q.explanation }}</p>
           </div>
         </transition>
       </div>
@@ -93,9 +129,14 @@
       <div class="footer-summary">
         <span>Completed {{ answeredCount }} of {{ questions.length }} questions</span>
       </div>
-      <button type="button" class="retake-btn" @click="resetQuiz">
-        ↺ Reset & Retake Quiz
-      </button>
+      <div class="footer-actions">
+        <button v-if="missedCount > 0" type="button" class="retake-btn" @click="retryMissed">
+          Retry Missed ({{ missedCount }})
+        </button>
+        <button type="button" class="retake-btn" @click="resetQuiz">
+          ↺ Reset &amp; Retake Quiz
+        </button>
+      </div>
     </div>
   </div>
 </template>
@@ -121,12 +162,10 @@ const props = withDefaults(
   }
 );
 
-// Map of question index -> selected option index
 const selectedAnswers = ref<Record<number, number>>({});
+const showMissedOnly = ref(false);
 
-const answeredCount = computed(() => {
-  return Object.keys(selectedAnswers.value).length;
-});
+const answeredCount = computed(() => Object.keys(selectedAnswers.value).length);
 
 const score = computed(() => {
   let s = 0;
@@ -138,6 +177,57 @@ const score = computed(() => {
   return s;
 });
 
+const scorePct = computed(() =>
+  props.questions.length ? Math.round((score.value / props.questions.length) * 100) : 0
+);
+
+const missedCount = computed(() => {
+  let m = 0;
+  for (const key of Object.keys(selectedAnswers.value)) {
+    const i = Number(key);
+    if (selectedAnswers.value[i] !== props.questions[i]?.answer) m++;
+  }
+  return m;
+});
+
+const isComplete = computed(
+  () => props.questions.length > 0 && answeredCount.value === props.questions.length
+);
+
+const masteryTier = computed(() => {
+  if (scorePct.value >= 85) {
+    return {
+      cls: 'tier-high',
+      label: 'Mastery Achieved',
+      note: 'Excellent command of the physical principles and derivations.'
+    };
+  }
+  if (scorePct.value >= 60) {
+    return {
+      cls: 'tier-mid',
+      label: 'Solid Foundation',
+      note: 'Review the missed explanations below to lock in full exam readiness.'
+    };
+  }
+  return {
+    cls: 'tier-low',
+    label: 'Needs Review',
+    note: 'Revisit the worked examples and retry the missed questions.'
+  };
+});
+
+const visibleQuestions = computed(() => {
+  return props.questions
+    .map((q, idx) => ({ q, idx }))
+    .filter((item) => {
+      if (!showMissedOnly.value) return true;
+      return (
+        selectedAnswers.value[item.idx] !== undefined &&
+        selectedAnswers.value[item.idx] !== item.q.answer
+      );
+    });
+});
+
 function selectOption(qIdx: number, optIdx: number) {
   if (selectedAnswers.value[qIdx] !== undefined) return;
   selectedAnswers.value = {
@@ -146,8 +236,20 @@ function selectOption(qIdx: number, optIdx: number) {
   };
 }
 
+function retryMissed() {
+  const next: Record<number, number> = {};
+  for (let i = 0; i < props.questions.length; i++) {
+    if (selectedAnswers.value[i] === props.questions[i].answer) {
+      next[i] = selectedAnswers.value[i];
+    }
+  }
+  selectedAnswers.value = next;
+  showMissedOnly.value = false;
+}
+
 function resetQuiz() {
   selectedAnswers.value = {};
+  showMissedOnly.value = false;
 }
 </script>
 
@@ -168,6 +270,13 @@ function resetQuiz() {
   margin-bottom: 1rem;
   flex-wrap: wrap;
   gap: 0.75rem;
+}
+
+.quiz-header-right {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
 }
 
 .quiz-badge {
@@ -192,9 +301,9 @@ function resetQuiz() {
 }
 
 .quiz-score-badge {
-  font-size: 0.92rem;
+  font-size: 0.9rem;
   font-weight: 500;
-  padding: 0.42rem 0.95rem;
+  padding: 0.38rem 0.9rem;
   background: var(--vp-c-bg);
   border: 1px solid var(--vp-c-divider);
   border-radius: 999px;
@@ -209,7 +318,26 @@ function resetQuiz() {
 .score-pct {
   color: var(--vp-c-text-2);
   font-size: 0.82rem;
-  margin-left: 0.25rem;
+  margin-left: 0.2rem;
+}
+
+.filter-btn {
+  padding: 0.38rem 0.82rem;
+  border-radius: 999px;
+  border: 1px solid var(--vp-c-divider);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-2);
+  font-size: 0.8rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.18s ease;
+}
+
+.filter-btn:hover,
+.filter-btn.active {
+  border-color: var(--vp-c-brand-1);
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-2);
 }
 
 .quiz-progress-track {
@@ -218,13 +346,79 @@ function resetQuiz() {
   background: var(--vp-c-gutter);
   border-radius: 999px;
   overflow: hidden;
-  margin-bottom: 1.75rem;
+  margin-bottom: 1.45rem;
 }
 
 .quiz-progress-fill {
   height: 100%;
   background: linear-gradient(90deg, #1a73e8, #4285f4, #34a853);
   transition: width 0.35s ease;
+}
+
+.mastery-banner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  padding: 1.1rem 1.35rem;
+  border-radius: 18px;
+  margin-bottom: 1.4rem;
+  border: 1px solid var(--vp-c-divider);
+}
+
+.mastery-banner.tier-high {
+  background: #e6f4ea;
+  border-color: #81c995;
+}
+
+.dark .mastery-banner.tier-high {
+  background: rgba(52, 168, 83, 0.14);
+  border-color: rgba(129, 201, 149, 0.35);
+}
+
+.mastery-banner.tier-mid {
+  background: #e8f0fe;
+  border-color: #aecbfa;
+}
+
+.dark .mastery-banner.tier-mid {
+  background: rgba(138, 180, 248, 0.14);
+  border-color: rgba(138, 180, 248, 0.35);
+}
+
+.mastery-banner.tier-low {
+  background: #fef7e0;
+  border-color: #fde293;
+}
+
+.dark .mastery-banner.tier-low {
+  background: rgba(251, 188, 4, 0.14);
+  border-color: rgba(253, 214, 99, 0.35);
+}
+
+.mastery-tier-pill {
+  display: inline-block;
+  font-size: 0.74rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--vp-c-text-1);
+  margin-bottom: 0.25rem;
+}
+
+.mastery-msg {
+  margin: 0;
+  font-size: 0.92rem;
+  color: var(--vp-c-text-1);
+}
+
+.mastery-actions,
+.footer-actions {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  flex-wrap: wrap;
 }
 
 .quiz-questions {
@@ -257,7 +451,7 @@ function resetQuiz() {
 }
 
 .question-number {
-  font-size: 0.8rem;
+  font-size: 0.78rem;
   font-weight: 600;
   color: var(--vp-c-text-2);
   text-transform: uppercase;
@@ -266,27 +460,35 @@ function resetQuiz() {
 
 .result-pill {
   font-size: 0.75rem;
-  font-weight: 700;
-  padding: 0.2rem 0.6rem;
+  font-weight: 600;
+  padding: 0.2rem 0.65rem;
   border-radius: 999px;
 }
 
 .pill-correct {
   background: rgba(34, 197, 94, 0.15);
-  color: #16a34a;
+  color: #137333;
+}
+
+.dark .pill-correct {
+  color: #81c995;
 }
 
 .pill-incorrect {
   background: rgba(239, 68, 68, 0.15);
-  color: #dc2626;
+  color: #c5221f;
+}
+
+.dark .pill-incorrect {
+  color: #f28b82;
 }
 
 .question-text {
-  font-size: 1.03rem;
+  font-size: 1.02rem;
   font-weight: 500;
   color: var(--vp-c-text-1);
   margin: 0 0 1rem 0;
-  line-height: 1.55;
+  line-height: 1.56;
 }
 
 .options-grid {
@@ -371,7 +573,7 @@ function resetQuiz() {
 }
 
 .opt-dimmed {
-  opacity: 0.55;
+  opacity: 0.58;
 }
 
 .explanation-box {
@@ -407,9 +609,24 @@ function resetQuiz() {
 .exp-title {
   display: flex;
   align-items: center;
-  gap: 0.4rem;
+  gap: 0.48rem;
   margin-bottom: 0.35rem;
   color: var(--vp-c-text-1);
+}
+
+.exp-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  flex-shrink: 0;
+}
+
+.dot-ok {
+  background: #1e8e3e;
+}
+
+.dot-err {
+  background: #d93025;
 }
 
 .exp-content {
@@ -434,8 +651,8 @@ function resetQuiz() {
 }
 
 .retake-btn {
-  padding: 0.55rem 1.25rem;
-  font-size: 0.86rem;
+  padding: 0.5rem 1.15rem;
+  font-size: 0.84rem;
   font-weight: 500;
   border-radius: 999px;
   background: var(--vp-c-bg);
@@ -449,6 +666,18 @@ function resetQuiz() {
   border-color: var(--vp-c-brand-1);
   color: var(--vp-c-brand-1);
   background: var(--vp-c-brand-soft);
+}
+
+.retake-btn.primary {
+  background: #1a73e8;
+  border-color: #1a73e8;
+  color: #ffffff;
+}
+
+.retake-btn.primary:hover {
+  background: #185abc;
+  border-color: #185abc;
+  color: #ffffff;
 }
 
 .fade-enter-active,

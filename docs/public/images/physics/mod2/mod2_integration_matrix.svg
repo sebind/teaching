@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 420" width="1040" height="420" role="img" aria-label="Three-card flowchart for choosing rectilinear integration method for a=f(t), a=f(x), and a=f(v)">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="1040" height="420" fill="#ffffff"/>
+<text x="520.0" y="42.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#1e293b" text-anchor="middle">Choosing the Right Rectilinear Integration Method</text>
+<text x="520.0" y="66.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="400" fill="#475569" text-anchor="middle">Identify which kinematic variable governs acceleration a, then integrate the exact differential relation.</text>
+<rect x="30" y="88" width="308" height="306" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+<path d="M 44,88 L 324,88 Q 338,88 338,98 L 338,98 L 30,98 Q 30,88 44,88 Z" fill="#1a73e8"/>
+<rect x="50" y="110" width="268" height="24" rx="12" fill="#dbeafe"/>
+<text x="184.0" y="126.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#1a73e8" text-anchor="middle">CASE 1 · TIME-DEPENDENT</text>
+<rect x="58" y="146" width="252" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="184.0" y="183.0" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" text-anchor="middle"><tspan fill="#dc2626" font-style="italic">a</tspan><tspan fill="#1e293b"> = </tspan><tspan fill="#1e293b" font-style="italic">f</tspan><tspan fill="#1e293b">(</tspan><tspan fill="#1a73e8" font-style="italic">t</tspan><tspan fill="#1e293b">)</tspan></text>
+<line x1="184.0" y1="204" x2="184.0" y2="226" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate-sm)"/>
+<text x="184.0" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Integrate Directly</text>
+<rect x="48" y="258" width="272" height="92" rx="10" fill="#ffffff" stroke="#1a73e8" stroke-width="1.5"/>
+<text x="184.0" y="293.0" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="700" fill="#1e293b" text-anchor="middle" font-style="italic">∫ dv  =  ∫ f(t) dt</text>
+<line x1="76" y1="308" x2="292" y2="308" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="184.0" y="334.0" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="400" fill="#1a73e8" text-anchor="middle" font-style="italic">∫ dx  =  ∫ v(t) dt</text>
+<text x="184.0" y="374.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-style="italic">e.g.,  a = 6t − 2</text>
+<rect x="366" y="88" width="308" height="306" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+<path d="M 380,88 L 660,88 Q 674,88 674,98 L 674,98 L 366,98 Q 366,88 380,88 Z" fill="#7c3aed"/>
+<rect x="386" y="110" width="268" height="24" rx="12" fill="#ede9fe"/>
+<text x="520.0" y="126.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#7c3aed" text-anchor="middle">CASE 2 · POSITION-DEPENDENT</text>
+<rect x="394" y="146" width="252" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="520.0" y="183.0" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" text-anchor="middle"><tspan fill="#dc2626" font-style="italic">a</tspan><tspan fill="#1e293b"> = </tspan><tspan fill="#1e293b" font-style="italic">f</tspan><tspan fill="#1e293b">(</tspan><tspan fill="#7c3aed" font-style="italic">x</tspan><tspan fill="#1e293b">)</tspan></text>
+<line x1="520.0" y1="204" x2="520.0" y2="226" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate-sm)"/>
+<text x="520.0" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Chain Rule Shortcut  (a = v dv/dx)</text>
+<rect x="384" y="258" width="272" height="92" rx="10" fill="#ffffff" stroke="#7c3aed" stroke-width="1.5"/>
+<text x="520.0" y="293.0" font-family="Georgia, 'Times New Roman', serif" font-size="17.5" font-weight="700" fill="#1e293b" text-anchor="middle" font-style="italic">∫ v dv  =  ∫ f(x) dx</text>
+<line x1="412" y1="308" x2="628" y2="308" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="520.0" y="334.0" font-family="Georgia, 'Times New Roman', serif" font-size="16.5" font-weight="400" fill="#7c3aed" text-anchor="middle" font-style="italic">½(v² − v<tspan dy="3" font-size="72%">0</tspan><tspan dy="-3">²)  =  ∫ f(x) dx</tspan></text>
+<text x="520.0" y="374.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-style="italic">e.g.,  spring  a = −(k/m) x</text>
+<rect x="702" y="88" width="308" height="306" rx="14" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1.3"/>
+<path d="M 716,88 L 996,88 Q 1010,88 1010,98 L 1010,98 L 702,98 Q 702,88 716,88 Z" fill="#0f9d58"/>
+<rect x="722" y="110" width="268" height="24" rx="12" fill="#dcfce7"/>
+<text x="856.0" y="126.5" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#0f9d58" text-anchor="middle">CASE 3 · VELOCITY-DEPENDENT</text>
+<rect x="730" y="146" width="252" height="56" rx="10" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="856.0" y="183.0" font-family="Georgia, 'Times New Roman', serif" font-size="30" font-weight="700" text-anchor="middle"><tspan fill="#dc2626" font-style="italic">a</tspan><tspan fill="#1e293b"> = </tspan><tspan fill="#1e293b" font-style="italic">f</tspan><tspan fill="#1e293b">(</tspan><tspan fill="#0f9d58" font-style="italic">v</tspan><tspan fill="#1e293b">)</tspan></text>
+<line x1="856.0" y1="204" x2="856.0" y2="226" stroke="#475569" stroke-width="2" marker-end="url(#arr-slate-sm)"/>
+<text x="856.0" y="246.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle">Separate Variables</text>
+<rect x="720" y="258" width="272" height="92" rx="10" fill="#ffffff" stroke="#0f9d58" stroke-width="1.5"/>
+<text x="792.0" y="292.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#1e293b" text-anchor="middle">∫</text>
+<text x="828.0" y="280.0" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" font-style="italic">dv</text>
+<line x1="806" y1="285" x2="850" y2="285" stroke="#1e293b" stroke-width="1.4"/>
+<text x="828.0" y="299.0" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="400" fill="#0f9d58" text-anchor="middle" font-style="italic">f(v)</text>
+<text x="900.0" y="290.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle" font-style="italic">=  ∫ dt</text>
+<line x1="748" y1="306" x2="964" y2="306" stroke="#e2e8f0" stroke-width="1.1"/>
+<text x="786.0" y="337.0" font-family="Georgia, 'Times New Roman', serif" font-size="26" font-weight="400" fill="#1e293b" text-anchor="middle">∫</text>
+<text x="826.0" y="325.0" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="700" fill="#1e293b" text-anchor="middle" font-style="italic">v dv</text>
+<line x1="802" y1="330" x2="850" y2="330" stroke="#1e293b" stroke-width="1.4"/>
+<text x="826.0" y="344.0" font-family="Georgia, 'Times New Roman', serif" font-size="14" font-weight="400" fill="#0f9d58" text-anchor="middle" font-style="italic">f(v)</text>
+<text x="902.0" y="335.0" font-family="Georgia, 'Times New Roman', serif" font-size="16" font-weight="700" fill="#1e293b" text-anchor="middle" font-style="italic">=  ∫ dx</text>
+<text x="856.0" y="374.0" font-family="Georgia, 'Times New Roman', serif" font-size="13" font-weight="400" fill="#475569" text-anchor="middle" font-style="italic">e.g.,  drag  a = −c v²</text>
+</svg>

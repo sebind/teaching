@@ -1,5 +1,6 @@
 ---
 title: 2.4 Module 2 — Important Questions & Self-Check Quiz
+description: Exam-caliber analytical questions with step-by-step model answers and an interactive 8-question self-check quiz covering Module 2 particle kinematics.
 ---
 
 <script setup>
@@ -16,29 +17,29 @@ const questions = [
     explanation: "By the chain rule shortcut, a = v(dv/dx), which rearranges directly to the integrable form v dv = a(x) dx."
   },
   {
-    question: "The definite area under an acceleration-time curve (a–t) between timestamps t1 and t2 physically represents:",
+    question: "The definite area under an acceleration-time curve (a–t) between timestamps t₁ and t₂ physically represents:",
     options: [
-      "The total displacement (x2 - x1).",
-      "The change in velocity (v2 - v1).",
+      "The total displacement (x₂ − x₁).",
+      "The change in velocity (v₂ − v₁).",
       "The average speed over the interval.",
       "The total distance traveled including reversals."
     ],
     answer: 1,
-    explanation: "Because a = dv/dt, integrating a dt yields Δv = v2 - v1 (the change in velocity)."
+    explanation: "Because a = dv/dt, integrating a dt yields Δv = v₂ − v₁ (the change in velocity)."
   },
   {
-    question: "A block-and-pulley cable constraint is governed by x_A + 2 x_B = C. If block A moves upward with velocity v_A = -6 m/s, what is the velocity of block B?",
+    question: "A block-and-pulley cable constraint is governed by xₐ + 2 xᵦ = C. If block A moves upward with velocity vₐ = −6 m/s, what is the velocity of block B?",
     options: [
-      "v_B = -12 m/s (upward)",
-      "v_B = +12 m/s (downward)",
-      "v_B = +3 m/s (downward)",
-      "v_B = -3 m/s (upward)"
+      "vᵦ = −12 m/s (upward)",
+      "vᵦ = +12 m/s (downward)",
+      "vᵦ = +3 m/s (downward)",
+      "vᵦ = −3 m/s (upward)"
     ],
     answer: 2,
-    explanation: "Differentiating the cable constraint gives v_A + 2 v_B = 0. Substituting v_A = -6 yields -6 + 2 v_B = 0, so v_B = +3 m/s (moving downward)."
+    explanation: "Differentiating the cable constraint gives vₐ + 2 vᵦ = 0. Substituting vₐ = −6 yields −6 + 2 vᵦ = 0, so vᵦ = +3 m/s (moving downward)."
   },
   {
-    question: "For a particle tracing a curved 2D trajectory, where does the acceleration vector 'a' point?",
+    question: "For a particle tracing a curved 2D trajectory, where does the acceleration vector a point?",
     options: [
       "Always tangent to the physical path in the direction of motion.",
       "Always tangent to the Hodograph curve, and toward the concave (inner) side of the physical path.",
@@ -60,7 +61,7 @@ const questions = [
     explanation: "Range on flat ground is R = (v₀² sin 2θ) / g. Setting dR/dθ = 0 requires cos 2θ = 0, which occurs at 2θ = 90°, or θ = 45°."
   },
   {
-    question: "In polar coordinates (r, θ), what is the physical meaning of the term 2·(dr/dt)·(dθ/dt) in the transverse acceleration a_θ?",
+    question: "In polar coordinates (r, θ), what is the physical meaning of the term 2·(dr/dt)·(dθ/dt) in the transverse acceleration aθ?",
     options: [
       "Centripetal acceleration.",
       "Coriolis acceleration.",
@@ -68,10 +69,10 @@ const questions = [
       "Tangential angular surge."
     ],
     answer: 1,
-    explanation: "The term 2·r_dot·θ_dot is the Coriolis acceleration term, arising from the interaction between radial expansion rate and frame rotation rate."
+    explanation: "The term 2·ṙ·θ̇ is the Coriolis acceleration term, arising from the interaction between radial expansion rate (ṙ) and frame rotation rate (θ̇)."
   },
   {
-    question: "Why is a finite angular displacement Δθ classified as a scalar rather than a vector in classical mechanics?",
+    question: "Why is a finite angular displacement Δθ not classified as a vector quantity in classical mechanics?",
     options: [
       "Finite rotations cannot be measured in radians.",
       "Finite rotations about different axes do not commute (A + B ≠ B + A).",
@@ -82,15 +83,15 @@ const questions = [
     explanation: "True vectors must satisfy the commutative law of addition (A + B = B + A). As demonstrated by the Book-Rotation Experiment, finite rotations about perpendicular axes depend on the sequence of operations."
   },
   {
-    question: "A wheel of radius R rolls without slipping along flat ground at center speed v_O = R·ω. What is the instantaneous velocity of the highest point on the rim?",
+    question: "A wheel of radius R rolls without slipping along flat ground at center speed vₒ = R·ω. What is the instantaneous velocity of the highest point on the rim?",
     options: [
       "v = 0",
-      "v = v_O",
-      "v = 1.414 v_O",
-      "v = 2 v_O"
+      "v = vₒ",
+      "v = 1.414 vₒ",
+      "v = 2 vₒ"
     ],
     answer: 3,
-    explanation: "Relative to the instantaneous center of zero velocity at ground contact C (v_C = 0), the top point is at distance 2R. Thus v_top = (2R)·ω = 2·v_O."
+    explanation: "Relative to the instantaneous center of zero velocity at ground contact C (speed = 0), the top rim point is at distance 2R. Thus the top-rim speed is (2R)·ω = 2·vₒ."
   }
 ];
 </script>
@@ -109,10 +110,10 @@ This evaluation module consists of two comprehensive parts:
 **Question:** Contrast Kinematics with Kinetics. When analyzing rectilinear motion where acceleration is known as an algebraic function of position $a(x)$, time $t$ is neither given nor required. Derive the **Chain Rule Kinematic Identity** and explain how it solves this problem.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_kinematics_vs_kinetics.png"
-  caption="Dynamics overview: Kinematics describes the geometry of motion (x, v, a, t) whereas Kinetics connects applied forces and mass to acceleration."
+  src="/images/physics/mod2/mod2_kinematics_vs_kinetics.svg"
+  caption="Dynamics overview: Kinematics describes the geometry of motion (r, x, v, a, t) whereas Kinetics connects applied forces and mass to acceleration."
   slide="Mod 2 Part 1 · Slide 4"
-  max-width="680px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Model Answer
@@ -151,13 +152,13 @@ This bypasses time integration completely, directly yielding velocity as a funct
 **Question:** Detail the three canonical integration pathways of the **Integration Matrix** ($a = f(t)$, $a = f(x)$, and $a = f(v)$). State the three constant acceleration equations and provide an explicit warning explaining when they are mathematically invalid.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_integration_matrix.png"
+  src="/images/physics/mod2/mod2_integration_matrix.svg"
   caption="Analytical Integration Matrix governing variable-acceleration rectilinear problems: a = f(t), a = f(x), and a = f(v)."
   slide="Mod 2 Part 1 · Slide 13"
-  max-width="680px"
+  maxWidth="820px"
 />
 
-::: details Click to view Model Answer
+:::: details Click to view Model Answer
 #### The Integration Matrix:
 1. **Case 1: $a = f(t)$**
    $$
@@ -189,7 +190,7 @@ $$
 ::: warning Crucial Exam Warning
 These three formulas are valid **strictly when acceleration is constant**. If acceleration varies with time (e.g. $a = 4t$), with position (e.g. $a = -kx$), or with velocity (e.g. $a = -cv^2$), using these formulas is completely invalid! You must integrate the differential relations from the Integration Matrix.
 :::
-:::
+::::
 
 ---
 
@@ -197,10 +198,17 @@ These three formulas are valid **strictly when acceleration is constant**. If ac
 **Question:** Explain how graphical slope and definite area bridge the $x\text{–}t$, $v\text{–}t$, and $a\text{–}t$ motion curves. Explain the difference between net displacement and total distance traveled on a $v\text{–}t$ curve where velocity changes sign.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_graphical_slopes.png"
-  src2="/images/physics/mod2/mod2_graphical_areas.png"
-  caption="Graphical motion-curve principles: (Left) Tangent slopes yield derivatives v = dx/dt and a = dv/dt; (Right) Definite areas yield integrals Δv = ∫a dt and Δx = ∫v dt."
-  slide="Mod 2 Part 2 · Slides 9–10"
+  src="/images/physics/mod2/mod2_graphical_slopes.svg"
+  caption="Graphical differentiation: tangent slopes yield instantaneous velocity v = dx/dt and acceleration a = dv/dt."
+  slide="Mod 2 Part 2 · Slide 9"
+  maxWidth="840px"
+/>
+
+<LectureFigure
+  src="/images/physics/mod2/mod2_graphical_areas.svg"
+  caption="Graphical integration: definite shaded areas yield velocity change Δv = ∫a dt and net displacement Δx = ∫v dt."
+  slide="Mod 2 Part 2 · Slide 10"
+  maxWidth="840px"
 />
 
 ::: details Click to view Model Answer
@@ -223,14 +231,14 @@ These three formulas are valid **strictly when acceleration is constant**. If ac
    $$
 
 #### Net Displacement vs. Total Distance Traveled:
-If a particle reverses direction, its $v\text{–}t$ curve crosses the time axis, creating areas above the axis ($A_{+}$) and below the axis ($A_{-}$):
-- **Net Displacement ($\Delta x$):** The vector change in position (signed algebraic sum of areas):
+If a particle reverses direction, its $v\text{–}t$ curve crosses the time axis, creating a positive area above the axis ($A_{+} \ge 0$) and an unsigned geometric area below the axis ($|A_{-}| \ge 0$):
+- **Net Displacement ($\Delta x$):** The signed vector change in position (algebraic sum of areas):
   $$
-  \Delta x = A_{+} - A_{-}
+  \Delta x = A_{+} - |A_{-}|
   $$
-- **Total Distance Traveled ($s_{total}$):** The actual geometric odometer path length (sum of absolute areas):
+- **Total Distance Traveled ($s_{\text{total}}$):** The actual geometric odometer path length (sum of absolute areas):
   $$
-  s_{total} = |A_{+}| + |A_{-}|
+  s_{\text{total}} = |A_{+}| + |A_{-}|
   $$
 :::
 
@@ -240,10 +248,10 @@ If a particle reverses direction, its $v\text{–}t$ curve crosses the time axis
 **Question:** Outline the 4-step cable constraint protocol for multi-particle dependent motion. Derive the velocity and acceleration relationships for a block-and-pulley hoist governed by $x_A + 3x_B = C$, and state the mechanical advantage.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_pulley_dof.png"
+  src="/images/physics/mod2/mod2_pulley_dof.svg"
   caption="Inextensible cable-pulley constraint methodology for 1-DOF and 2-DOF block hoisting systems."
   slide="Mod 2 Part 2 · Slide 14"
-  max-width="620px"
+  maxWidth="800px"
 />
 
 ::: details Click to view Model Answer
@@ -282,10 +290,10 @@ Specifying the motion of one block uniquely determines the motion of the other (
 **Question:** Prove that for any arbitrary curvilinear path, the instantaneous velocity vector is always tangent to the trajectory. Define the **Hodograph** of motion and contrast where the acceleration vector $\mathbf{a}$ points on the hodograph versus on the physical path.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_hodograph_vectors.png"
+  src="/images/physics/mod2/mod2_hodograph_vectors.svg"
   caption="Curvilinear velocity vectors mapped to the Hodograph locus, showing acceleration a = dv/dt tangent to the hodograph and directed inward on the trajectory."
   slide="Mod 2 Part 2 · Slide 18"
-  max-width="700px"
+  maxWidth="800px"
 />
 
 ::: details Click to view Model Answer
@@ -376,16 +384,16 @@ Calculate the peak speed reached, the total elapsed time, and the total distance
 ::: details Click to view Step-by-Step Solution
 #### 1. Peak Speed:
 $$
-v_{peak} = v_0 + a_1 t_1 = 0 + (2.0\text{ m/s}^2)(10\text{ s}) = \mathbf{20\text{ m/s}}
+v_{\text{peak}} = v_0 + a_1 t_1 = 0 + (2.0\text{ m/s}^2)(10\text{ s}) = \mathbf{20\text{ m/s}}
 $$
 
 #### 2. Braking Duration & Total Time:
 $$
-\Delta t_3 = \frac{0 - v_{peak}}{a_3} = \frac{-20\text{ m/s}}{-4.0\text{ m/s}^2} = 5.0\text{ s}
+\Delta t_3 = \frac{0 - v_{\text{peak}}}{a_3} = \frac{-20\text{ m/s}}{-4.0\text{ m/s}^2} = 5.0\text{ s}
 $$
 Total time:
 $$
-t_{total} = t_1 + \Delta t_2 + \Delta t_3 = 10\text{ s} + 20\text{ s} + 5\text{ s} = \mathbf{35\text{ s}}
+t_{\text{total}} = t_1 + \Delta t_2 + \Delta t_3 = 10\text{ s} + 20\text{ s} + 5\text{ s} = \mathbf{35\text{ s}}
 $$
 
 #### 3. Distance via $v\text{–}t$ Geometric Areas:
@@ -404,32 +412,32 @@ $$
 
 Total distance traveled:
 $$
-d_{total} = d_1 + d_2 + d_3 = 100\text{ m} + 400\text{ m} + 50\text{ m} = \mathbf{550\text{ m}}
+d_{\text{total}} = d_1 + d_2 + d_3 = 100\text{ m} + 400\text{ m} + 50\text{ m} = \mathbf{550\text{ m}}
 $$
 :::
 
 ---
 
 ### Question 8 (Numerical): Football Kick Trajectory
-**Question:** A soccer ball is kicked from ground level with an initial velocity of $v_0 = 25\text{ m/s}$ at an angle of $\theta = 37^\circ$ ($\cos 37^\circ \approx 0.7986, \sin 37^\circ \approx 0.6018$). Taking $g = 9.81\text{ m/s}^2$, determine:
+**Question:** A soccer ball is kicked from ground level with an initial velocity of $v_0 = 25\text{ m/s}$ at an angle of $\theta = 37^\circ$ ($\cos 37^\circ \approx 0.79864, \sin 37^\circ \approx 0.60182$). Taking $g = 9.81\text{ m/s}^2$, determine:
 1. The total time of flight $T$.
-2. The maximum peak elevation $h_{max}$.
+2. The maximum peak elevation $h_{\text{max}}$.
 3. The horizontal distance (range $R$) where the ball lands.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_projectile_parabola.png"
-  src2="/images/physics/mod2/mod2_cliff_projectile_150m.png"
-  caption="Reference ballistic trajectories from lecture: (Left) Level-ground parabolic decomposition; (Right) Elevated cliff launch superposition."
-  slide="Mod 2 Part 2 · Slides 20 & 23"
+  src="/images/physics/mod2/mod2_projectile_parabola.svg"
+  caption="Level-ground parabolic projectile trajectory decomposed into uniform horizontal velocity (vₓ)₀ and uniformly accelerated vertical motion vᵧ."
+  slide="Mod 2 Part 2 · Slide 20"
+  maxWidth="760px"
 />
 
 ::: details Click to view Step-by-Step Solution
 #### 1. Initial Velocity Components:
 $$
-v_{x0} = 25 \cos 37^\circ = 25(0.7986) \approx 19.966\text{ m/s}
+v_{x0} = 25 \cos 37^\circ = 25(0.79864) \approx 19.966\text{ m/s} \approx 19.97\text{ m/s}
 $$
 $$
-v_{y0} = 25 \sin 37^\circ = 25(0.6018) \approx 15.045\text{ m/s}
+v_{y0} = 25 \sin 37^\circ = 25(0.60182) \approx 15.045\text{ m/s}
 $$
 
 #### 2. Time of Flight:
@@ -439,7 +447,7 @@ $$
 
 #### 3. Maximum Peak Elevation:
 $$
-h_{max} = \frac{v_{y0}^2}{2g} = \frac{(15.045)^2}{2(9.81)} = \frac{226.35}{19.62} \approx \mathbf{11.54\text{ m}}
+h_{\text{max}} = \frac{v_{y0}^2}{2g} = \frac{(15.045)^2}{2(9.81)} = \frac{226.35}{19.62} \approx \mathbf{11.54\text{ m}}
 $$
 
 #### 4. Horizontal Range:
@@ -460,10 +468,10 @@ At timestamp $t = 2.0\text{ s}$, calculate:
 2. The radial and transverse components of acceleration ($a_r, a_\theta$) and the total acceleration magnitude $a$.
 
 <LectureFigure
-  src="/images/physics/mod2/mod2_polar_vectors.png"
-  caption="Polar unit vectors e_r and e_θ rotating with the telescoping arm to resolve radial, centripetal, and Coriolis kinematics."
+  src="/images/physics/mod2/mod2_polar_vectors.svg"
+  caption="Polar unit vectors eᵣ and eθ rotating with the telescoping arm to resolve radial, centripetal, and Coriolis kinematics."
   slide="Mod 2 Part 2 · Slide 24"
-  max-width="380px"
+  maxWidth="600px"
 />
 
 ::: details Click to view Step-by-Step Solution

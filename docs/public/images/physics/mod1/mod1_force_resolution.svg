@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 440" width="960" height="440" role="img" aria-label="Resolution of force vector F into rectangular components Fx = F cos theta and Fy = F sin theta with unit vectors i, j and right-triangle identities">
+  <defs>
+    <marker id="arc-end-ink" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#1e293b"/></marker><marker id="arc-start-ink" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#1e293b"/></marker><marker id="arc-end-slate" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#475569"/></marker><marker id="arc-start-slate" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#475569"/></marker><marker id="arc-end-red" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#dc2626"/></marker><marker id="arc-start-red" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#dc2626"/></marker><marker id="arc-end-blue" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#1a73e8"/></marker><marker id="arc-start-blue" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#1a73e8"/></marker><marker id="arc-end-sky" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#0284c7"/></marker><marker id="arc-start-sky" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#0284c7"/></marker><marker id="arc-end-green" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#0f9d58"/></marker><marker id="arc-start-green" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#0f9d58"/></marker><marker id="arc-end-amber" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#d97706"/></marker><marker id="arc-start-amber" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#d97706"/></marker><marker id="arc-end-violet" viewBox="0 0 10 8" refX="8.2" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M0.5,1 L9,4 L0.5,7 L2.4,4 Z" fill="#7c3aed"/></marker><marker id="arc-start-violet" viewBox="0 0 10 8" refX="1.8" refY="4" markerWidth="7.5" markerHeight="6" orient="auto" markerUnits="userSpaceOnUse"><path d="M9.5,1 L1,4 L9.5,7 L7.6,4 Z" fill="#7c3aed"/></marker>
+    <pattern id="hatch-wall" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="8" height="8" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="8" stroke="#94a3b8" stroke-width="1.5"/>
+    </pattern>
+    <pattern id="hatch-ground" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(-45)">
+      <rect width="9" height="9" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#94a3b8" stroke-width="1.4"/>
+    </pattern>
+    <linearGradient id="grad-steel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="50%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="grad-steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="35%" stop-color="#f1f5f9"/>
+      <stop offset="70%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="grad-plate" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#cbd5e1"/>
+    </linearGradient>
+    <linearGradient id="grad-wood" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0.45"/>
+    </linearGradient>
+    <linearGradient id="grad-wood-side" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fcd34d"/>
+      <stop offset="100%" stop-color="#d97706" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="grad-plane-blue" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#bfdbfe" stop-opacity="0.62"/>
+      <stop offset="100%" stop-color="#eff6ff" stop-opacity="0.28"/>
+    </linearGradient>
+    <linearGradient id="grad-plane-sky" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.52"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.22"/>
+    </linearGradient>
+    <linearGradient id="grad-wall-cream" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff7ed"/>
+      <stop offset="100%" stop-color="#fed7aa" stop-opacity="0.65"/>
+    </linearGradient>
+    <radialGradient id="grad-sphere-blue" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#93c5fd"/>
+      <stop offset="55%" stop-color="#1a73e8"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <radialGradient id="grad-sphere-green" cx="35%" cy="30%" r="65%">
+      <stop offset="0%" stop-color="#86efac"/>
+      <stop offset="55%" stop-color="#16a34a"/>
+      <stop offset="100%" stop-color="#14532d"/>
+    </radialGradient>
+    <radialGradient id="grad-sphere-slate" cx="32%" cy="28%" r="68%">
+      <stop offset="0%" stop-color="#e2e8f0"/>
+      <stop offset="50%" stop-color="#64748b"/>
+      <stop offset="100%" stop-color="#1e293b"/>
+    </radialGradient>
+    <radialGradient id="grad-earth" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="55%" stop-color="#2563eb"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </radialGradient>
+    <filter id="soft-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0f172a" flood-opacity="0.08"/>
+    </filter>
+    
+  </defs>
+  <rect width="960" height="440" fill="#ffffff"/>
+<rect x="24" y="24" width="444" height="392" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="38" y="36" width="28" height="22" rx="6" fill="#dbeafe"/>
+  <text x="52" y="51.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a73e8">(a)</text>
+  <text x="74" y="52" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b">Rectangular Vector Components</text>
+  <rect x="492" y="24" width="444" height="392" rx="12" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <rect x="506" y="36" width="28" height="22" rx="6" fill="#dbeafe"/>
+  <text x="520" y="51.5" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" font-weight="700" fill="#1a73e8">(b)</text>
+  <text x="542" y="52" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#1e293b">Right-Triangle Geometry &amp; Identities</text>
+  <line x1="88" y1="316" x2="394.97" y2="316" stroke="#1e293b" stroke-width="1.8" stroke-linecap="butt"/>
+  <polygon points="402,316 392.5,319.25 394.78,316 392.5,312.75" fill="#1e293b"/>
+  <line x1="112" y1="340" x2="112" y2="99.03" stroke="#1e293b" stroke-width="1.8" stroke-linecap="butt"/>
+  <polygon points="112,92 115.25,101.5 112,99.22 108.75,101.5" fill="#1e293b"/>
+  <text x="410" y="322" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">x</tspan></text>
+  <text x="96" y="100" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1e293b" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">y</tspan></text>
+  <text x="96" y="336" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" fill="#475569" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">O</tspan></text>
+  <line x1="307.43" y1="163.32" x2="307.43" y2="316" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <line x1="307.43" y1="163.32" x2="112" y2="163.32" stroke="#94a3b8" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <polyline points="297.43,316 297.43,306 307.43,306" fill="none" stroke="#475569" stroke-width="1.4" stroke-linejoin="miter"/>
+  <polyline points="122,163.32 122,173.32 112,173.32" fill="none" stroke="#475569" stroke-width="1.4" stroke-linejoin="miter"/>
+  <path d="M 112,316 L 176,316 A 64,64 0 0,0 162.43,276.6 Z" fill="#fef3c7" fill-opacity="0.5" stroke="none"/>
+  <path d="M 176,316 A 64,64 0 0,0 162.43,276.6" fill="none" stroke="#d97706" stroke-width="1.8" marker-end="url(#arc-end-amber)"/>
+  <text x="194" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#d97706" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">θ</tspan></text>
+  <line x1="112" y1="316" x2="298.18" y2="316" stroke="#1a73e8" stroke-width="3.4" stroke-linecap="butt"/>
+  <polygon points="307.43,316 294.93,320.25 297.93,316 294.93,311.75" fill="#1a73e8"/>
+  <line x1="112" y1="316" x2="112" y2="172.57" stroke="#1a73e8" stroke-width="3.4" stroke-linecap="butt"/>
+  <polygon points="112,163.32 116.25,175.82 112,172.82 107.75,175.82" fill="#1a73e8"/>
+  <line x1="112" y1="332" x2="151.34" y2="332" stroke="#0f9d58" stroke-width="2.4" stroke-linecap="butt"/>
+  <polygon points="158,332 149,335.1 151.16,332 149,328.9" fill="#0f9d58"/>
+  <text x="138" y="352" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">i</tspan></text>
+  <line x1="96" y1="316" x2="96" y2="276.66" stroke="#0f9d58" stroke-width="2.4" stroke-linecap="butt"/>
+  <polygon points="96,270 99.1,279 96,276.84 92.9,279" fill="#0f9d58"/>
+  <text x="80" y="294" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15.5" font-weight="700" fill="#0f9d58" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">j</tspan></text>
+  <line x1="112" y1="316" x2="299.26" y2="169.69" stroke="#dc2626" stroke-width="3.8" stroke-linecap="butt"/>
+  <polygon points="307.43,163.32 299.32,175.68 299.04,169.87 293.47,168.19" fill="#dc2626"/>
+  <circle cx="112" cy="316" r="4.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+  <text x="195.62" y="218.6" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="20" font-weight="700" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">F</tspan></text>
+  <text x="225.35" y="344" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="11.88" dy="3.96">x</tspan><tspan dy="-3.96">&#8203;</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" font-size="14.52"> = F cos θ</tspan></text>
+  <text x="124" y="149.32" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="700" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="11.88" dy="3.96">y</tspan><tspan dy="-3.96">&#8203;</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" font-size="14.52"> = F sin θ</tspan></text>
+  <rect x="64" y="366" width="364" height="34" rx="8" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="246" y="388" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16.5" font-weight="600" fill="#1e293b"><tspan font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#dc2626">F</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1e293b">  =  </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" fill="#1a73e8">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="11" dy="3" fill="#1a73e8">x</tspan><tspan dy="-3" font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#0f9d58"> i</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" fill="#1e293b">  +  </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" fill="#1a73e8">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="11" dy="3" fill="#1a73e8">y</tspan><tspan dy="-3" font-family="Georgia, 'Times New Roman', serif" font-weight="700" fill="#0f9d58"> j</tspan></text>
+  <polygon points="564,248 792,248 792,102" fill="url(#grad-plane-blue)" stroke="none"/>
+  <polyline points="779,248 779,235 792,235" fill="none" stroke="#475569" stroke-width="1.4" stroke-linejoin="miter"/>
+  <path d="M 564,248 L 620,248 A 56,56 0 0,0 611.16,217.8 Z" fill="#fef3c7" fill-opacity="0.55" stroke="none"/>
+  <path d="M 620,248 A 56,56 0 0,0 611.16,217.8" fill="none" stroke="#d97706" stroke-width="1.8" marker-start="url(#arc-start-amber)" marker-end="url(#arc-end-amber)"/>
+  <text x="638" y="233" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="600" fill="#d97706" paint-order="stroke" stroke="#e0edff" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">θ</tspan></text>
+  <line x1="564" y1="248" x2="783.12" y2="248" stroke="#1a73e8" stroke-width="3.2" stroke-linecap="butt"/>
+  <polygon points="792,248 780,252.1 782.88,248 780,243.9" fill="#1a73e8"/>
+  <line x1="792" y1="248" x2="792" y2="110.88" stroke="#1a73e8" stroke-width="3.2" stroke-linecap="butt"/>
+  <polygon points="792,102 796.1,114 792,111.12 787.9,114" fill="#1a73e8"/>
+  <line x1="564" y1="248" x2="783.59" y2="107.39" stroke="#dc2626" stroke-width="3.6" stroke-linecap="butt"/>
+  <polygon points="792,102 783.11,113.15 783.36,107.53 778.15,105.41" fill="#dc2626"/>
+  <text x="664.32" y="153.32" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="19.5" font-weight="600" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">F</tspan></text>
+  <text x="682.56" y="273" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="11.52" dy="3.84">x</tspan><tspan dy="-3.84">&#8203;</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" font-weight="600" font-size="14.72"> = F cos θ</tspan></text>
+  <text x="806" y="177.92" text-anchor="start" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1a73e8" paint-order="stroke" stroke="#f8fafc" stroke-width="4.2" stroke-linejoin="round"><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" font-size="11.52" dy="3.84">y</tspan><tspan dy="-3.84">&#8203;</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-style="normal" font-weight="600" font-size="14.72"> = F sin θ</tspan></text>
+  <rect x="520" y="294" width="388" height="106" rx="10" fill="#ffffff" stroke="#cbd5e1" stroke-width="1.2"/>
+  <text x="714" y="316" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#64748b">KEY TRIGONOMETRIC IDENTITIES</text>
+  <line x1="540" y1="324" x2="888" y2="324" stroke="#e2e8f0" stroke-width="1"/>
+  <text x="714" y="353" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e293b"><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" fill="#475569">Magnitude:  </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" fill="#dc2626">F</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" fill="#1e293b"> = √(</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" fill="#1a73e8">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="11" dy="3" fill="#1a73e8">x</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" fill="#1e293b">² + </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" fill="#1a73e8">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="11" dy="3" fill="#1a73e8">y</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" fill="#1e293b">²)</tspan></text>
+  <text x="714" y="383" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="600" fill="#1e293b"><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="700" fill="#475569">Direction:   </tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" fill="#1e293b">tan </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="700" fill="#d97706">θ</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" fill="#1e293b"> = </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" fill="#1a73e8">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="11" dy="3" fill="#1a73e8">y</tspan><tspan dy="-3" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-weight="600" fill="#1e293b"> / </tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-weight="600" fill="#1a73e8">F</tspan><tspan font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="11" dy="3" fill="#1a73e8">x</tspan></text>
+</svg>

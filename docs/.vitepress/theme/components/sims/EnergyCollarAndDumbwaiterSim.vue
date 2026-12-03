@@ -20,7 +20,7 @@
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
-          :src="withBase(activeTab === 'collar' ? '/images/physics/mod4/mod4_collar_spring_rod.png' : '/images/physics/mod4/mod4_dumbwaiter_motor.png')"
+          :src="withBase(activeTab === 'collar' ? '/images/physics/mod4/mod4_collar_spring_rod.svg' : '/images/physics/mod4/mod4_dumbwaiter_motor.svg')"
           :alt="activeTab === 'collar' ? 'Module 4 Slide 14 Spring Collar Rod Figure' : 'Module 4 Slide 17 Dumbwaiter and Counterweight Figure'"
         />
       </div>
@@ -29,7 +29,7 @@
           {{ activeTab === 'collar' ? 'Original PDF Reference · Module 4, Slide 14' : 'Original PDF Reference · Module 4, Slide 17' }}
         </span>
         <p v-if="activeTab === 'collar'">
-          Fixed spring anchor on the left at 8 m span from the smooth vertical rod; the 2 kg collar drops 6 m from Position <strong>1</strong> (<em>x</em><sub>1</sub> = 4 m stretch) to Position <strong>2</strong> (<em>l</em><sub>2</sub> = 10 m, <em>x</em><sub>2</sub> = 6 m stretch), reaching <strong>v<sub>2</sub> = 9.36 m/s</strong>.
+          Fixed spring anchor on the left at 8 m span from the smooth vertical rod; the 2 kg collar drops 6 m from Position <strong>1</strong> (<em>x</em><sub>1</sub> = 4 m stretch) to Position <strong>2</strong> (<em>l</em><sub>2</sub> = 10 m, <em>x</em><sub>2</sub> = 6 m stretch), reaching <strong>v<sub>2</sub> = 9.37 m/s</strong>.
         </p>
         <p v-else>
           Counterweight <strong>C</strong> (800 N) hangs on a 2:1 movable pulley (<em>v</em><sub>C</sub> = ½<em>v</em><sub>D</sub> downward, 2<em>T</em> upward), while Dumbwaiter <strong>D</strong> (600 N) is hoisted upward by cable <em>T</em> plus floor-mounted Motor <strong>M</strong> force <em>F</em>.
@@ -61,7 +61,7 @@
       <div class="sim-presets">
         <span class="preset-label">Lecture Presets:</span>
         <button class="preset-btn" @click="applyCollarPreset('lecture')">
-          Lecture Q11 Default (m = 2 kg, k = 3 N/m, Δy = 6m ⇒ v₂ = 9.36 m/s)
+          Lecture Q11 Default (m = 2 kg, k = 3 N/m, Δy = 6m ⇒ v₂ = 9.37 m/s)
         </button>
         <button class="preset-btn" @click="applyCollarPreset('friction')">
           Non-Conservative Thermal Loss (μk = 0.15)
@@ -125,7 +125,7 @@
         <div class="dash-card result-main">
           <span class="dash-label">Collar Speed (v)</span>
           <span class="dash-val highlight">{{ curSpeedCollar.toFixed(2) }} <small>m/s</small></span>
-          <span class="dash-sub">At y = 6m: v₂ = 9.36 m/s (Lecture)</span>
+          <span class="dash-sub">At y = 6m: v₂ = 9.37 m/s (g = 9.81)</span>
         </div>
         <div class="dash-card" style="border-left: 4px solid #38bdf8;">
           <span class="dash-label">Kinetic Energy (T)</span>

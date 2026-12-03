@@ -1,0 +1,168 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" width="820" height="440" role="img" aria-label="Cartesian plot of tangential force Ft versus arc-length position s showing total work U1 to 2 as the shaded area under the curve from s1 to s2">
+  <defs>
+    <!-- Crisp tapered arrowheads (shaft never protrudes past tip) -->
+    <marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/>
+    </marker>
+    <marker id="arr-slate" markerWidth="9" markerHeight="7" refX="7.8" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.7 L8.5,3.5 L0,6.3 L2.0,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-slate-start" markerWidth="9" markerHeight="7" refX="1.2" refY="3.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M8.5,0.7 L0,3.5 L8.5,6.3 L6.5,3.5 Z" fill="#475569"/>
+    </marker>
+    <marker id="arr-red" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-red-sm" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/>
+    </marker>
+    <marker id="arr-blue" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#1a73e8"/>
+    </marker>
+    <marker id="arr-sky" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0284c7"/>
+    </marker>
+    <marker id="arr-green" markerWidth="11" markerHeight="8.8" refX="9.4" refY="4.4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L10.4,4.4 L0,8.0 L2.4,4.4 Z" fill="#0f9d58"/>
+    </marker>
+    <marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-amber-start" markerWidth="10" markerHeight="8" refX="1.5" refY="4" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M9.5,0.8 L0,4 L9.5,7.2 L7.3,4 Z" fill="#d97706"/>
+    </marker>
+    <marker id="arr-violet" markerWidth="12" markerHeight="9.6" refX="10.2" refY="4.8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.9 L11.4,4.8 L0,8.7 L2.6,4.8 Z" fill="#7c3aed"/>
+    </marker>
+
+    <!-- Diagonal Hatching for fixed ground/walls -->
+    <pattern id="hatch" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f1f5f9"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.6"/>
+    </pattern>
+    <pattern id="hatch-warm" width="10" height="10" patternTransform="rotate(45 0 0)" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#f8fafc"/>
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#cbd5e1" stroke-width="1.8"/>
+    </pattern>
+
+    <!-- Metallic Steel Gradients -->
+    <linearGradient id="steel-h" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#94a3b8"/>
+      <stop offset="28%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="85%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </linearGradient>
+    <linearGradient id="steel-v" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="45%" stop-color="#e2e8f0"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="rod-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#60a5fa"/>
+      <stop offset="32%" stop-color="#eff6ff"/>
+      <stop offset="68%" stop-color="#93c5fd"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="collar-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="30%" stop-color="#6ee7b7"/>
+      <stop offset="65%" stop-color="#10b981"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </linearGradient>
+    <linearGradient id="wood-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="55%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="car-red" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#f87171"/>
+      <stop offset="35%" stop-color="#dc2626"/>
+      <stop offset="100%" stop-color="#991b1b"/>
+    </linearGradient>
+    <linearGradient id="glass-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#eff6ff"/>
+      <stop offset="55%" stop-color="#bfdbfe"/>
+      <stop offset="100%" stop-color="#60a5fa"/>
+    </linearGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#dcfce7"/>
+      <stop offset="45%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#15803d"/>
+    </radialGradient>
+    <radialGradient id="sphere-cyan" cx="34%" cy="30%" r="68%">
+      <stop offset="0%" stop-color="#f0f9ff"/>
+      <stop offset="38%" stop-color="#38bdf8"/>
+      <stop offset="85%" stop-color="#0284c7"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="pulley-grad" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    <linearGradient id="coral-fill" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fb7185" stop-opacity="0.38"/>
+      <stop offset="100%" stop-color="#fda4af" stop-opacity="0.16"/>
+    </linearGradient>
+  </defs>
+  <rect width="820" height="440" fill="#ffffff"/>
+  <rect x="20" y="16" width="780" height="408" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.2"/>
+
+  <!-- Subtle Cartesian reference grid -->
+  <g stroke="#f1f5f9" stroke-width="1.2">
+    <line x1="140.0" y1="288" x2="742" y2="288"/>
+    <line x1="140.0" y1="218" x2="742" y2="218"/>
+    <line x1="140.0" y1="148" x2="742" y2="148"/>
+    <line x1="140.0" y1="78" x2="742" y2="78"/>
+  </g>
+
+  <!-- Shaded Work Area U_1->2 -->
+  <path d="M274.0,195.4 L278.0,193.5 L282.0,191.6 L286.0,189.8 L290.0,188.0 L294.0,186.2 L298.0,184.5 L302.0,182.7 L306.0,181.0 L310.0,179.4 L314.0,177.7 L318.0,176.1 L322.0,174.5 L326.0,172.9 L330.0,171.3 L334.0,169.8 L338.0,168.3 L342.0,166.8 L346.0,165.3 L350.0,163.8 L354.0,162.4 L358.0,161.0 L362.0,159.6 L366.0,158.2 L370.0,156.9 L374.0,155.5 L378.0,154.2 L382.0,152.9 L386.0,151.7 L390.0,150.4 L394.0,149.2 L398.0,147.9 L402.0,146.7 L406.0,145.6 L410.0,144.4 L414.0,143.2 L418.0,142.1 L422.0,141.0 L426.0,139.9 L430.0,138.8 L434.0,137.7 L438.0,136.7 L442.0,135.6 L446.0,134.6 L450.0,133.6 L454.0,132.6 L458.0,131.6 L462.0,130.6 L466.0,129.7 L470.0,128.7 L474.0,127.8 L478.0,126.9 L482.0,126.0 L486.0,125.1 L490.0,124.2 L494.0,123.4 L498.0,122.5 L502.0,121.7 L506.0,120.8 L510.0,120.0 L514.0,119.2 L518.0,118.4 L522.0,117.6 L526.0,116.9 L530.0,116.1 L534.0,115.4 L538.0,114.6 L542.0,113.9 L546.0,113.2 L550.0,112.5 L554.0,111.8 L558.0,111.1 L562.0,110.4 L566.0,109.8 L570.0,109.1 L574.0,108.5 L578.0,107.8 L582.0,107.2 L586.0,106.6 L590.0,106.0 L594.0,105.4 L598.0,104.8 L602.0,104.2 L606.0,103.6 L610.0,103.0 L614.0,102.5 L618.0,101.9 L622.0,101.4 L626.0,100.9 L630.0,100.3 L634.0,99.8 L638.0,99.3 L642.0,98.8 L646.0,98.3 L646.0,358.0 L274.0,358.0 Z" fill="url(#coral-fill)" stroke="none"/>
+
+  <!-- Differential Element Strip dU = F_t ds -->
+  <path d="M394.0,358.0 L394.0,149.2 L424.0,140.4 L424.0,358.0 Z" fill="#fb7185" fill-opacity="0.34" stroke="#e11d48" stroke-width="1.4" stroke-dasharray="4,3"/>
+  <text x="409.0" y="383.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" font-weight="700" fill="#be123c">ds</text>
+  <line x1="394.0" y1="366.0" x2="424.0" y2="366.0" stroke="#be123c" stroke-width="1.6"/>
+  <!-- Callout to differential strip -->
+  <line x1="358" y1="98" x2="409.0" y2="140.8" stroke="#be123c" stroke-width="1.4" stroke-dasharray="3,3" marker-end="url(#arr-red-sm)"/>
+  <text x="352" y="94" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-size="15.5" font-weight="700" fill="#be123c"><tspan font-style="italic">dU</tspan> = <tspan font-style="italic">F</tspan><tspan dy="3" font-size="72%" font-style="italic">t</tspan><tspan dy="-3"> </tspan><tspan font-style="italic">ds</tspan></text>
+
+  <!-- Vertical Boundary Lines at s1 and s2 -->
+  <line x1="274.0" y1="195.4" x2="274.0" y2="358.0" stroke="#475569" stroke-width="2"/>
+  <line x1="646.0" y1="98.3" x2="646.0" y2="358.0" stroke="#475569" stroke-width="2"/>
+
+  <!-- Curve Extension (subtle dashed) & Active Curve (vibrant crimson-magenta) -->
+  <path d="M190.0,241.9 L195.0,238.7 L200.0,235.6 L205.0,232.5 L210.0,229.5 L215.0,226.6 L220.0,223.7 L225.0,220.8 L230.0,218.0 L235.0,215.2 L240.0,212.5 L245.0,209.9 L250.0,207.3 L255.0,204.7 L260.0,202.2 L265.0,199.7 L270.0,197.3 L275.0,194.9 L280.0,192.6 L285.0,190.2 L290.0,188.0 L295.0,185.8 L300.0,183.6 L305.0,181.5 L310.0,179.4 L315.0,177.3 L320.0,175.3 L325.0,173.3 L330.0,171.3 L335.0,169.4 L340.0,167.5 L345.0,165.7 L350.0,163.8 L355.0,162.1 L360.0,160.3 L365.0,158.6 L370.0,156.9 L375.0,155.2 L380.0,153.6 L385.0,152.0 L390.0,150.4 L395.0,148.9 L400.0,147.3 L405.0,145.9 L410.0,144.4 L415.0,143.0 L420.0,141.5 L425.0,140.2 L430.0,138.8 L435.0,137.4 L440.0,136.1 L445.0,134.8 L450.0,133.6 L455.0,132.3 L460.0,131.1 L465.0,129.9 L470.0,128.7 L475.0,127.6 L480.0,126.4 L485.0,125.3 L490.0,124.2 L495.0,123.1 L500.0,122.1 L505.0,121.0 L510.0,120.0 L515.0,119.0 L520.0,118.0 L525.0,117.1 L530.0,116.1 L535.0,115.2 L540.0,114.3 L545.0,113.4 L550.0,112.5 L555.0,111.6 L560.0,110.8 L565.0,109.9 L570.0,109.1 L575.0,108.3 L580.0,107.5 L585.0,106.7 L590.0,106.0 L595.0,105.2 L600.0,104.5 L605.0,103.8 L610.0,103.0 L615.0,102.3 L620.0,101.7 L625.0,101.0 L630.0,100.3 L635.0,99.7 L640.0,99.0 L645.0,98.4 L650.0,97.8 L655.0,97.2 L660.0,96.6 L665.0,96.0 L670.0,95.4 L675.0,94.9 L680.0,94.3 L685.0,93.8 L690.0,93.2 L695.0,92.7 L700.0,92.2 L705.0,91.7 L710.0,91.2" fill="none" stroke="#fda4af" stroke-width="2" stroke-dasharray="6,5"/>
+  <path d="M274.0,195.4 L278.0,193.5 L282.0,191.6 L286.0,189.8 L290.0,188.0 L294.0,186.2 L298.0,184.5 L302.0,182.7 L306.0,181.0 L310.0,179.4 L314.0,177.7 L318.0,176.1 L322.0,174.5 L326.0,172.9 L330.0,171.3 L334.0,169.8 L338.0,168.3 L342.0,166.8 L346.0,165.3 L350.0,163.8 L354.0,162.4 L358.0,161.0 L362.0,159.6 L366.0,158.2 L370.0,156.9 L374.0,155.5 L378.0,154.2 L382.0,152.9 L386.0,151.7 L390.0,150.4 L394.0,149.2 L398.0,147.9 L402.0,146.7 L406.0,145.6 L410.0,144.4 L414.0,143.2 L418.0,142.1 L422.0,141.0 L426.0,139.9 L430.0,138.8 L434.0,137.7 L438.0,136.7 L442.0,135.6 L446.0,134.6 L450.0,133.6 L454.0,132.6 L458.0,131.6 L462.0,130.6 L466.0,129.7 L470.0,128.7 L474.0,127.8 L478.0,126.9 L482.0,126.0 L486.0,125.1 L490.0,124.2 L494.0,123.4 L498.0,122.5 L502.0,121.7 L506.0,120.8 L510.0,120.0 L514.0,119.2 L518.0,118.4 L522.0,117.6 L526.0,116.9 L530.0,116.1 L534.0,115.4 L538.0,114.6 L542.0,113.9 L546.0,113.2 L550.0,112.5 L554.0,111.8 L558.0,111.1 L562.0,110.4 L566.0,109.8 L570.0,109.1 L574.0,108.5 L578.0,107.8 L582.0,107.2 L586.0,106.6 L590.0,106.0 L594.0,105.4 L598.0,104.8 L602.0,104.2 L606.0,103.6 L610.0,103.0 L614.0,102.5 L618.0,101.9 L622.0,101.4 L626.0,100.9 L630.0,100.3 L634.0,99.8 L638.0,99.3 L642.0,98.8 L646.0,98.3" fill="none" stroke="#e11d48" stroke-width="3.8" stroke-linecap="round"/>
+  <!-- Endpoint dots -->
+  <circle cx="274.0" cy="195.4" r="4.8" fill="#e11d48" stroke="#ffffff" stroke-width="1.6"/>
+  <circle cx="646.0" cy="98.3" r="4.8" fill="#e11d48" stroke="#ffffff" stroke-width="1.6"/>
+
+  <!-- Curve label (generous right margin) -->
+  <text x="646" y="84.3" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="16" font-weight="700" fill="#be123c">F<tspan dy="3" font-size="72%">t</tspan><tspan dy="-3" font-style="normal">(</tspan>s<tspan font-style="normal">) = </tspan>F <tspan font-style="normal">cos </tspan>α</text>
+
+  <!-- Axes with crisp arrowheads -->
+  <line x1="140.0" y1="358.0" x2="764" y2="358.0" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-ink)"/>
+  <line x1="140.0" y1="358.0" x2="140.0" y2="46" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-ink)"/>
+
+  <!-- Axis Labels & Ticks (generous left margin inside card) -->
+  <text x="124.0" y="380.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" font-weight="700" fill="#1e293b">O</text>
+  <text x="124.0" y="62" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" font-weight="700" fill="#1e293b">F<tspan dy="4" font-size="70%">t</tspan></text>
+  <text x="124.0" y="84" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#64748b">(tangential force)</text>
+  <text x="760" y="386.0" text-anchor="end" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="22" font-weight="700" fill="#1e293b">s</text>
+  <text x="760" y="403.0" text-anchor="end" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="600" fill="#64748b">(arc-length position)</text>
+
+  <!-- Ticks for s1 and s2 -->
+  <line x1="274.0" y1="354.0" x2="274.0" y2="363.0" stroke="#1e293b" stroke-width="2"/>
+  <text x="274.0" y="385.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" font-weight="700" fill="#1e293b">s<tspan dy="4" font-size="72%" font-style="normal">1</tspan></text>
+  <line x1="646.0" y1="354.0" x2="646.0" y2="363.0" stroke="#1e293b" stroke-width="2"/>
+  <text x="646.0" y="385.0" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-style="italic" font-size="20" font-weight="700" fill="#1e293b">s<tspan dy="4" font-size="72%" font-style="normal">2</tspan></text>
+
+  <!-- Clean Integral Label Badge inside shaded area (right half, clear of ds strip!) -->
+  <rect x="448" y="214" width="182" height="80" rx="11" fill="#ffffff" fill-opacity="0.92" stroke="#fda4af" stroke-width="1.5"/>
+  <text x="539" y="252" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#1e293b">
+    <tspan font-style="italic" fill="#be123c">U</tspan><tspan dy="4" font-size="68%" fill="#be123c">1→2</tspan><tspan dy="-4"> = </tspan><tspan font-size="26" fill="#be123c">∫</tspan><tspan dy="-11" dx="-1" font-size="62%" font-style="italic">s</tspan><tspan dy="2" font-size="48%">2</tspan><tspan dy="20" dx="-11" font-size="62%" font-style="italic">s</tspan><tspan dy="2" font-size="48%">1</tspan><tspan dy="-13" dx="4" font-style="italic">F</tspan><tspan dy="4" font-size="68%" font-style="italic">t</tspan><tspan dy="-4"> </tspan><tspan font-style="italic">ds</tspan>
+  </text>
+  <text x="539" y="280" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#64748b">Shaded Area = Finite Work</text>
+</svg>

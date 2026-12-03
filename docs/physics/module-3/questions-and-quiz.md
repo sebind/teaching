@@ -21,7 +21,7 @@ This chapter consolidates your mastery of **Module 3: Kinetics of Particles — 
 ::: details Click to view Step-by-Step Solution
 #### 1. Linear Momentum Formulation
 Newton's Second Law states that the resultant of all external forces acting on a body is equal to the time rate of change of its linear momentum:
-$$\sum \mathbf{F} = \frac{d\mathbf{p}}{dt} = \frac{d}{dt}(m\mathbf{v})$$
+$$\sum \mathbf{F} = \frac{d\mathbf{L}}{dt} = \frac{d}{dt}(m\mathbf{v})$$
 If the mass $m$ is constant with respect to time:
 $$\sum \mathbf{F} = m \frac{d\mathbf{v}}{dt} = m \mathbf{a}$$
 
@@ -57,7 +57,7 @@ Applying the normal equation of motion:
 $$\sum F_n = N + mg = m a_n = m \frac{v^2}{R}$$
 $$N = m\left(\frac{v^2}{R} - g\right)$$
 For the car to maintain track contact, the normal reaction must remain non-negative ($N \ge 0$). At the verge of losing contact, $N = 0$:
-$$0 = m\left(\frac{v_{crit}^2}{R} - g\right) \implies \frac{v_{crit}^2}{R} = g \implies v_{crit} = \sqrt{g R}$$
+$$0 = m\left(\frac{v_{\text{crit}}^2}{R} - g\right) \implies \frac{v_{\text{crit}}^2}{R} = g \implies v_{\text{crit}} = \sqrt{g R}$$
 If $v < \sqrt{g R}$, the required normal force would be tensile, causing the car to fall away from the track.
 :::
 
@@ -69,10 +69,10 @@ If $v < \sqrt{g R}$, the required normal force would be tensile, causing the car
 ::: details Click to view Step-by-Step Solution
 #### 1. Statement of D'Alembert's Principle
 D'Alembert's Principle (1743) states that the resultant of external forces acting on a body and the reversed effective force (inertia vector $-m\mathbf{a}$) form a system in **dynamic equilibrium**:
-$$\sum \mathbf{F}_{ext} + (-m\mathbf{a}) = \mathbf{0}$$
+$$\sum \mathbf{F}_{\text{ext}} + (-m\mathbf{a}) = \mathbf{0}$$
 
 #### 2. Conversion to Static Equilibrium
-By treating the inertia vector $\mathbf{F}_{in} = -m\mathbf{a}$ as an imaginary applied force acting at the center of mass in the direction opposite to acceleration, the laws of statics become directly applicable:
+By treating the inertia vector $\mathbf{F}_{\text{in}} = -m\mathbf{a}$ as an imaginary applied force acting at the center of mass in the direction opposite to acceleration, the laws of statics become directly applicable:
 $$\sum F_x = 0, \quad \sum F_y = 0, \quad \sum M_P = 0$$
 
 #### 3. Illustration: Accelerating Block
@@ -81,9 +81,9 @@ Consider a block of mass $m$ pulled by force $P$ along a horizontal floor with f
 - Kinetic acceleration: $a\to$.
 - D'Alembert inertia force: $m a \leftarrow$ (directed opposite to $a$).
 - Dynamic equilibrium equation:
-  $$\sum F_x^{dyn} = P - F_k - m a = 0 \iff P - F_k = m a$$
-Furthermore, moments can be taken about any arbitrary point $O$, including the tipping corner of the block:
-$$\sum M_O = \sum M_{O, ext} + \mathbf{r}_{G/O} \times (-m\mathbf{a}) = 0$$
+  $$\sum F_x^{\text{dyn}} = P - F_k - m a = 0 \iff P - F_k = m a$$
+Furthermore, for a particle or a rigid body in pure translation ($\boldsymbol{\alpha} = \mathbf{0}$), moments can be taken about any arbitrary point $O$, including the tipping corner of the block:
+$$\sum \mathbf{M}_O = \sum \mathbf{M}_{O,\text{ext}} + \mathbf{r}_{G/O} \times (-m\mathbf{a}) = \mathbf{0}$$
 :::
 
 ---
@@ -94,10 +94,10 @@ $$\sum M_O = \sum M_{O, ext} + \mathbf{r}_{G/O} \times (-m\mathbf{a}) = 0$$
 ::: details Click to view Step-by-Step Solution
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_friction_graph_fp.png"
-  caption="Friction force F vs. applied force P showing the static equilibrium line (F = P), limiting static friction peak (F_m = μ_s N), and drop to kinetic sliding friction (F_k = μ_k N)."
+  src="/images/physics/mod3/mod3_friction_graph_fp.svg"
+  caption="Friction force F vs. applied force P showing the 45° static equilibrium line (F = P), limiting static friction peak (Fₘ = μₛN), and drop to kinetic sliding friction (Fₖ = μₖN)."
   slide="Mod 3 · Slide 16"
-  max-width="580px"
+  maxWidth="820px"
 />
 
 #### 1. The Three Friction Regimes
@@ -118,14 +118,15 @@ Once relative motion begins, the asperities ride rapidly over one another with i
 ### Question 5: Angle of Repose & Incline Stability
 **Define the "Angle of Repose". Prove mathematically that on an inclined plane under gravity alone, the angle of repose is identically equal to the static angle of friction $\phi_s$.**
 
+::: details Click to view Step-by-Step Solution
+
 <LectureFigure
-  src="/images/physics/mod3/mod3_incline_repose.png"
-  caption="Block on an inclined plane illustrating static equilibrium (θ < φ_s), impending slip at the Angle of Repose (θ = φ_s), and accelerated sliding (θ > φ_s)."
+  src="/images/physics/mod3/mod3_incline_repose.svg"
+  caption="Block on an inclined plane illustrating static equilibrium (θ < φₛ), impending slip at the Angle of Repose (θ = φₛ), and accelerated sliding (θ > φₛ)."
   slide="Mod 3 · Slide 23"
-  max-width="700px"
+  maxWidth="820px"
 />
 
-::: details Click to view Step-by-Step Solution
 #### 1. Definition
 The **Angle of Repose** ($\theta_r$) is the maximum angle of inclination of a rough surface with respect to the horizontal at which a granular pile or a solid block can remain in static equilibrium without sliding down under its own weight.
 
@@ -149,27 +150,27 @@ The angle of repose equals the static angle of friction.
 ---
 
 ### Question 6: Slipping vs. Tipping Analysis
-**Derive the critical height $h_{crit}$ above which a rectangular crate of width $b$ and height $h$ resting on a rough horizontal surface ($\mu_s$) will tip over before it slips when pulled horizontally.**
+**Derive the critical height $h_{\text{crit}}$ above which a rectangular crate of width $b$ and height $h$ resting on a rough horizontal surface ($\mu_s$) will tip over before it slips when pulled horizontally.**
 
 ::: details Click to view Step-by-Step Solution
 #### 1. Slip Condition
 Let a horizontal force $P$ be applied at height $h_p$ above the floor to a crate of weight $W$ and width $b$.
 From vertical equilibrium, normal reaction $N = W$.
 Impending slip occurs when:
-$$P_{slip} = \mu_s N = \mu_s W$$
+$$P_{\text{slip}} = \mu_s N = \mu_s W$$
 
 #### 2. Tip Condition
 Taking moments about the center of the base, the overturning couple is $P \cdot h_p$. This couple is counterbalanced by the forward shift $x$ of the normal reaction $N$:
-$$\sum M_{base} = 0 \implies P \cdot h_p - N \cdot x = 0 \implies x = \frac{P \cdot h_p}{W}$$
-The normal reaction cannot physically act beyond the forward corner ($x_{max} = b/2$). Impending tip occurs when $x = b/2$:
-$$P_{tip} \cdot h_p = W \left(\frac{b}{2}\right) \implies P_{tip} = W \frac{b}{2 h_p}$$
+$$\sum M_{\text{base}} = 0 \implies P \cdot h_p - N \cdot x = 0 \implies x = \frac{P \cdot h_p}{W}$$
+The normal reaction cannot physically act beyond the forward corner ($x_{\text{max}} = b/2$). Impending tip occurs when $x = b/2$:
+$$P_{\text{tip}} \cdot h_p = W \left(\frac{b}{2}\right) \implies P_{\text{tip}} = W \frac{b}{2 h_p}$$
 
 #### 3. Critical Height Derivation
-Tipping occurs before slipping if $P_{tip} < P_{slip}$:
+Tipping occurs before slipping if $P_{\text{tip}} < P_{\text{slip}}$:
 $$W \frac{b}{2 h_p} < \mu_s W \implies \frac{b}{2 h_p} < \mu_s \implies h_p > \frac{b}{2\mu_s}$$
 Thus, the critical application height is:
-$$h_{crit} = \frac{b}{2\mu_s}$$
-If the force is applied below $h_{crit}$, the crate slips. If applied above $h_{crit}$, it tips over.
+$$h_{\text{crit}} = \frac{b}{2\mu_s}$$
+If the force is applied below $h_{\text{crit}}$, the crate slips. If applied above $h_{\text{crit}}$, it tips over.
 :::
 
 ---
@@ -180,14 +181,14 @@ If the force is applied below $h_{crit}$, the crate slips. If applied above $h_{
 ::: details Click to view Step-by-Step Solution
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_wedge_concepts.png"
-  caption="Free-Body Diagrams of the load block and driving wedge showing normal reactions and friction forces (F = μ_s N) opposing impending motion."
+  src="/images/physics/mod3/mod3_wedge_concepts.svg"
+  caption="Single-wedge assembly and separate Free-Body Diagrams of load block A and driving wedge B showing normal reactions and friction forces (F = μₛN) opposing impending motion."
   slide="Mod 3 · Slide 24"
-  max-width="720px"
+  maxWidth="840px"
 />
 
 #### 1. Mechanical Principle
-A wedge is an inclined plane machine with a small taper angle $\theta$. When driven horizontally by an effort $P$, it converts horizontal displacement into small vertical displacement of a heavy load $W$. Because the mechanical advantage is approximately $\text{MA} \approx \frac{1}{\tan(\theta + \phi_s)}$, a small force $P$ can lift a disproportionately large weight $W$.
+A wedge is an inclined plane machine with a small taper angle $\theta$. When driven horizontally by an effort $P$, it converts horizontal displacement into small vertical displacement of a heavy load $W$. Neglecting vertical guide-wall and floor friction gives the upper-bound mechanical advantage approximation $\text{MA} \approx \frac{1}{\tan(\theta + \phi_s)}$; even with full three-interface friction accounted for, a small taper angle $\theta$ allows a modest driving force $P$ to raise a substantially larger vertical load $W$.
 
 #### 2. Friction at Interfaces
 During lifting, the relative motion at each interface dictates the direction of friction:
@@ -208,10 +209,10 @@ $$P = R_2 \sin(\theta + \phi_s) + \mu_s N_3$$
 ::: details Click to view Step-by-Step Solution
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_screw_unwrapped.png"
-  caption="Unwrapped square-thread inclined-plane analysis: (a) impending upward motion, (b) self-locking downward motion (φ_s > θ), and (c) unwinding downward motion (φ_s < θ)."
+  src="/images/physics/mod3/mod3_screw_unwrapped.svg"
+  caption="Unwrapped square-thread inclined-plane analysis: (a) impending upward motion, (b) self-locking downward motion (φₛ > θ), and (c) overhauling downward motion (φₛ < θ)."
   slide="Mod 3 · Slide 27"
-  max-width="720px"
+  maxWidth="840px"
 />
 
 #### 1. Unwrapped Thread Mechanics
@@ -221,13 +222,13 @@ When lowering the load:
 - The downward weight tends to push the nut down the thread ramp.
 - The friction force acts up the ramp opposing downward motion.
 - The effective horizontal effort to lower the load is:
-  $$P_{lower} = W \tan(\phi_s - \theta)$$
+  $$P_{\text{lower}} = W \tan(\phi_s - \theta)$$
 - The lowering torque is:
-  $$M_{lower} = W r_m \tan(\phi_s - \theta)$$
+  $$M_{\text{lower}} = W r_m \tan(\phi_s - \theta)$$
 
 #### 2. Self-Locking Condition
-- If $\phi_s > \theta$: $M_{lower} > 0$. The screw will not rotate under the load alone; an active positive reverse torque is required to lower the load. The screw is **self-locking**.
-- If $\phi_s < \theta$: $M_{lower} < 0$. The load spontaneously spins the screw downward (overhauling).
+- If $\phi_s > \theta$: $M_{\text{lower}} > 0$. The screw will not rotate under the load alone; an active positive reverse torque is required to lower the load. The screw is **self-locking**.
+- If $\phi_s < \theta$: $M_{\text{lower}} < 0$. The load spontaneously spins the screw downward (overhauling).
 
 #### 3. Maximum Efficiency of Self-Locking Screws
 The mechanical efficiency of a power screw when raising a load is:
@@ -247,10 +248,10 @@ Any self-locking power screw has an efficiency strictly less than $50\%$.
 ::: details Click to view Step-by-Step Solution
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_belt_capstan_element.png"
-  caption="Belt wrap over arc β and differential element PP' Free-Body Diagram used to derive T_2 = T_1 e^(μ_s β)."
+  src="/images/physics/mod3/mod3_belt_capstan_element.svg"
+  caption="Belt wrap over contact arc β and differential element PP′ Free-Body Diagram used to derive T₂ = T₁ e^(μₛβ)."
   slide="Mod 3 · Slide 28"
-  max-width="640px"
+  maxWidth="840px"
 />
 
 #### 1. Assumptions
@@ -284,21 +285,22 @@ Consider a differential belt element subtending angle $d\theta$:
 ### Question 10: Circle of Friction in Journal Bearings
 **Define the "Circle of Friction" in journal bearings and prove that its radius $r_f$ depends only on the shaft radius and the coefficient of friction, being completely independent of the applied load.**
 
+::: details Click to view Step-by-Step Solution
+
 <LectureFigure
-  src="/images/physics/mod3/mod3_journal_bearing.png"
-  src2="/images/physics/mod3/mod3_pulley_axle_problem.png"
-  caption="(Left) Journal bearing reaction R tangent to the Circle of Friction (r_f = r sin φ_k ≈ r μ_k); (Right) Application to a 4-in. pulley on a 2-in. fixed shaft supporting a 500-lb load during raising and holding."
-  slide="Mod 3 · Slides 31 & 37"
+  src="/images/physics/mod3/mod3_journal_bearing.svg"
+  caption="Journal bearing reaction R tangent to the Circle of Friction (radius r sin φₖ ≈ r μₖ) at contact point B, and equivalent force–couple system at shaft center O."
+  slide="Mod 3 · Slide 31"
+  maxWidth="840px"
 />
 
-::: details Click to view Step-by-Step Solution
 #### 1. Definition
 The **Circle of Friction** is an imaginary circle of radius $r_f$ centered at the axis of a rotating shaft inside a journal bearing, such that the line of action of the total bearing reaction $\mathbf{R}$ is always tangent to this circle during impending slip or steady rotation.
 
 #### 2. Mathematical Proof
-Consider a shaft of radius $r$ carrying transverse load $W$. As the shaft rotates, it climbs the bearing surface until the contact point is at angle $\phi$ to the normal:
-- Normal force $\mathbf{N}$ points radially toward center $O$.
-- Friction force $\mathbf{F} = \mu \mathbf{N}$ is perpendicular to $\mathbf{N}$.
+Consider a shaft of radius $r$ carrying transverse load $W$. As the shaft rotates, it climbs the bearing surface until the contact radius $OB$ is at angle $\phi$ to the vertical:
+- Normal force $\mathbf{N}$ points radially inward toward center $O$.
+- Tangential friction force $\mathbf{F}$ of scalar magnitude $F = \mu N$ acts perpendicular to $\mathbf{N}$.
 - Resultant force $\mathbf{R} = \mathbf{N} + \mathbf{F}$ is inclined at friction angle $\phi$ to normal radius $OB$, where $\tan\phi = \mu$.
 
 Drop a perpendicular from shaft center $O$ to the line of action of resultant $\mathbf{R}$. Let this perpendicular distance be $r_f$:
@@ -343,10 +345,10 @@ The effective friction radius is $\bar{r} = \frac{2}{3}R$.
 **A $10^\circ$ wedge is driven under a machine block of mass $m = 250\text{ kg}$ resting against a vertical wall. If $\mu_s = 0.25$ between all contact surfaces, determine the horizontal force $P$ required to drive the wedge.**
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_wedge_1500n.png"
-  caption="Reference lecture configuration for a 10° wedge driven horizontally by force P to raise a vertical block against wall and ground friction (Slide 25 benchmark shows the 1500 N, μ_s = 0.3 case)."
+  src="/images/physics/mod3/mod3_wedge_1500n.svg"
+  caption="General 10° single-wedge configuration and resultant-force Free-Body Diagrams for raising a heavy vertical load block W against wall, wedge, and floor friction μₛ."
   slide="Mod 3 · Slide 25"
-  max-width="540px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -376,9 +378,9 @@ $$0.9133 - 0.25(0.4074) = 0.9133 - 0.1018 = 0.8115$$
 $$R_2 = \frac{2452.5}{0.8115} = 3022.2\text{ N}$$
 
 #### Step 3: Equilibrium of the Wedge
-On the wedge, reaction $-\mathbf{R}_2$ pushes downward and leftward:
-$$R_{2x} = 3022.2 \sin(24.04^\circ) = 1231.3\text{ N}$$
-$$R_{2y} = 3022.2 \cos(24.04^\circ) = 2760.2\text{ N}$$
+On the wedge, reaction $-\mathbf{R}_2$ pushes downward and rightward (opposing the leftward driving force $P$):
+$$R_{2x} = 3022.2 \sin(24.04^\circ) = 1231.3\text{ N} \rightarrow$$
+$$R_{2y} = 3022.2 \cos(24.04^\circ) = 2760.2\text{ N} \downarrow$$
 
 Vertical equilibrium of wedge:
 $$N_3 = R_{2y} = 2760.2\text{ N}$$
@@ -475,15 +477,15 @@ const questions = [
     explanation: "From the right triangle of the shaft center and contact normal, rf = r·sin φs ≈ r·μs, which is completely independent of the load."
   },
   {
-    question: "What are the SI units of the coefficient of rolling resistance b?",
+    question: "What is the base SI unit of the coefficient of rolling resistance b?",
     options: [
       "Dimensionless",
       "Newtons (N)",
-      "Meters or millimeters (length)",
+      "Meters (m) — length",
       "Joule-seconds (J·s)"
     ],
     answer: 2,
-    explanation: "Unlike the dimensionless Coulomb coefficient μ, rolling resistance b represents the forward shift of the normal pressure center and has dimensions of length (m or mm)."
+    explanation: "Unlike the dimensionless Coulomb coefficient μ, rolling resistance b represents the forward shift of the normal pressure center and has dimensions of length — its base SI unit is meters (m), though practical values are often quoted in millimeters (mm)."
   }
 ];
 </script>

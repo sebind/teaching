@@ -4,12 +4,14 @@ import { h } from 'vue';
 import CourseSwitcher from './CourseSwitcher.vue';
 import QuizModule from './components/QuizModule.vue';
 import LectureFigure from './components/LectureFigure.vue';
+import ReadingProgress from './components/ReadingProgress.vue';
 import './custom.css';
 
 export default {
   extends: DefaultTheme,
   Layout() {
     return h(DefaultTheme.Layout, null, {
+      'layout-top': () => h(ReadingProgress),
       'sidebar-nav-before': () => h(CourseSwitcher)
     });
   },

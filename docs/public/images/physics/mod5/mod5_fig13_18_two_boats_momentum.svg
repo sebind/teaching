@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 360" width="1040" height="360" role="img" aria-label="Fig. 13.18: Conservation of linear momentum for two boats A and B pulled together by an internal rope">
+  <defs>
+    <marker id="arr-red" markerWidth="14" markerHeight="11" refX="6.5" refY="5.5" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,0.8 L13.5,5.5 L0,10.2 L3.2,5.5 Z" fill="#dc2626"/>
+    </marker>
+    <linearGradient id="grad-water" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#bae6fd" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#e0f2fe" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="grad-hull" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="55%" stop-color="#f59e0b"/>
+      <stop offset="100%" stop-color="#b45309"/>
+    </linearGradient>
+    <clipPath id="clip-left">
+      <rect x="28" y="28" width="460" height="304" rx="14"/>
+    </clipPath>
+    <clipPath id="clip-right">
+      <rect x="552" y="28" width="460" height="304" rx="14"/>
+    </clipPath>
+  </defs>
+  <rect width="1040" height="360" fill="#ffffff"/>
+  <rect x="28" y="28" width="460" height="304" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <g clip-path="url(#clip-left)">
+    <rect x="28" y="248.0" width="460" height="84.0" fill="url(#grad-water)"/>
+    <line x1="58.0" y1="266.0" x2="123.0" y2="266.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="293.0" y1="290.0" x2="373.0" y2="290.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="400.0" y1="270.0" x2="464.0" y2="270.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="88.0" y1="298.0" x2="163.0" y2="298.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="28.0,248.0 38.0,249.5 48.0,249.7 58.0,248.5 68.0,246.9 78.0,246.2 88.0,247.0 98.0,248.6 108.0,249.7 118.0,249.4 128.0,247.9 138.0,246.5 148.0,246.3 158.0,247.6 168.0,249.2 178.0,249.8 188.0,248.9 198.0,247.2 208.0,246.2 218.0,246.7 228.0,248.3 238.0,249.6 248.0,249.6 258.0,248.3 268.0,246.7 278.0,246.2 288.0,247.2 298.0,248.9 308.0,249.8 318.0,249.2 328.0,247.6 338.0,246.3 348.0,246.5 358.0,247.9 368.0,249.4 378.0,249.7 388.0,248.6 398.0,247.0 408.0,246.2 418.0,246.9 428.0,248.5 438.0,249.7 448.0,249.5 458.0,248.0 468.0,246.5 478.0,246.3 488.0,247.5" fill="none" stroke="#38bdf8" stroke-width="2.0"/>
+  </g>
+  <text x="258.0" y="56" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.06em" fill="#475569">(a) INITIALLY AT REST (t₁)</text>
+  <line x1="230.6" y1="74" x2="230.6" y2="300.0" stroke="#d97706" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <line x1="180.0" y1="217.0" x2="324.0" y2="229.0" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 152.0 229.0 L 170.0 224.0 L 176.0 233.0" fill="none" stroke="#1e3a5f" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="152.0" y1="229.0" x2="157.0" y2="203.0" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 157.0 206.0 L 170.5 217.0 L 180.0 217.0" fill="none" stroke="#115e59" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="160.0" cy="191.0" r="7.5" fill="#334155"/>
+  <path d="M 76.0 227.0 Q 136.0 233.0 196.0 228.0 L 180.0 255.0 L 92.0 255.0 Z" fill="url(#grad-hull)" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="98.0" y1="237.0" x2="174.0" y2="237.0" stroke="#92400e" stroke-width="1" opacity="0.35"/>
+  <text x="136.0" y="276.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0c4a6e" paint-order="stroke" stroke="#e0f2fe" stroke-width="3.5" stroke-linejoin="round">Boat A</text>
+  <path d="M 322.0 228.0 Q 382.0 233.0 442.0 227.0 L 426.0 255.0 L 338.0 255.0 Z" fill="url(#grad-hull)" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="344.0" y1="237.0" x2="420.0" y2="237.0" stroke="#92400e" stroke-width="1" opacity="0.35"/>
+  <text x="382.0" y="276.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0c4a6e" paint-order="stroke" stroke="#e0f2fe" stroke-width="3.5" stroke-linejoin="round">Boat B</text>
+  <circle cx="230.6" cy="246.0" r="6.5" fill="#ffffff" stroke="#d97706" stroke-width="2.0"/>
+  <path d="M 230.6 246.0 L 230.6 239.5 A 6.5 6.5 0 0 1 237.1 246.0 Z" fill="#d97706"/>
+  <path d="M 230.6 246.0 L 230.6 252.5 A 6.5 6.5 0 0 1 224.1 246.0 Z" fill="#d97706"/>
+  <text x="230.62" y="292.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#92400e" paint-order="stroke" stroke="#e0f2fe" stroke-width="3.0" stroke-linejoin="round"><tspan font-style="italic">G</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-style="normal" font-weight="600" fill="#92400e"> (fixed CM)</tspan></text>
+  <text x="136.00" y="134.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5"> = 0</tspan></text>
+  <text x="382.00" y="134.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan><tspan dy="-4.5"> = 0</tspan></text>
+  <text x="258.0" y="318" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600" fill="#475569">Both boats at rest; rope tension is internal to (A + B)</text>
+  <rect x="552" y="28" width="460" height="304" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
+  <g clip-path="url(#clip-right)">
+    <rect x="552" y="248.0" width="460" height="84.0" fill="url(#grad-water)"/>
+    <line x1="582.0" y1="266.0" x2="647.0" y2="266.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="817.0" y1="290.0" x2="897.0" y2="290.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="924.0" y1="270.0" x2="988.0" y2="270.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <line x1="612.0" y1="298.0" x2="687.0" y2="298.0" stroke="#7dd3fc" stroke-width="1.6" stroke-linecap="round"/>
+    <polyline points="552.0,248.0 562.0,249.5 572.0,249.7 582.0,248.5 592.0,246.9 602.0,246.2 612.0,247.0 622.0,248.6 632.0,249.7 642.0,249.4 652.0,247.9 662.0,246.5 672.0,246.3 682.0,247.6 692.0,249.2 702.0,249.8 712.0,248.9 722.0,247.2 732.0,246.2 742.0,246.7 752.0,248.3 762.0,249.6 772.0,249.6 782.0,248.3 792.0,246.7 802.0,246.2 812.0,247.2 822.0,248.9 832.0,249.8 842.0,249.2 852.0,247.6 862.0,246.3 872.0,246.5 882.0,247.9 892.0,249.4 902.0,249.7 912.0,248.6 922.0,247.0 932.0,246.2 942.0,246.9 952.0,248.5 962.0,249.7 972.0,249.5 982.0,248.0 992.0,246.5 1002.0,246.3 1012.0,247.5" fill="none" stroke="#38bdf8" stroke-width="2.0"/>
+  </g>
+  <text x="782.0" y="56" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="700" letter-spacing="0.06em" fill="#475569">(b) PULLING TOGETHER (t₂)</text>
+  <line x1="754.6" y1="74" x2="754.6" y2="300.0" stroke="#d97706" stroke-width="1.6" stroke-dasharray="6,4"/>
+  <line x1="724.0" y1="217.0" x2="806.4" y2="229.0" stroke="#1e293b" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M 702.0 229.0 L 720.0 224.0 L 726.0 233.0" fill="none" stroke="#1e3a5f" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <line x1="702.0" y1="229.0" x2="694.0" y2="204.0" stroke="#0f766e" stroke-width="10" stroke-linecap="round"/>
+  <path d="M 694.0 207.0 L 711.0 218.0 L 724.0 217.0" fill="none" stroke="#115e59" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="692.0" cy="192.0" r="7.5" fill="#334155"/>
+  <path d="M 626.0 227.0 Q 686.0 233.0 746.0 228.0 L 730.0 255.0 L 642.0 255.0 Z" fill="url(#grad-hull)" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="648.0" y1="237.0" x2="724.0" y2="237.0" stroke="#92400e" stroke-width="1" opacity="0.35"/>
+  <text x="686.0" y="276.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0c4a6e" paint-order="stroke" stroke="#e0f2fe" stroke-width="3.5" stroke-linejoin="round">Boat A</text>
+  <path d="M 804.4 228.0 Q 864.4 233.0 924.4 227.0 L 908.4 255.0 L 820.4 255.0 Z" fill="url(#grad-hull)" stroke="#92400e" stroke-width="1.8" stroke-linejoin="round"/>
+  <line x1="826.4" y1="237.0" x2="902.4" y2="237.0" stroke="#92400e" stroke-width="1" opacity="0.35"/>
+  <text x="864.4" y="276.0" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#0c4a6e" paint-order="stroke" stroke="#e0f2fe" stroke-width="3.5" stroke-linejoin="round">Boat B</text>
+  <circle cx="754.6" cy="246.0" r="6.5" fill="#ffffff" stroke="#d97706" stroke-width="2.0"/>
+  <path d="M 754.6 246.0 L 754.6 239.5 A 6.5 6.5 0 0 1 761.1 246.0 Z" fill="#d97706"/>
+  <path d="M 754.6 246.0 L 754.6 252.5 A 6.5 6.5 0 0 1 748.1 246.0 Z" fill="#d97706"/>
+  <text x="754.62" y="292.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="15" fill="#92400e" paint-order="stroke" stroke="#e0f2fe" stroke-width="3.0" stroke-linejoin="round"><tspan font-style="italic">G</tspan><tspan font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-style="normal" font-weight="600" fill="#92400e"> (fixed CM)</tspan></text>
+  <line x1="644.00" y1="136.00" x2="721.00" y2="136.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <line x1="906.40" y1="136.00" x2="829.40" y2="136.00" stroke="#dc2626" stroke-width="4.2" stroke-linecap="butt" marker-end="url(#arr-red)"/>
+  <text x="686.00" y="114.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">A</tspan></text>
+  <text x="864.40" y="114.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="19.5" fill="#dc2626" paint-order="stroke" stroke="#f8fafc" stroke-width="4.0" stroke-linejoin="round"><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">B</tspan></text>
+  <text x="782.00" y="318.00" text-anchor="middle" font-family="'Times New Roman', Georgia, serif" font-size="15.5" fill="#dc2626" paint-order="stroke" stroke="#e0f2fe" stroke-width="2.5" stroke-linejoin="round"><tspan font-weight="700" fill="#1e293b">0</tspan><tspan fill="#1e293b"> = </tspan><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">A</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">A</tspan><tspan dy="-4.5" fill="#1e293b"> + </tspan><tspan font-style="italic">m</tspan><tspan font-style="italic" dy="4.5" font-size="72%">B</tspan><tspan dy="-4.5" dx="1.5" font-weight="700" font-style="normal">v</tspan><tspan font-weight="700" font-style="normal" dy="-2" font-size="95%">′</tspan><tspan font-style="italic" dy="6.5" dx="-3.5" font-size="72%">B</tspan></text>
+  <g stroke="#0284c7" stroke-width="4.5" stroke-linecap="round">
+    <line x1="504.00" y1="173.00" x2="536.00" y2="173.00"/>
+    <line x1="504.00" y1="187.00" x2="536.00" y2="187.00"/>
+  </g>
+</svg>

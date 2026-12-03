@@ -37,15 +37,15 @@ Consider how modern mechanical systems balance both friction regimes simultaneou
 Even surfaces polished to a mirror finish exhibit microscopic irregularities known as **asperities** (peaks and valleys of height $0.1\text{ to }10\,\mu\text{m}$), so that true solid-to-solid contact occurs only across discrete micro-junctions ($A_{\text{real}} \ll A_{\text{apparent}}$).
 
 When two surfaces rest against each other:
-1. They touch **only at the tips of these asperities**. The true area of contact $A_{real}$ is often less than $0.01\%$ of the apparent geometric surface area $A_{apparent}$!
+1. They touch **only at the tips of these asperities**. The true area of contact $A_{\text{real}}$ is often less than $0.01\%$ of the apparent geometric surface area $A_{\text{apparent}}$!
 2. Extremely high localized normal stresses deform these peaks plastically, forming microscopic "cold-welds" or adhesive junctions.
 3. To initiate motion, an applied lateral shear force must physically shear these cold welds and force asperities to ride up over each other.
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_coulomb_three_states.png"
-  caption="Rectilinear Dry Friction — The Coulomb Model across three physical states: State 1 Static (Self-Adjusting, F_s ≤ μ_s N), State 2 Impending Slip (Limiting, F_s = μ_s N), and State 3 Kinetic (Sliding, F_k ≈ μ_k N), plus the Slipping vs. Tipping criterion."
+  src="/images/physics/mod3/mod3_coulomb_three_states.svg"
+  caption="Rectilinear Dry Friction — The Coulomb Model across three physical states: State 1 Static (Self-Adjusting, Fₛ ≤ μₛN), State 2 Impending Slip (Limiting, Fₛ = μₛN), and State 3 Kinetic (Sliding, Fₖ ≈ μₖN), plus the Slipping vs. Tipping criterion."
   slide="Mod 3 · Slide 18"
-  max-width="760px"
+  maxWidth="860px"
 />
 
 ---
@@ -55,10 +55,10 @@ When two surfaces rest against each other:
 Consider a block of weight $W$ resting on a horizontal floor, subjected to a gradually increasing horizontal pulling force $P$:
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_friction_graph_fp.png"
-  caption="Friction force F plotted against applied horizontal force P: linear 45° static equilibrium (F = P), peak limiting static friction (F_m = μ_s N) at impending motion, and abrupt drop to kinetic sliding friction (F_k = μ_k N)."
+  src="/images/physics/mod3/mod3_friction_graph_fp.svg"
+  caption="Friction force F plotted against applied horizontal force P: linear 45° static equilibrium (F = P), peak limiting static friction (Fₘ = μₛN) at impending motion, and abrupt drop to kinetic sliding friction (Fₖ = μₖN)."
   slide="Mod 3 · Slide 16"
-  max-width="640px"
+  maxWidth="840px"
 />
 
 The friction force $F$ exhibits three distinct physical regimes:
@@ -104,18 +104,18 @@ The friction force $F$ exhibits three distinct physical regimes:
 ### 2.3 The Four Horizontal Surface Cases
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_four_friction_regimes.png"
-  caption="Four situations for a rigid body on a horizontal surface: (a) No friction (P_x = 0), (b) No motion (F < F_m, static equilibrium), (c) Motion impending (F_m = μ_s N), and (d) Sliding motion (F_k = μ_k N with P_x > F_k)."
+  src="/images/physics/mod3/mod3_four_friction_regimes.svg"
+  caption="Four situations for a rigid body on a horizontal surface: (a) No friction (Pₓ = 0, N = P + W), (b) No motion (F = Pₓ < Fₘ, static equilibrium), (c) Motion impending (Fₘ = μₛN), and (d) Sliding motion (Fₖ = μₖN with Pₓ > Fₖ)."
   slide="Mod 3 · Slide 20"
-  max-width="780px"
+  maxWidth="840px"
 />
 
-| Case | Applied Force ($P$) | Friction Force ($F$) | Dynamic State |
+| Case | Horizontal Force Component ($P_x$) | Friction Force ($F$) | Dynamic State |
 | :--- | :--- | :--- | :--- |
-| **1. No Pull** | $P = 0$ | $F = 0$ | Static Equilibrium *(At Rest)* |
-| **2. Below Limit** | $0 < P < \mu_s N$ | $F = P$ | Static Equilibrium *(Self-Adjusting)* |
-| **3. At Limit** | $P = \mu_s N$ | $F = F_m = \mu_s N$ | Impending Slip *(Verge of Motion)* |
-| **4. Exceeding Limit** | $P > \mu_s N$ | $F = F_k = \mu_k N$ | Kinetic Sliding *(Accelerated Motion $a > 0$)* |
+| **1. No Lateral Push** | $P_x = 0$ *(vertical load $P$ allowed; $N = P + W$)* | $F = 0$ | Static Equilibrium *(No Friction Mobilized)* |
+| **2. Below Limit** | $0 < P_x < \mu_s N$ | $F = P_x$ | Static Equilibrium *(Self-Adjusting)* |
+| **3. At Limit** | $P_x = \mu_s N$ | $F = F_m = \mu_s N$ | Impending Slip *(Verge of Motion)* |
+| **4. Exceeding Limit** | $P_x > \mu_s N$ | $F = F_k = \mu_k N$ | Kinetic Sliding *(Accelerated Motion $a > 0$)* |
 
 ---
 
@@ -134,25 +134,25 @@ Consider a rectangular crate of weight $W$, width $b$, and height $h$. A horizon
    $$\sum F_y = 0 \implies N = W$$
 2. **Horizontal Force Equilibrium:**
    $$\sum F_x = 0 \implies F = P$$
-3. **Moment Equilibrium about Center of Base:**
-   The pulling force creates an overturning couple $P \cdot h_p$ tending to rotate the block clockwise about corner $B$.
-   To maintain rotational equilibrium, the distributed normal pressure shifts forward toward corner $B$ such that the resultant normal force $N$ acts at a distance $x$ from the centerline:
-   $$\sum M_G = 0 \implies P \cdot (h_p - h/2) - F \cdot (h/2) + N \cdot x = 0$$
-   Equivalently, taking moments about the base centerline:
-   $$\sum M_{base} = 0 \implies P \cdot h_p - N \cdot x = 0 \implies x = \frac{P \cdot h_p}{W}$$
+3. **Moment Equilibrium about Centroid $G$ and Base Centerline:**
+   The pushing force creates an overturning couple $P \cdot h_p$ tending to rotate the block clockwise about corner $B$.
+   To maintain rotational equilibrium, the distributed normal pressure shifts forward toward corner $B$ such that the resultant normal force $N$ acts at a distance $x$ from the centerline. Taking moments about centroid $G$ (clockwise positive):
+   $$\sum M_G = 0 \implies P \cdot \left(h_p - \frac{h}{2}\right) + F \cdot \left(\frac{h}{2}\right) - N \cdot x = 0$$
+   Substituting $F = P$ and $N = W$ cancels the $\pm P(h/2)$ terms identically, matching moments taken directly about the base centerline:
+   $$\sum M_{\text{base}} = 0 \implies P \cdot h_p - N \cdot x = 0 \implies x = \frac{P \cdot h_p}{W}$$
 
 ### The Two Failure Modes:
 - **Impending Slip:** Occurs when friction reaches its maximum static limit:
-  $$P_{slip} = \mu_s W$$
-- **Impending Tip:** The resultant normal force cannot physically move beyond the corner edge ($x_{max} = b/2$). Impending tipping occurs when $N$ reaches corner $B$ ($x = b/2$):
-  $$P_{tip} = W \frac{b}{2 h_p}$$
+  $$P_{\text{slip}} = \mu_s W$$
+- **Impending Tip:** The resultant normal force cannot physically move beyond the corner edge ($x_{\text{max}} = b/2$). Impending tipping occurs when $N$ reaches corner $B$ ($x = b/2$):
+  $$P_{\text{tip}} = W \frac{b}{2 h_p}$$
 
 ::: warning The Engineering Rule of First Failure
 Whichever threshold force is **smaller** occurs first:
-- If $P_{slip} < P_{tip} \iff \mu_s < \frac{b}{2 h_p}$, the body **slips** before it can tip.
-- If $P_{tip} < P_{slip} \iff \frac{b}{2 h_p} < \mu_s$, the body **tips over** before it can slip.
+- If $P_{\text{slip}} < P_{\text{tip}} \iff \mu_s < \frac{b}{2 h_p}$, the body **slips** before it can tip.
+- If $P_{\text{tip}} < P_{\text{slip}} \iff \frac{b}{2 h_p} < \mu_s$, the body **tips over** before it can slip.
 - The **critical application height** where slipping and tipping occur simultaneously is:
-  $$h_{crit} = \frac{b}{2 \mu_s}$$
+  $$h_{\text{crit}} = \frac{b}{2 \mu_s}$$
 :::
 
 ---
@@ -166,10 +166,10 @@ The normal force $\mathbf{N}$ and the friction force $\mathbf{F}$ are perpendicu
 $$\mathbf{R} = \mathbf{N} + \mathbf{F}$$
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_angles_of_friction.png"
-  caption="Angles of static and kinetic friction (φ_s and φ_k) formed between the resultant surface reaction R and normal force N across (a) no friction, (b) no motion, (c) impending motion (tan φ_s = μ_s), and (d) sliding motion (tan φ_k = μ_k)."
+  src="/images/physics/mod3/mod3_angles_of_friction.svg"
+  caption="Angles of static and kinetic friction (φₛ and φₖ) formed between the resultant surface reaction R and normal force N across (a) no friction, (b) no motion, (c) impending motion (tan φₛ = μₛ), and (d) sliding motion (tan φₖ = μₖ)."
   slide="Mod 3 · Slide 21"
-  max-width="760px"
+  maxWidth="840px"
 />
 
 At impending slip, the angle $\phi_s$ between resultant $\mathbf{R}$ and the normal $\mathbf{N}$ is the **static angle of friction**:
@@ -189,24 +189,24 @@ The **Cone of Friction** is generated by rotating the resultant vector $\mathbf{
 Consider a block of weight $W$ placed on an incline whose tilt angle $\theta$ is gradually increased from zero:
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_incline_repose.png"
-  caption="Block of weight W on an inclined plane across increasing tilt angles: (a) flat surface, (b) static rest (θ < φ_s), (c) impending downward slip at the Angle of Repose (θ = φ_s), and (d) accelerated sliding (θ > φ_s)."
+  src="/images/physics/mod3/mod3_incline_repose.svg"
+  caption="Block of weight W on an inclined plane across increasing tilt angles: (a) flat surface (θ = 0°), (b) static rest (θ < φₛ), (c) impending downward slip at the Angle of Repose (θ = φₛ), and (d) accelerated sliding (θ > φₛ)."
   slide="Mod 3 · Slide 23"
-  max-width="740px"
+  maxWidth="840px"
 />
 
 Resolving forces parallel and perpendicular to the inclined plane:
 1. Normal direction: $\sum F_n = N - W\cos\theta = 0 \implies N = W\cos\theta$.
 2. Tangential direction: $\sum F_t = W\sin\theta - F_s = 0 \implies F_s = W\sin\theta$.
 
-At the critical angle $\theta = \theta_{repose}$ where the block is on the verge of sliding down:
+At the critical angle $\theta = \theta_{\text{repose}}$ where the block is on the verge of sliding down:
 $$F_s = F_m = \mu_s N$$
-$$W\sin\theta_{repose} = \mu_s (W\cos\theta_{repose})$$
-$$\frac{\sin\theta_{repose}}{\cos\theta_{repose}} = \tan\theta_{repose} = \mu_s$$
+$$W\sin\theta_{\text{repose}} = \mu_s (W\cos\theta_{\text{repose}})$$
+$$\frac{\sin\theta_{\text{repose}}}{\cos\theta_{\text{repose}}} = \tan\theta_{\text{repose}} = \mu_s$$
 
 Since $\mu_s = \tan\phi_s$, we arrive at the fundamental identity:
 
-$$\theta_{repose} = \phi_s$$
+$$\theta_{\text{repose}} = \phi_s$$
 
 ::: info Key Theorem: Angle of Repose
 The maximum angle of an inclined plane at which a body can remain at rest without sliding under gravity alone is called the **Angle of Repose**, and it is mathematically identical to the static angle of friction $\phi_s = \tan^{-1}\mu_s$.
@@ -222,10 +222,10 @@ The maximum angle of an inclined plane at which a body can remain at rest withou
 A **wedge** is a simple machine consisting of a small triangular prism used to lift heavy loads, adjust machinery levels, or split materials with a comparatively small applied driving force $P$.
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_wedge_concepts.png"
-  caption="Wedge friction mechanics: isolating the heavy block (load A) and the driving wedge (C) as separate free-body diagrams with normal and limiting friction forces (F = μ_s N) opposing impending relative slip at every interface."
+  src="/images/physics/mod3/mod3_wedge_concepts.svg"
+  caption="Single-wedge friction mechanics: isolating the load block (A) against the vertical guide wall and the driving wedge (B) as separate free-body diagrams with normal and limiting friction forces (F = μₛN) opposing impending relative slip at every interface."
   slide="Mod 3 · Slide 24"
-  max-width="760px"
+  maxWidth="860px"
 />
 
 ### Engineering Analysis Strategy:
@@ -246,10 +246,10 @@ A **wedge** is a simple machine consisting of a small triangular prism used to l
 A $10^\circ$ wedge is driven horizontally to raise a vertical load of $W = 1500\text{ N}$. The coefficient of static friction is $\mu_s = 0.30$ at **all contact surfaces** (between vertical guide and load, load and wedge, and wedge and ground). Neglecting the weight of the wedge, determine the minimum horizontal force $P$ required to drive the wedge.
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_wedge_1500n.png"
-  caption="Official Problem 01: Horizontal force P driving a 10° wedge to raise a 1500 N vertical load with μ_s = 0.3 at all contact surfaces."
+  src="/images/physics/mod3/mod3_wedge_1500n.svg"
+  caption="Official Problem 01 configuration and resultant-force FBDs: horizontal force P driving a 10° wedge leftward to raise a vertical load W (1500 N) against static friction μₛ = 0.30 at all three contact surfaces."
   slide="Mod 3 · Slide 25"
-  max-width="580px"
+  maxWidth="820px"
 />
 
 ::: details Click to view Complete Step-by-Step Solution
@@ -308,8 +308,8 @@ $$\sum F_y = N_3 - R_{2y} = 0 \implies N_3 = R_{2y} = 1766.5\text{ N}$$
 Calculate ground friction:
 $$F_3 = \mu_s N_3 = 0.30 \times 1766.5 = 529.95\text{ N}$$
 
-Setting up horizontal equilibrium for Wedge $B$ (taking leftward positive along $P$):
-$$\sum F_x = R_{2x} + F_3 - P = 0$$
+Setting up horizontal equilibrium for Wedge $B$ (taking leftward positive along drive force $P$):
+$$\sum F_x = P - R_{2x} - F_3 = 0$$
 $$P = R_{2x} + F_3 = 888.4 + 529.95 = 1418.35\text{ N} \approx 1418\text{ N}$$
 
 #### Conclusion:
@@ -323,10 +323,17 @@ A driving force of $P = 1418\text{ N}$ is required to raise the $1500\text{ N}$ 
 Power screws (such as car jacks, C-clamps, and machine tool lead screws) convert rotary torque into high linear axial force.
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_screw_jack.png"
-  src2="/images/physics/mod3/mod3_screw_unwrapped.png"
-  caption="(Left) Square-threaded screw jack geometry showing pitch p, lead L, and mean radius r; (Right) Unwrapped thread inclined-plane analysis for (a) impending upward motion (θ + φ_s), (b) self-locking downward motion (φ_s > θ), and (c) unwinding downward motion (φ_s < θ)."
-  slide="Mod 3 · Slides 26–27"
+  src="/images/physics/mod3/mod3_screw_jack.svg"
+  caption="Cutaway schematic of a square-threaded power screw jack showing axial load W, handle radius a, applied effort P (M = P·a), mean thread radius r (rₘ), and thread pitch p / lead L."
+  slide="Mod 3 · Slide 26"
+  maxWidth="580px"
+/>
+
+<LectureFigure
+  src="/images/physics/mod3/mod3_screw_unwrapped.svg"
+  caption="Unwrapped square-thread inclined-plane model (base 2πr, rise L, lead angle θ, effective circumferential force Q = Pₑff = M/r): (a) impending upward motion (θ + φₛ), (b) self-locking lowering (φₛ > θ), and (c) overhauling / holding (φₛ < θ)."
+  slide="Mod 3 · Slide 27"
+  maxWidth="860px"
 />
 
 ### 6.1 Geometry of the Thread
@@ -334,7 +341,7 @@ Power screws (such as car jacks, C-clamps, and machine tool lead screws) convert
 - **Lead ($L$):** Axial distance the nut advances in one complete revolution ($360^\circ$).
   - For single-threaded screws: $L = p$.
   - For double-threaded screws: $L = 2p$.
-- **Mean Radius ($r_m$):** Average of the root radius and crest radius: $r_m = \frac{r_{root} + r_{crest}}{2}$.
+- **Mean Radius ($r = r_m$):** Average of the root radius and crest radius: $r_m = \frac{r_{\text{root}} + r_{\text{crest}}}{2}$ (written $r$ in the schematic above).
 - **Lead Angle ($\theta$):** Unwrapping one full turn of the mean circumference $2\pi r_m$ reveals an inclined ramp of base $2\pi r_m$ and height $L$:
   $$\tan\theta = \frac{L}{2\pi r_m}$$
 
@@ -342,22 +349,22 @@ Power screws (such as car jacks, C-clamps, and machine tool lead screws) convert
 
 ### 6.2 Raising vs. Lowering a Load
 
-Let a vertical load $W$ be supported by the screw. We model the nut as a small block resting on the unwrapped thread incline:
+Let a vertical load $W$ be supported by the screw, and let $Q = P_{\text{eff}} = M / r_m$ denote the equivalent horizontal force acting at the mean thread radius $r_m$. We model the nut as a small block resting on the unwrapped thread incline:
 
 #### 1. Raising the Load:
-To drive the thread upward, the horizontal effort $P_{eff}$ must overcome both gravity and friction:
-$$P_{eff} = W \tan(\theta + \phi_s)$$
+To drive the thread upward, the effective horizontal effort $Q = P_{\text{eff}}$ must overcome both gravity and friction:
+$$Q = P_{\text{eff}} = W \tan(\theta + \phi_s)$$
 The required driving torque $M$ applied to the screw is:
 
-$$M_{raise} = P_{eff} r_m = W r_m \tan(\theta + \phi_s)$$
+$$M_{\text{raise}} = P_{\text{eff}} r_m = W r_m \tan(\theta + \phi_s)$$
 
 #### 2. Lowering the Load — The Self-Locking Condition:
 - **Case A: Self-Locking ($\phi_s > \theta$):**
   The friction angle exceeds the lead angle. The screw **will not turn under the load alone**. To lower the load, a reverse driving torque must be applied:
-  $$M_{lower} = W r_m \tan(\phi_s - \theta)$$
+  $$M_{\text{lower}} = W r_m \tan(\phi_s - \theta)$$
 - **Case B: Non-Self-Locking / Overhauling ($\phi_s < \theta$):**
   The thread angle is steeper than the friction angle. The load $W$ spontaneously unwinds the screw! A positive holding torque is required to prevent free-wheeling:
-  $$M_{hold} = W r_m \tan(\theta - \phi_s)$$
+  $$M_{\text{hold}} = W r_m \tan(\theta - \phi_s)$$
 
 ::: tip Mechanical Efficiency of a Screw Jack
 The ideal work to raise load $W$ by lead $L$ without friction is $W L$. The actual work required per turn is $2\pi M = 2\pi W r_m \tan(\theta + \phi_s)$.
@@ -372,10 +379,17 @@ For a self-locking screw ($\phi_s > \theta$), the maximum possible efficiency is
 When a flexible belt, band, or rope passes around a curved drum, pulley, or marine bollard, the tension grows exponentially around the arc of contact.
 
 <LectureFigure
-  src="/images/physics/mod3/mod3_belt_drive_example.png"
-  src2="/images/physics/mod3/mod3_belt_capstan_element.png"
-  caption="(Left) Belt/rope wrap over contact arc β with slack-side tension T_1 and tight-side tension T_2; (Right) Free-Body Diagram of differential belt element PP' subtending Δθ for deriving T_2 = T_1 e^(μ_s β)."
+  src="/images/physics/mod3/mod3_belt_drive_example.svg"
+  caption="Capstan / bollard wrap over exact contact angle β showing slack-side tension T₁, tight-side tension T₂, exponentially growing inward normal pressure arrows, and the Euler–Eytelwein law T₂ / T₁ = e^(μₛβ)."
   slide="Mod 3 · Slide 28"
+  maxWidth="720px"
+/>
+
+<LectureFigure
+  src="/images/physics/mod3/mod3_belt_capstan_element.svg"
+  caption="Differential belt element analysis: (a) belt wrapped over contact arc β from P₁ to P₂ with impending rightward slip; (b) Free-Body Diagram of differential element PP′ subtending Δθ used to derive T₂ = T₁ e^(μₛβ)."
+  slide="Mod 3 · Slide 28"
+  maxWidth="860px"
 />
 
 ### 7.1 Rigorous Calculus Derivation
@@ -446,17 +460,15 @@ A ship hawser is wrapped $2$ full turns around a dock bollard. A sailor exerts a
 #### Part 2: Maximum Load for $3$ Full Turns
 - For $3$ full turns:
   $$\beta_2 = 3 \times (2\pi) = 6\pi\text{ rad} \approx 18.8496\text{ rad}$$
-- Using the determined friction coefficient $\mu_s = 0.3113$:
-  $$\mu_s \beta_2 = 0.3113 \times 18.8496 = 5.8679$$
-- Exponent:
-  $$e^{\mu_s \beta_2} = e^{5.8679} \approx 353.51$$
-  *(If using the rounded $\mu_s = 0.311$: $\mu_s \beta_2 = 0.311 \times 6\pi = 5.8622 \implies e^{5.8622} = 351.5$)*
-- Calculating $T_2$:
-  $$T_2 = T_1 e^{\mu_s \beta_2} = 150 \times 351.5 = 52,725\text{ N} \approx 52.7\text{ kN}$$
-  *(Or with full precision $353.51$: $T_2 = 150 \times 353.51 = 53.0\text{ kN}$)*
+- Using the exact exponent (noting $\beta_2 = \frac{3}{2}\beta_1$, so $e^{\mu_s \beta_2} = (e^{\mu_s \beta_1})^{3/2} = 50^{3/2}$):
+  $$\mu_s \beta_2 = \frac{3}{2}\ln(50) = 5.8680$$
+  $$e^{\mu_s \beta_2} = 50^{3/2} = 353.55$$
+- Calculating the exact maximum restraining load $T_2$:
+  $$T_2 = T_1 e^{\mu_s \beta_2} = 150 \times 353.55 = 53,033\text{ N} \approx 53.0\text{ kN}$$
+  *(Note: Using the prematurely rounded $\mu_s \approx 0.311$ gives $e^{0.311 \times 6\pi} = 351.5 \implies T_2 \approx 52.7\text{ kN}$; keeping full intermediate precision avoids this $0.6\%$ rounding drift.)*
 
 #### Physical Takeaway:
-By simply adding **one additional turn** (from 2 to 3 turns), the holding capacity jumped from $7.5\text{ kN}$ to an astonishing $52.7\text{ kN}$—a $7$-fold amplification from a modest $50\%$ increase in wrap angle! This illustrates the exponential leverage of Euler's Capstan law.
+By simply adding **one additional turn** (from 2 to 3 turns), the holding capacity jumped from $7.5\text{ kN}$ to **$53.0\text{ kN}$**—more than a $7$-fold amplification from a modest $50\%$ increase in wrap angle! This illustrates the exponential leverage of Euler's Capstan law.
 :::
 
 ---
@@ -474,7 +486,7 @@ Explore the interplay of angle of repose, slipping vs. tipping, and the exponent
 Before advancing to Section 3.3 on Bearings and Rolling Resistance, confirm your understanding:
 - [x] State the three regimes of Coulomb friction (static self-adjusting, impending slip, kinetic sliding).
 - [x] Conduct a complete Slipping vs. Tipping analysis and compute the tipping arm $x = \frac{P h_p}{W}$.
-- [x] Prove that the angle of repose $\theta_{repose}$ equals the static angle of friction $\phi_s = \tan^{-1}\mu_s$.
+- [x] Prove that the angle of repose $\theta_{\text{repose}}$ equals the static angle of friction $\phi_s = \tan^{-1}\mu_s$.
 - [x] Construct separate Free-Body Diagrams for load and wedge, and solve multi-interface friction problems.
 - [x] State the self-locking condition for square-threaded power screws ($\phi_s > \theta$) and compute mechanical efficiency.
 - [x] Derive the Capstan flat belt formula $T_2 = T_1 e^{\mu_s \beta}$ using differential integration.

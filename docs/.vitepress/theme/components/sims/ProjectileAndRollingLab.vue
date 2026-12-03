@@ -20,7 +20,7 @@
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
-          :src="withBase(activeTab === 'projectile' ? '/images/physics/mod2/mod2_cliff_projectile_150m.png' : '/images/physics/mod3/mod3_rolling_resistance.png')"
+          :src="withBase(activeTab === 'projectile' ? '/images/physics/mod2/mod2_cliff_projectile_150m.svg' : '/images/physics/mod3/mod3_rolling_resistance.svg')"
           :alt="activeTab === 'projectile' ? 'Slide 23 150m Cliff Projectile Figure' : 'Slide 35 Rolling Wheel Figure'"
         />
       </div>

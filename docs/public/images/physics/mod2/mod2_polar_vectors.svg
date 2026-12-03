@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 500" width="720" height="500" role="img" aria-label="Polar coordinate system with origin O, angle theta, position vector r = r e_r, and orthogonal unit vectors e_r and e_theta">
+<defs>
+<marker id="arr-ink" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1e293b"/></marker><marker id="arr-ink-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1e293b"/></marker><marker id="arr-slate" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#475569"/></marker><marker id="arr-slate-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#475569"/></marker><marker id="arr-red" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#dc2626"/></marker><marker id="arr-red-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#dc2626"/></marker><marker id="arr-blue" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#1a73e8"/></marker><marker id="arr-blue-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#1a73e8"/></marker><marker id="arr-sky" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0284c7"/></marker><marker id="arr-sky-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0284c7"/></marker><marker id="arr-green" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#0f9d58"/></marker><marker id="arr-green-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#0f9d58"/></marker><marker id="arr-amber" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#d97706"/></marker><marker id="arr-amber-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#d97706"/></marker><marker id="arr-violet" markerWidth="10" markerHeight="8" refX="8.5" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.8 L9.5,4 L0,7.2 L2.2,4 Z" fill="#7c3aed"/></marker><marker id="arr-violet-sm" markerWidth="8" markerHeight="6.5" refX="6.8" refY="3.25" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0.6 L7.6,3.25 L0,5.9 L1.8,3.25 Z" fill="#7c3aed"/></marker>
+
+    <pattern id="hatch" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#94a3b8" stroke-width="1.3"/>
+    </pattern>
+    <pattern id="hatch-dark" width="9" height="9" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <line x1="0" y1="0" x2="0" y2="9" stroke="#64748b" stroke-width="1.4"/>
+    </pattern>
+    <radialGradient id="sphere-blue" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#0369a1"/>
+    </radialGradient>
+    <radialGradient id="sphere-green" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#d1fae5"/>
+      <stop offset="45%" stop-color="#34d399"/>
+      <stop offset="100%" stop-color="#047857"/>
+    </radialGradient>
+    <radialGradient id="sphere-red" cx="35%" cy="32%" r="65%">
+      <stop offset="0%" stop-color="#fee2e2"/>
+      <stop offset="45%" stop-color="#f87171"/>
+      <stop offset="100%" stop-color="#b91c1c"/>
+    </radialGradient>
+    <linearGradient id="steel-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#f1f5f9"/>
+      <stop offset="55%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#94a3b8"/>
+    </linearGradient>
+    <linearGradient id="ground-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#d6cfc7"/>
+      <stop offset="100%" stop-color="#f5f3ef"/>
+    </linearGradient>
+    <linearGradient id="cliff-grad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#d6c7b2"/>
+      <stop offset="60%" stop-color="#bba890"/>
+      <stop offset="100%" stop-color="#e7dfd5"/>
+    </linearGradient>
+    <linearGradient id="water-grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bae6fd"/>
+      <stop offset="100%" stop-color="#e0f2fe"/>
+    </linearGradient>
+    <linearGradient id="block-green" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#bbf7d0"/>
+      <stop offset="100%" stop-color="#4ade80"/>
+    </linearGradient>
+    <linearGradient id="crate-wood" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fef3c7"/>
+      <stop offset="100%" stop-color="#fcd34d"/>
+    </linearGradient>
+    <radialGradient id="pulley-grad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="60%" stop-color="#cbd5e1"/>
+      <stop offset="100%" stop-color="#64748b"/>
+    </radialGradient>
+    
+
+</defs>
+<rect width="720" height="500" fill="#ffffff"/>
+<rect x="20" y="18" width="680" height="464" rx="14" fill="#ffffff" stroke="#e2e8f0" stroke-width="1.3"/>
+<text x="46.0" y="52.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="17.5" font-weight="700" fill="#1e293b" text-anchor="start">Polar Coordinate Frame (r, θ) &amp; Rotating Unit Vectors</text>
+<line x1="112.0" y1="405.0" x2="646" y2="405.0" stroke="#1e293b" stroke-width="2.2" marker-end="url(#arr-ink)"/>
+<text x="640.0" y="393.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="400" fill="#475569" text-anchor="end">Fixed reference line (θ = 0)</text>
+<path d="M 372.3,372.2 Q 438.3,234.2 364.3,97.2" fill="none" stroke="#475569" stroke-width="2.2"/>
+<text x="362.3" y="366.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" font-weight="600" fill="#475569" text-anchor="end">Path</text>
+<line x1="416.3" y1="222.2" x2="553.4" y2="139.8" stroke="#94a3b8" stroke-width="1.3" stroke-dasharray="5,4"/>
+<path d="M 217.0,405.0 A 105.0,105.0 0 0,0 202.0,350.9" fill="none" stroke="#d97706" stroke-width="2.2" marker-end="url(#arr-amber-sm)"/>
+<text x="236.0" y="381.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#d97706" text-anchor="start" font-style="italic">θ</text>
+<line x1="112.0" y1="405.0" x2="408.6" y2="226.8" stroke="#1a73e8" stroke-width="4" marker-end="url(#arr-blue)"/>
+<text x="252.1" y="295.6" font-family="Georgia, 'Times New Roman', serif" font-size="18.5" font-weight="700" fill="#1a73e8" text-anchor="middle" paint-order="stroke" stroke="#ffffff" stroke-width="4" stroke-linejoin="round">r = <tspan font-style="italic" font-weight="400">r</tspan> e<tspan dy="4" font-size="72%" font-style="italic">r</tspan></text>
+<line x1="416.3" y1="222.2" x2="529.4" y2="154.2" stroke="#dc2626" stroke-width="3.8" marker-end="url(#arr-red)"/>
+<line x1="416.3" y1="222.2" x2="348.3" y2="109.0" stroke="#dc2626" stroke-width="3.8" marker-end="url(#arr-red)"/>
+<polyline points="430.9,213.4 422.1,198.8 407.5,207.6" fill="none" stroke="#dc2626" stroke-width="1.6"/>
+<text x="541.4" y="160.2" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#dc2626" text-anchor="start">e<tspan dy="4" font-size="72%" font-style="italic">r</tspan></text>
+<text x="541.4" y="178.2" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="start">(radial outward)</text>
+<text x="336.3" y="113.0" font-family="Georgia, 'Times New Roman', serif" font-size="19" font-weight="700" fill="#dc2626" text-anchor="end">e<tspan dy="4" font-size="72%" font-style="italic">θ</tspan></text>
+<text x="336.3" y="131.0" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="400" fill="#475569" text-anchor="end">(increasing θ)</text>
+<circle cx="416.3" cy="222.2" r="8.5" fill="url(#sphere-green)" stroke="#0f9d58" stroke-width="1.5"/>
+<text x="436.3" y="246.2" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="start" font-style="italic">P</text>
+<circle cx="112.0" cy="405.0" r="5.5" fill="#ffffff" stroke="#1e293b" stroke-width="2.2"/>
+<text x="100.0" y="429.0" font-family="Georgia, 'Times New Roman', serif" font-size="18" font-weight="700" fill="#1e293b" text-anchor="end" font-style="italic">O</text>
+<rect x="436" y="426" width="242" height="32" rx="8" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.2"/>
+<text x="557.0" y="447.0" font-family="Georgia, 'Times New Roman', serif" font-size="13.5" font-weight="700" fill="#1e293b" text-anchor="middle">|e<tspan dy="3" font-size="72%" font-style="italic">r</tspan><tspan dy="-3">| = |e</tspan><tspan dy="3" font-size="72%" font-style="italic">θ</tspan><tspan dy="-3">| = 1   ·   e</tspan><tspan dy="3" font-size="72%" font-style="italic">r</tspan><tspan dy="-3"> ⊥ e</tspan><tspan dy="3" font-size="72%" font-style="italic">θ</tspan></text>
+</svg>
