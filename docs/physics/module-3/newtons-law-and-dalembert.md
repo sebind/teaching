@@ -43,7 +43,6 @@ Where:
 <LectureFigure
   src="/images/physics/mod3/mod3_statics_vs_kinetics.svg"
   caption="Statics (ΣF = 0 equilibrium at rest or constant velocity) vs. Kinetics (ΣF = ma unbalanced forces driving accelerated motion, with kinetic friction Fₖ opposing the direction of motion)."
-  slide="Mod 3 · Slide 3"
   maxWidth="840px"
 />
 
@@ -91,7 +90,6 @@ $$\mathbf{H}_O = \mathbf{r} \times m\mathbf{v}$$
 <LectureFigure
   src="/images/physics/mod3/mod3_angular_momentum.svg"
   caption="Angular momentum about origin O: (a) 3D vector cross-product definition H = r × mv perpendicular to the r–mv plane; (b) plane polar resolution showing H = m r vθ = m r² θ̇."
-  slide="Mod 3 · Slide 8"
   maxWidth="840px"
 />
 
@@ -135,7 +133,6 @@ $$\mathbf{F} = F(r)\,\mathbf{e}_r$$
 <LectureFigure
   src="/images/physics/mod3/mod3_central_force.svg"
   caption="Particle moving along a curved orbit under a central force F directed strictly toward fixed force center O, yielding zero moment about O and conserved angular momentum."
-  slide="Mod 3 · Slide 9"
   maxWidth="580px"
 />
 
@@ -167,7 +164,6 @@ The most common error in student dynamics is treating acceleration as an externa
 <LectureFigure
   src="/images/physics/mod3/mod3_fbd_kinetic_diagram.svg"
   caption="Dynamic equivalence between the Free-Body Diagram (all external forces ΣF) and the Kinetic Diagram (resultant inertial/effective vector ma) for an 80 kg block."
-  slide="Mod 3 · Slide 10"
   maxWidth="840px"
 />
 
@@ -226,7 +222,6 @@ $$\rho = \frac{\left[1 + (dy/dx)^2\right]^{3/2}}{\left|\frac{d^2y}{dx^2}\right|}
 <LectureFigure
   src="/images/physics/mod3/mod3_path_coordinates_car.svg"
   caption="Navigating curved trajectories using Normal–Tangential path coordinates: tangential acceleration (aₜ = dv/dt) changes speed, while normal acceleration (aₙ = v²/ρ) points toward the center of curvature C."
-  slide="Mod 3 · Slide 12"
   maxWidth="860px"
 />
 
@@ -334,7 +329,7 @@ Consider block $A$ (mass $m_A$, position coordinate $x_A$ along its support surf
 ## 7. Comprehensive Step-by-Step Worked Problems
 
 ### Worked Problem 3.1: Pushed Block on Horizontal Surface with Friction
-*(From PSG IAS Lecture Slide 13 & Beer & Johnston)*
+*(Adapted from Beer & Johnston)*
 
 A block of mass $m = 200\text{ kg}$ rests on a rough horizontal surface. A pushing force $\mathbf{P}$ is applied at an angle of $30^\circ$ below the horizontal. The coefficient of kinetic friction between the block and the ground is $\mu_k = 0.25$. Determine the magnitude of force $\mathbf{P}$ required to impart an acceleration of $a = 3.0\text{ m/s}^2$ to the right. Take $g = 9.81\text{ m/s}^2$.
 
@@ -343,7 +338,6 @@ A block of mass $m = 200\text{ kg}$ rests on a rough horizontal surface. A pushi
 <LectureFigure
   src="/images/physics/mod3/mod3_block_200kg_pull.svg"
   caption="SI-unit setup and Free-Body Diagram = Kinetic Diagram for a 200 kg block pushed at 30° below the horizontal on a rough floor (μₖ = 0.25, a = 3.0 m/s²)."
-  slide="Mod 3 · Slide 13"
   maxWidth="840px"
 />
 

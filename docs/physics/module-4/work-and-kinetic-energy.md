@@ -23,7 +23,6 @@ Consider a particle of mass $m$ moving along an arbitrary curved space trajector
   src="/images/physics/mod4/mod4_work_curved_path.svg"
   src2="/images/physics/mod4/mod4_work_area_incline.svg"
   caption="(Left) Infinitesimal work dU = F · dr = F ds cos α along a curved space trajectory; (Right) Total finite work U₁→₂ = ∫ Fₜ ds interpreted geometrically as the shaded area under the tangential force–position (Fₜ–s) curve."
-  slide="Mod 4 · Slides 3–4"
 />
 
 The **differential work** $dU$ performed by the force $\mathbf{F}$ during displacement $d\mathbf{r}$ is defined as the scalar dot product:
@@ -177,7 +176,7 @@ $$\underbrace{\frac{1}{2}m v_1^2}_{\text{Initial Kinetic Energy } (T_1)} + \unde
 ## 4. Full Step-by-Step Worked Problems
 
 ### Worked Problem 4.1: Automobile Braking on an Incline
-*(From PSG IAS Lecture Slide 7 & Official Important Questions Q9)*
+*(Important Questions Q9)*
 
 An automobile of weight $W = 4000\text{ N}$ is driven down a $5^\circ$ inclined road at an initial speed of $v_1 = 90\text{ km/h}$. The driver applies the brakes, generating a constant total braking friction force of $F_{\text{brake}} = 1500\text{ N}$ opposing motion.
 Using the Principle of Work and Energy, determine the stopping distance $x$ required for the automobile to come to a complete halt ($v_2 = 0$).
@@ -185,7 +184,6 @@ Using the Principle of Work and Energy, determine the stopping distance $x$ requ
 <LectureFigure
   src="/images/physics/mod4/mod4_auto_braking_incline.svg"
   caption="4000 N automobile traveling down a 5° incline at v₁ = 90 km/h (25 m/s) brought to rest (v₂ = 0) over stopping distance x = 110.7 m by a 1500 N braking force."
-  slide="Mod 4 · Slide 7"
   maxWidth="780px"
 />
 
@@ -235,7 +233,7 @@ The vehicle requires a stopping distance of **$110.7\text{ m}$** (at $g = 9.81\t
 ---
 
 ### Worked Problem 4.2: Coupled Multi-Particle System with Friction
-*(From PSG IAS Lecture Slide 8 & Official Important Questions Q10)*
+*(Important Questions Q10)*
 
 Two blocks $A$ ($m_A = 200\text{ kg}$) and $B$ ($m_B = 300\text{ kg}$) are connected by an inextensible cord passing over a frictionless, massless pulley. Block $A$ rests on a rough horizontal surface with coefficient of kinetic friction $\mu_k = 0.25$, while block $B$ hangs suspended vertically.
 The system is released from rest ($v_1 = 0$).
@@ -244,7 +242,6 @@ Using the Principle of Work and Energy, calculate the velocity $v$ of the blocks
 <LectureFigure
   src="/images/physics/mod4/mod4_two_blocks_cable.svg"
   caption="Two cable-connected blocks (200 kg block A with μₖ = 0.25 and 300 kg hanging block B) moving 2 m from rest to v = 4.43 m/s, along with their individual Free-Body Diagrams showing cord tension T (Fc) and kinetic friction Fₖ (Fa)."
-  slide="Mod 4 · Slide 8"
   maxWidth="820px"
 />
 

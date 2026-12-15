@@ -7,16 +7,16 @@
           <span class="sim-badge-secondary">STATICS OF PARTICLES</span>
         </div>
         <button class="ref-toggle-btn" @click="showSlideRef = !showSlideRef">
-          📐 {{ showSlideRef ? 'Hide' : 'Show' }} PDF Slide Figure
+          📐 {{ showSlideRef ? 'Hide' : 'Show' }} Reference Diagram
         </button>
       </div>
       <h3 class="sim-title">Vector Addition & Resolution Lab</h3>
       <p class="sim-desc">
-        Modeled directly on Dr. Sebin Devasia's Module 1 slide figures: explore the Parallelogram Law (Slide 17), Tugboat Resultant (Slide 7), Bolt Q1 & Q4 (Slides 20 & 23), and Rope Tension Q3 (Slide 22).
+        Explore the Parallelogram Law, Tugboat Resultant, Bolt Q1 &amp; Q4 force resolution, and Rope Tension Q3.
       </p>
     </div>
 
-    <!-- Original PDF Slide Figure Reference -->
+    <!-- Reference Figure -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img :src="withBase(activeSlideImg.src)" :alt="activeSlideImg.label" />
@@ -318,7 +318,7 @@ const angleP = ref(145)
 const forceQ = ref(0)
 const angleQ = ref(0)
 const viewMode = ref<'parallelogram' | 'triangle' | 'components'>('components')
-const currentPreset = ref<string>('Slide 20: Bolt Q1 (800 N @ 145°)')
+const currentPreset = ref<string>('Bolt Q1 (800 N @ 145°)')
 
 interface Preset {
   name: string
@@ -335,38 +335,38 @@ interface Preset {
 
 const presets: Preset[] = [
   {
-    name: 'Slide 20: Bolt Q1 (800 N @ 145°)',
+    name: 'Bolt Q1 (800 N @ 145°)',
     p: 800, angP: 145, q: 0, angQ: 0, mode: 'components', anchor: 'bolt',
     img: '/images/physics/mod1/mod1_q1_bolt_800n.svg',
-    slide: 'Original PDF · Mod 1 Part 2, Slide 20',
+    slide: 'Reference Diagram · Bolt Q1 Force Resolution',
     desc: 'A force F = 800 N acts on bolt A at 35° above the negative x-axis (θ = 145° CCW): Fx = −655.3 N, Fy = +458.9 N.'
   },
   {
-    name: 'Slide 22: Rope Q3 (300 N, 8m×6m)',
+    name: 'Rope Q3 (300 N, 8m×6m)',
     p: 300, angP: 323, q: 0, angQ: 0, mode: 'components', anchor: 'tower',
     img: '/images/physics/mod1/mod1_q3_man_rope.svg',
-    slide: 'Original PDF · Mod 1 Part 2, Slide 22',
+    slide: 'Reference Diagram · Rope Q3 Tension Resolution',
     desc: 'A man pulls with 300 N along a 10 m rope (8 m horizontal, 6 m vertical drop from A): Fx = +240 N, Fy = −180 N.'
   },
   {
-    name: 'Slide 23: Bolt Q4 (700i + 1500j)',
+    name: 'Bolt Q4 (700i + 1500j)',
     p: 700, angP: 0, q: 1500, angQ: 90, mode: 'parallelogram', anchor: 'bolt',
     img: '/images/physics/mod1/mod1_q4_bolt_vector.svg',
-    slide: 'Original PDF · Mod 1 Part 2, Slide 23',
+    slide: 'Reference Diagram · Bolt Q4 Component Force',
     desc: 'Orthogonal force components Fx = 700 lb and Fy = 1500 lb combine on bolt A to give |F| = 1655 lb at θ = 65.0°.'
   },
   {
-    name: 'Slide 7: Tugboat Barge Resultant',
+    name: 'Tugboat Barge Resultant',
     p: 600, angP: 30, q: 800, angQ: 340, mode: 'parallelogram', anchor: 'barge',
     img: '/images/physics/mod1/mod1_tugboat_case_study.svg',
-    slide: 'Original PDF · Mod 1 Part 2, Slide 7',
+    slide: 'Reference Diagram · Tugboat Barge Resultant',
     desc: 'Concurrent tugboat cable tensions acting on a hull combine into a single equivalent resultant R = ΣF.'
   },
   {
-    name: 'Slide 17: Parallelogram Law (OACB)',
+    name: 'Parallelogram Law (OACB)',
     p: 650, angP: 15, q: 500, angQ: 65, mode: 'parallelogram', anchor: 'ring',
     img: '/images/physics/mod1/mod1_parallelogram_proof.svg',
-    slide: 'Original PDF · Mod 1 Part 1, Slide 17',
+    slide: 'Reference Diagram · Parallelogram Law (OACB)',
     desc: 'Geometric Law of Cosines proof: diagonal OC gives resultant R = P + Q with |R| = √(P² + Q² + 2PQ cos θ).'
   }
 ]

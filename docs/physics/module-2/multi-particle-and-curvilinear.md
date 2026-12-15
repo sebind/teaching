@@ -65,7 +65,6 @@ Consider block $A$ connected to block $B$ by a single inextensible cable passing
 <LectureFigure
   src="/images/physics/mod2/mod2_pulley_dof.svg"
   caption="Dependent pulley-block cable constraints comparing a 1-DOF hoist (xA + 2xB = constant) with a 2-DOF three-block system (2xA + 2xB + xC = constant)."
-  slide="Mod 2 Part 2 · Slide 14"
   maxWidth="820px"
 />
 
@@ -120,7 +119,6 @@ Neglecting air drag and taking $g = 9.81\text{ m/s}^2$:
 <LectureFigure
   src="/images/physics/mod2/mod2_elevator_ball_shaft.svg"
   caption="Worked Problem: Ball thrown vertically upward at 18 m/s from y₀ = 12 m intercepting an open-platform elevator ascending steadily at 2 m/s from y₀ = 5 m."
-  slide="Mod 2 Part 2 · Slide 15"
   maxWidth="820px"
 />
 
@@ -191,7 +189,7 @@ $$
 :::
 
 ### Interactive Simulation: Elevator & Thrown Ball Intercept
-Animate the exact two-particle shaft problem from Slide 15 below—scrub through time or adjust initial elevations and speeds to observe the parabolic trajectory of the ball meeting the linear ascent of the elevator platform:
+Animate the exact two-particle shaft problem below—scrub through time or adjust initial elevations and speeds to observe the parabolic trajectory of the ball meeting the linear ascent of the elevator platform:
 
 <ElevatorBallChaseSim />
 
@@ -204,7 +202,6 @@ When a particle moves along a curved path in two or three dimensions, its positi
 <LectureFigure
   src="/images/physics/mod2/mod2_curvilinear_3d.svg"
   caption="3D Curvilinear Kinematics: position vector r(t), secant displacement Δr, average velocity Δr/Δt, and instantaneous velocity v tangent to the trajectory."
-  slide="Mod 2 Part 2 · Slide 16"
   maxWidth="840px"
 />
 
@@ -259,7 +256,6 @@ To understand the direction of $\mathbf{a}$, Sir William Rowan Hamilton introduc
 <LectureFigure
   src="/images/physics/mod2/mod2_hodograph_vectors.svg"
   caption="Velocity change Δv, the velocity-space Hodograph curve, and instantaneous acceleration a pointing tangent to the hodograph (toward the concave side of the physical path)."
-  slide="Mod 2 Part 2 · Slide 18"
   maxWidth="820px"
 />
 

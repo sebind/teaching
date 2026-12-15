@@ -7,26 +7,26 @@
           <span class="sim-badge-secondary">CURVILINEAR & ROLLING MOTION</span>
         </div>
         <button class="ref-toggle-btn" @click="showSlideRef = !showSlideRef">
-          📐 {{ showSlideRef ? 'Hide' : 'Show' }} PDF Slide Figure
+          📐 {{ showSlideRef ? 'Hide' : 'Show' }} Reference Diagram
         </button>
       </div>
       <h3 class="sim-title">Curvilinear Projectile, Hodograph & Rolling Wheel Lab</h3>
       <p class="sim-desc">
-        Modeled directly on Dr. Sebin Devasia's Module 2 & 3 figures: explore the 150 m Cliff Cannon & Hodograph (Mod 2 Part 2, Slides 18 & 23) and Rolling Wheel Kinematics & Resistance (Mod 3, Slide 35).
+        Explore the 150 m Cliff Cannon &amp; Hodograph alongside Rolling Wheel Kinematics &amp; Resistance.
       </p>
     </div>
 
-    <!-- Original PDF Slide Figure Reference -->
+    <!-- Reference Figure -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
           :src="withBase(activeTab === 'projectile' ? '/images/physics/mod2/mod2_cliff_projectile_150m.svg' : '/images/physics/mod3/mod3_rolling_resistance.svg')"
-          :alt="activeTab === 'projectile' ? 'Slide 23 150m Cliff Projectile Figure' : 'Slide 35 Rolling Wheel Figure'"
+          :alt="activeTab === 'projectile' ? '150m Cliff Projectile Figure' : 'Rolling Wheel Figure'"
         />
       </div>
       <div class="slide-ref-info">
         <span class="slide-ref-tag">
-          {{ activeTab === 'projectile' ? 'Original PDF · Mod 2 Part 2, Slide 23' : 'Original PDF · Mod 3, Slide 35' }}
+          {{ activeTab === 'projectile' ? 'Reference Diagram · 150 m Cliff Projectile' : 'Reference Diagram · Rolling Wheel Kinematics' }}
         </span>
         <p v-if="activeTab === 'projectile'">
           A projectile is fired from the edge of a <strong>150 m</strong> cliff at <strong>180 m/s</strong> and <strong>30°</strong> above horizontal: range <strong>X = 3100 m</strong> and peak elevation <strong>H<sub>max</sub> = 563 m</strong> above valley floor.

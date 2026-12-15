@@ -29,7 +29,6 @@ A force $\mathbf{F}$ acting on a particle is defined as **conservative** if it s
 <LectureFigure
   src="/images/physics/mod4/mod4_conservative_paths.svg"
   caption="Path independence of a conservative force between endpoints A₁ and A₂ across distinct trajectories, and zero total work around any closed loop (∮ F · dr = 0)."
-  slide="Mod 4 · Slide 11"
   maxWidth="800px"
 />
 
@@ -52,7 +51,6 @@ $$V_g = W y = m g y$$
 <LectureFigure
   src="/images/physics/mod4/mod4_potential_energy_gravity.svg"
   caption="Gravitational potential energy Vg = mgy measured from a horizontal ground datum and path-independent work of weight U₁→₂ = −mg(y₂ − y₁) = Vg1 − Vg2."
-  slide="Mod 4 · Slide 9"
   maxWidth="640px"
 />
 
@@ -124,7 +122,6 @@ When a particle moves under the action of conservative forces alone, the total m
 <LectureFigure
   src="/images/physics/mod4/mod4_pendulum_energy.svg"
   caption="Conservation of mechanical energy (T₁ + V₁ = T₂ + V₂) illustrated by the continuous exchange between potential and kinetic energy in a swinging pendulum."
-  slide="Mod 4 · Slide 13"
   maxWidth="680px"
 />
 
@@ -168,10 +165,10 @@ $$P_{\text{loss}} = P_{\text{in}} - P_{\text{out}} = P_{\text{in}}(1 - \eta)$$
 
 ---
 
-## 5. Full Worked Problems from Lecture Slides
+## 5. Full Worked Problems
 
 ### Worked Problem 4.3: Collar Sliding Down Vertical Rod with Attached Spring
-*(From PSG IAS Lecture Slide 14 & Official Important Questions Q11)*
+*(Important Questions Q11)*
 
 A collar of mass $m = 2\text{ kg}$ is constrained to slide along a smooth, frictionless vertical guide rod. A linear spring of stiffness $k = 3\text{ N/m}$ and undeformed free length $l_0 = 4\text{ m}$ is attached to the collar and anchored to a fixed pin $O$ located at a horizontal distance of $8\text{ m}$ from the rod.
 The collar is released from rest at **Position 1**, where it is horizontally aligned with the pin $O$.
@@ -180,7 +177,6 @@ Using the Principle of Conservation of Mechanical Energy, calculate the velocity
 <LectureFigure
   src="/images/physics/mod4/mod4_collar_spring_rod.svg"
   caption="2 kg collar sliding down a smooth vertical guide rod from Position 1 to Position 2 (6 m vertical drop) while attached to a linear spring (l₀ = 4 m, k = 3 N/m, 8 m horizontal span), reaching v₂ = 9.37 m/s."
-  slide="Mod 4 · Slide 14"
   maxWidth="640px"
 />
 
@@ -244,7 +240,7 @@ The collar reaches Position 2 with a downward speed of **$9.37\text{ m/s}$** (at
 ---
 
 ### Worked Problem 4.4: Dumbwaiter and Counterweight Hoisting System
-*(From PSG IAS Lecture Slide 17 & Official Important Questions Q12)*
+*(Important Questions Q12)*
 
 A dumbwaiter $D$ of weight $W_D = 600\text{ N}$ is hoisted by a motor $M$. A counterweight $C$ of weight $W_C = 800\text{ N}$ is suspended by a cable wrapped around a movable pulley.
 At the instant considered, the dumbwaiter travels vertically upward at an instantaneous velocity of $v_D = 8\text{ m/s}$.
@@ -255,7 +251,6 @@ Determine the power delivered by motor $M$ (in Watts and Horsepower):
 <LectureFigure
   src="/images/physics/mod4/mod4_dumbwaiter_motor.svg"
   caption="Dumbwaiter D (600 N) and Counterweight C (800 N) hoisted by electric motor M: (a) system schematic, (b) uniform-motion kinematics & FBDs, and (c–d) Free-Body and Kinetic Diagrams (FBD = KD) for accelerated motion."
-  slide="Mod 4 · Slide 17"
   maxWidth="840px"
 />
 

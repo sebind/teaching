@@ -130,7 +130,6 @@ The spacecraft preserves its linear momentum indefinitely without expending prop
 <LectureFigure
   src="/images/physics/mod1/mod1_spring_third_law.svg"
   caption="Action–reaction pairs (F and −F) act simultaneously on two distinct physical bodies, never cancelling on a single isolated Free-Body Diagram."
-  slide="Mod 1 Part 1 · Slide 10"
   maxWidth="840px"
 />
 
@@ -160,7 +159,6 @@ The student erroneously attempts to superimpose forces acting on **two distinctl
 <LectureFigure
   src="/images/physics/mod1/mod1_parallelogram_proof.svg"
   caption="Reference construction for the Parallelogram Law proof: parallelogram OACB showing P, Q, resultant R, angle θ, inclination α, and perpendicular CD dropped onto the extended line of action of P."
-  slide="Mod 1 Part 1 · Slide 17"
   maxWidth="700px"
 />
 
@@ -215,7 +213,6 @@ $$
 <LectureFigure
   src="/images/physics/mod1/mod1_fbd_xray.svg"
   caption="Isolating ring A from its physical two-cable rigging into a clean Free-Body Diagram showing active weight W and tensile cable reactions T₁ and T₂."
-  slide="Mod 1 Part 2 · Slide 14"
   maxWidth="820px"
 />
 
@@ -243,7 +240,6 @@ $$
 <LectureFigure
   src="/images/physics/mod1/mod1_3d_direction_angles.svg"
   caption="Spatial force F oriented by coordinate direction angles θₓ, θᵧ, and θz relative to the positive Cartesian axes within rectangular cuboid OABCDE."
-  slide="Mod 1 Part 2 · Slide 26"
   maxWidth="840px"
 />
 
@@ -288,7 +284,6 @@ The vector $\boldsymbol{\lambda}$ is a pure, dimensionless vector of length $|\b
   src="/images/physics/mod1/mod1_crate_fbd.svg"
   src2="/images/physics/mod1/mod1_crate_triangle.svg"
   caption="Reference two-cable three-force equilibrium geometry (Ch. 1.2 Q5): isolating central ring A into an FBD and closed force triangle solved via the Law of Sines (here W = 500 N at 30° and 45°)."
-  slide="Mod 1 Part 2 · Slide 24"
 />
 
 ::: details Click to view Step-by-Step Solution
@@ -355,7 +350,6 @@ Calculate the magnitude $R$ of the resultant force and its counter-clockwise inc
 <LectureFigure
   src="/images/physics/mod1/mod1_q1_bolt_800n.svg"
   caption="Reference lecture technique (Ch. 1.2 Q1): measuring standard CCW angle θ from +x automatically assigns exact algebraic signs to rectangular components Fₓ and Fᵧ."
-  slide="Mod 1 Part 2 · Slide 20"
   maxWidth="780px"
 />
 
@@ -472,7 +466,6 @@ $$
 <LectureFigure
   src="/images/physics/mod1/mod1_q5_cylinder_3d.svg"
   caption="Reference 3D spatial cable formulation from lecture (Ch. 1.3 Q6): expressing cable tensions via two-point unit vectors λ(AB) and λ(AC) in 3D Cartesian space."
-  slide="Mod 1 Part 2 · Slide 28"
   maxWidth="840px"
 />
 

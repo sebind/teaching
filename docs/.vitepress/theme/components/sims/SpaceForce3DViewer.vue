@@ -7,26 +7,26 @@
           <span class="sim-badge-secondary">FORCES IN SPACE</span>
         </div>
         <button class="ref-toggle-btn" @click="showSlideRef = !showSlideRef">
-          📐 {{ showSlideRef ? 'Hide' : 'Show' }} PDF Slide Figure
+          📐 {{ showSlideRef ? 'Hide' : 'Show' }} Reference Diagram
         </button>
       </div>
       <h3 class="sim-title">3D Space Force & Direction Cosine Visualizer</h3>
       <p class="sim-desc">
-        Modeled directly on Dr. Sebin Devasia's 3D Statics figures: explore the rectangular cuboid coordinate system (Slide 26) and the 200-kg cylinder 3D wall-cable equilibrium problem (Slide 28).
+        Explore the rectangular cuboid coordinate system and the 200-kg cylinder 3D wall-cable equilibrium problem.
       </p>
     </div>
 
-    <!-- Original PDF Slide Figure Reference -->
+    <!-- Reference Figure -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
           :src="withBase(viewerMode === 'cuboid' ? '/images/physics/mod1/mod1_3d_direction_angles.svg' : '/images/physics/mod1/mod1_q5_cylinder_3d.svg')"
-          :alt="viewerMode === 'cuboid' ? 'Slide 26 3D Direction Angles Figure' : 'Slide 28 200-kg Cylinder 3D Equilibrium Figure'"
+          :alt="viewerMode === 'cuboid' ? '3D Direction Angles Figure' : '200-kg Cylinder 3D Equilibrium Figure'"
         />
       </div>
       <div class="slide-ref-info">
         <span class="slide-ref-tag">
-          {{ viewerMode === 'cuboid' ? 'Original PDF · Mod 1 Part 2, Slide 26' : 'Original PDF · Mod 1 Part 2, Slide 28' }}
+          {{ viewerMode === 'cuboid' ? 'Reference Diagram · 3D Direction Angles' : 'Reference Diagram · 200-kg Cylinder 3D Equilibrium' }}
         </span>
         <p v-if="viewerMode === 'cuboid'">
           Coordinate direction angles (θ<sub>x</sub>, θ<sub>y</sub>, θ<sub>z</sub>) define the unit vector <strong>λ</strong> = cos θ<sub>x</sub><strong>i</strong> + cos θ<sub>y</sub><strong>j</strong> + cos θ<sub>z</sub><strong>k</strong> along the diagonal of the 3D force box.

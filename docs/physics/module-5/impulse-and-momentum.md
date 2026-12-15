@@ -53,7 +53,6 @@ In full-scale crash engineering—such as Sandia National Laboratories propellin
   src="/images/physics/mod5/fig5_1.jpg"
   alt="Sandia National Laboratories impact test of an F-4 Phantom jet against a rigid reinforced target"
   caption="Photo 13.4 (Fig. 5.1): Full-scale impact test of an F-4 Phantom jet against a rigid reinforced target at Sandia National Laboratories, performed to determine the impulsive structural force F(t) as a function of time from the rate of momentum transfer."
-  slide="Sec. 13.3 · Photo 13.4 (p. 858)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />
@@ -68,7 +67,6 @@ Just as Newton's Second Law problems pair a Free-Body Diagram with a Kinetic Dia
   src="/images/physics/mod5/mod5_fig13_17_impulse_momentum_diagram.svg"
   alt="Graphical impulse-momentum diagram showing mv1 + Imp(1->2) = mv2"
   caption="Fig. 13.17: Graphical three-state impulse–momentum diagram along a particle's trajectory: Initial Momentum (m v₁ at t₁) + External Impulse (Imp₁→₂ from t₁ to t₂) = Final Momentum (m v₂ at t₂)."
-  slide="Sec. 13.3A · Fig. 13.17 (p. 859)"
   badge="📖 Textbook Figure"
   maxWidth="800px"
 />
@@ -87,7 +85,6 @@ Geometrically, each scalar component $(\text{Imp}_{1\to 2})_x$, $(\text{Imp}_{1\
   src="/images/physics/mod5/mod5_fig13_16_impulse_components.svg"
   alt="Rectangular components Fx, Fy, Fz of the impulse of a force F as areas under force-time curves"
   caption="Fig. 13.16: The rectangular scalar components of the linear impulse Imp₁→₂ of a force F are measured geometrically by the shaded areas under the Fx–t, Fy–t, and Fz–t curves between t₁ and t₂."
-  slide="Sec. 13.3A · Fig. 13.16 (p. 859)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />
@@ -114,7 +111,6 @@ A force acting on a particle during a very short time interval $\Delta t$ that i
   src="/images/physics/mod5/mod5_fig13_19_baseball_impulsive.svg"
   alt="Impulsive motion of a struck baseball neglecting non-impulsive weight"
   caption="Fig. 13.19: Impulsive motion of a struck baseball: m v₁ + Favg Δt = m v₂. Because Δt is extremely brief, the impulse of the ball's weight (W Δt ≈ 0) is negligible compared to the bat's average impulse Favg Δt."
-  slide="Sec. 13.3B · Fig. 13.19 (p. 860)"
   badge="📖 Textbook Figure"
   maxWidth="780px"
 />
@@ -183,7 +179,6 @@ Consider two boats of masses $m_A$ and $m_B$, initially **at rest** ($\mathbf{v}
   src="/images/physics/mod5/mod5_fig13_18_two_boats_momentum.svg"
   alt="Conservation of linear momentum for two boats initially at rest being pulled together"
   caption="Fig. 13.18: Two boats A and B initially at rest are pulled toward each other by an internal rope tension as a person in Boat A pulls Boat B. External vertical weights and buoyancy forces balance, so total horizontal linear momentum remains identically zero (0 = mA v′A + mB v′B) and the center of mass G stays fixed."
-  slide="Sec. 13.3A · Fig. 13.18 (p. 860)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />

@@ -7,16 +7,16 @@
           <span class="sim-badge-secondary">KINEMATICS OF PARTICLES</span>
         </div>
         <button class="ref-toggle-btn" @click="showSlideRef = !showSlideRef">
-          📐 {{ showSlideRef ? 'Hide' : 'Show' }} PDF Slide Figure
+          📐 {{ showSlideRef ? 'Hide' : 'Show' }} Reference Diagram
         </button>
       </div>
       <h3 class="sim-title">Synchronized Motion Curves & Subway Track Simulator</h3>
       <p class="sim-desc">
-        Modeled directly on Dr. Sebin Devasia's Module 2 motion-curve examples: Station A-to-B Subway Car (Part 2, Slide 6), Polynomial <em>x = 6t² − t³</em> (Part 2, Slide 8), and Cubic Reversal (Part 1, Slide 16).
+        Explore motion-curve examples: Station A-to-B Subway Car, Polynomial <em>x = 6t² − t³</em>, and Cubic Reversal.
       </p>
     </div>
 
-    <!-- Original PDF Slide Figure Reference -->
+    <!-- Reference Figure -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img :src="withBase(activeMotionSlide.src)" :alt="activeMotionSlide.tag" />
@@ -158,9 +158,9 @@ const customV0 = ref(10)
 const customA = ref(-2)
 
 const presets = [
-  { id: 'subway' as PresetId, name: 'Slide 6: Subway Car A→B (40s, 1512 ft)' },
-  { id: 'poly' as PresetId, name: 'Slide 8: Polynomial (x = 6t² − t³)' },
-  { id: 'cubic' as PresetId, name: 'Slide 16: Cubic Reversal (t³ − 6t² − 15t + 40)' },
+  { id: 'subway' as PresetId, name: 'Subway Car A→B (40s, 1512 ft)' },
+  { id: 'poly' as PresetId, name: 'Polynomial (x = 6t² − t³)' },
+  { id: 'cubic' as PresetId, name: 'Cubic Reversal (t³ − 6t² − 15t + 40)' },
   { id: 'custom' as PresetId, name: 'Custom Constant Acceleration' }
 ]
 
@@ -168,25 +168,25 @@ const activeMotionSlide = computed(() => {
   if (currentPresetId.value === 'subway') {
     return {
       src: '/images/physics/mod2/mod2_subway_diagram.svg',
-      tag: 'Original PDF · Mod 2 Part 2, Slide 6',
+      tag: 'Reference Diagram · Subway Car Motion Profile',
       desc: 'Subway car leaves Station A (+4 ft/s² for 6s, then +6 ft/s² to 48 ft/s), cruises until t = 34s, and brakes (−8 ft/s²) to stop at Station B at d = 1512 ft.'
     }
   } else if (currentPresetId.value === 'poly') {
     return {
       src: '/images/physics/mod2/mod2_poly_motion_curves.svg',
-      tag: 'Original PDF · Mod 2 Part 2, Slide 8',
+      tag: 'Reference Diagram · Polynomial Motion Curves',
       desc: 'Particle position x = 6t² − t³ (m): velocity v = 12t − 3t² peaks at t = 2s (v = 12 m/s) and reverses at t = 4s (x_max = 32 m).'
     }
   } else if (currentPresetId.value === 'cubic') {
     return {
       src: '/images/physics/mod2/mod2_cubic_track.svg',
-      tag: 'Original PDF · Mod 2 Part 1, Slide 16',
+      tag: 'Reference Diagram · Cubic Reversal Track',
       desc: 'Cubic motion x = t³ − 6t² − 15t + 40 (ft): particle reverses direction at t = 5s (x = −60 ft) where v(5) = 0 and a(5) = +18 ft/s².'
     }
   }
   return {
     src: '/images/physics/mod2/mod2_graphical_areas.svg',
-    tag: 'Original PDF · Mod 2 Part 2, Slide 10',
+    tag: 'Reference Diagram · Graphical Motion Curves',
     desc: 'Graphical calculus laws: area under a–t equals Δv, and area under v–t equals net displacement Δx.'
   }
 })

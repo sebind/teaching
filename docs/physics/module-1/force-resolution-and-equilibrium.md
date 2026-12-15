@@ -22,7 +22,6 @@ where $\mathbf{i}$ and $\mathbf{j}$ are dimensionless unit vectors directed alon
 <LectureFigure
   src="/images/physics/mod1/mod1_force_resolution.svg"
   caption="Orthogonal decomposition of a planar force F into horizontal (Fₓ = F cos θ) and vertical (Fᵧ = F sin θ) rectangular components with unit vectors i, j and right-triangle identities."
-  slide="Mod 1 Part 1 · Slide 19"
   maxWidth="800px"
 />
 
@@ -173,7 +172,6 @@ Geometrically, if $\sum \mathbf{F} = \mathbf{0}$, drawing all force vectors tip-
 <LectureFigure
   src="/images/physics/mod1/mod1_polygon_equilibrium.svg"
   caption="Equilibrium of a particle: four concurrent forces at A chained tip-to-tail via the Polygon Law close cleanly onto the starting origin O (R = ΣF = 0)."
-  slide="Mod 1 Part 2 · Slide 12"
   maxWidth="840px"
 />
 
@@ -194,7 +192,6 @@ A **Free-Body Diagram (FBD)** is a sketch of an isolated mechanical body or part
 <LectureFigure
   src="/images/physics/mod1/mod1_fbd_xray.svg"
   caption="The Engineer's X-Ray: isolating ring A from its two angled ceiling rigging cables and suspended wooden crate to form a clean Free-Body Diagram."
-  slide="Mod 1 Part 2 · Slide 14"
   maxWidth="840px"
 />
 
@@ -219,7 +216,6 @@ To develop professional engineering discipline, approach every problem using **S
 <LectureFigure
   src="/images/physics/mod1/mod1_smart_methodology.svg"
   caption="The S-M-A-R&T Mechanics Problem-Solving Protocol: Strategy, Modeling, Analysis, and Reflect & Think."
-  slide="Mod 1 Part 2 · Slide 17"
   maxWidth="860px"
 />
 
@@ -259,7 +255,6 @@ The following five problems represent classic engineering benchmark cases.
 <LectureFigure
   src="/images/physics/mod1/mod1_q1_bolt_800n.svg"
   caption="Worked Problem Q1: 800 N force acting on anchor bolt A at 35° above the negative x-axis (standard CCW angle θ = 145°) resolved into Fₓ = −655 N and Fᵧ = +459 N."
-  slide="Mod 1 Part 2 · Slide 20"
   maxWidth="800px"
 />
 
@@ -304,14 +299,12 @@ Determine the tension in main cable $AB$ ($T_{AB}$) and in positioning rope $AC$
 <LectureFigure
   src="/images/physics/mod1/mod1_q2_auto_diagram.svg"
   caption="Worked Problem Q2 (Physical Rigging): 3500-lb automobile hoisted by ship crane cable AB (2° from vertical) and positioned by rope AC (30° below horizontal)."
-  slide="Mod 1 Part 2 · Slide 21"
   maxWidth="580px"
 />
 
 <LectureFigure
   src="/images/physics/mod1/mod1_q2_fbd_triangle.svg"
   caption="Worked Problem Q2 (Analysis): Free-Body Diagram at rigging ring A and closed equilibrium force triangle with interior angles 2°, 120°, and 58°."
-  slide="Mod 1 Part 2 · Slide 21"
   maxWidth="660px"
 />
 
@@ -375,7 +368,6 @@ Because the crane cable is nearly vertical ($2^\circ$), it supports almost the e
 <LectureFigure
   src="/images/physics/mod1/mod1_q3_man_rope.svg"
   caption="Worked Problem Q3: A worker at B pulls with 300 N on a rope attached to building bracket A across an 8 m horizontal by 6 m vertical span (10 m hypotenuse), resolving into Fₓ = +240 N and Fᵧ = −180 N."
-  slide="Mod 1 Part 2 · Slide 22"
   maxWidth="820px"
 />
 
@@ -428,7 +420,6 @@ Calculate the magnitude $F$ of the total resultant load and its angle of inclina
 <LectureFigure
   src="/images/physics/mod1/mod1_q4_bolt_vector.svg"
   caption="Worked Problem Q4: Recombining orthogonal force components Fₓ = (700 lb) i and Fᵧ = (1500 lb) j acting on anchor bolt A into resultant magnitude F ≈ 1655 lb and inclination θ ≈ 65.0°."
-  slide="Mod 1 Part 2 · Slide 23"
   maxWidth="560px"
 />
 
@@ -464,7 +455,6 @@ Determine the tension in cable $AB$ ($T_{AB}$) and cable $AC$ ($T_{AC}$).
   src="/images/physics/mod1/mod1_crate_fbd.svg"
   src2="/images/physics/mod1/mod1_crate_triangle.svg"
   caption="Worked Problem Q5 (2D): (Left) Free-Body Diagram of the 75-kg (736 N) suspended crate at ring A; (Right) Closed equilibrium force triangle solved via the Law of Sines."
-  slide="Mod 1 Part 2 · Slide 24"
 />
 
 ::: details Click to view Step-by-Step Solution

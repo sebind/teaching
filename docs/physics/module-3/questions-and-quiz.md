@@ -96,7 +96,6 @@ $$\sum \mathbf{M}_O = \sum \mathbf{M}_{O,\text{ext}} + \mathbf{r}_{G/O} \times (
 <LectureFigure
   src="/images/physics/mod3/mod3_friction_graph_fp.svg"
   caption="Friction force F vs. applied force P showing the 45° static equilibrium line (F = P), limiting static friction peak (Fₘ = μₛN), and drop to kinetic sliding friction (Fₖ = μₖN)."
-  slide="Mod 3 · Slide 16"
   maxWidth="820px"
 />
 
@@ -123,7 +122,6 @@ Once relative motion begins, the asperities ride rapidly over one another with i
 <LectureFigure
   src="/images/physics/mod3/mod3_incline_repose.svg"
   caption="Block on an inclined plane illustrating static equilibrium (θ < φₛ), impending slip at the Angle of Repose (θ = φₛ), and accelerated sliding (θ > φₛ)."
-  slide="Mod 3 · Slide 23"
   maxWidth="820px"
 />
 
@@ -183,7 +181,6 @@ If the force is applied below $h_{\text{crit}}$, the crate slips. If applied abo
 <LectureFigure
   src="/images/physics/mod3/mod3_wedge_concepts.svg"
   caption="Single-wedge assembly and separate Free-Body Diagrams of load block A and driving wedge B showing normal reactions and friction forces (F = μₛN) opposing impending motion."
-  slide="Mod 3 · Slide 24"
   maxWidth="840px"
 />
 
@@ -211,7 +208,6 @@ $$P = R_2 \sin(\theta + \phi_s) + \mu_s N_3$$
 <LectureFigure
   src="/images/physics/mod3/mod3_screw_unwrapped.svg"
   caption="Unwrapped square-thread inclined-plane analysis: (a) impending upward motion, (b) self-locking downward motion (φₛ > θ), and (c) overhauling downward motion (φₛ < θ)."
-  slide="Mod 3 · Slide 27"
   maxWidth="840px"
 />
 
@@ -250,7 +246,6 @@ Any self-locking power screw has an efficiency strictly less than $50\%$.
 <LectureFigure
   src="/images/physics/mod3/mod3_belt_capstan_element.svg"
   caption="Belt wrap over contact arc β and differential element PP′ Free-Body Diagram used to derive T₂ = T₁ e^(μₛβ)."
-  slide="Mod 3 · Slide 28"
   maxWidth="840px"
 />
 
@@ -290,7 +285,6 @@ Consider a differential belt element subtending angle $d\theta$:
 <LectureFigure
   src="/images/physics/mod3/mod3_journal_bearing.svg"
   caption="Journal bearing reaction R tangent to the Circle of Friction (radius r sin φₖ ≈ r μₖ) at contact point B, and equivalent force–couple system at shaft center O."
-  slide="Mod 3 · Slide 31"
   maxWidth="840px"
 />
 
@@ -347,7 +341,6 @@ The effective friction radius is $\bar{r} = \frac{2}{3}R$.
 <LectureFigure
   src="/images/physics/mod3/mod3_wedge_1500n.svg"
   caption="General 10° single-wedge configuration and resultant-force Free-Body Diagrams for raising a heavy vertical load block W against wall, wedge, and floor friction μₛ."
-  slide="Mod 3 · Slide 25"
   maxWidth="820px"
 />
 

@@ -18,7 +18,6 @@ To analyze a force $\mathbf{F}$ in space, consider a rectangular prism (cuboid) 
 <LectureFigure
   src="/images/physics/mod1/mod1_3d_projections.svg"
   caption="Two-stage projection of a 3D force F onto the vertical axis (Fᵧ = F cos θᵧ) and horizontal xz-plane (Fₕ = F sin θᵧ), followed by planar components Fₓ and Fz via azimuth φ."
-  slide="Mod 1 Part 2 · Slide 25"
   maxWidth="840px"
 />
 
@@ -81,7 +80,6 @@ $$
 <LectureFigure
   src="/images/physics/mod1/mod1_3d_direction_angles.svg"
   caption="Coordinate direction angles θₓ, θᵧ, and θz defining the spatial orientation of force F within its 3D rectangular cuboid OABCDE."
-  slide="Mod 1 Part 2 · Slide 26"
   maxWidth="840px"
 />
 
@@ -181,7 +179,6 @@ Determine:
 <LectureFigure
   src="/images/physics/mod1/mod1_q5_cylinder_3d.svg"
   caption="Worked Problem Q6 (3D): (a) 200-kg cylinder suspended at ring A by wall cables AB and AC and stabilized by horizontal force P; (b) 3D Free-Body Diagram showing unit vectors λ(AB), λ(AC), weight W = 1962 N, and force P."
-  slide="Mod 1 Part 2 · Slide 28"
   maxWidth="840px"
 />
 

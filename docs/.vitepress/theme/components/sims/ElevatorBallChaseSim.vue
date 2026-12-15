@@ -7,22 +7,22 @@
           <span class="sim-badge-secondary">MULTI-PARTICLE KINEMATICS</span>
         </div>
         <button class="ref-toggle-btn" @click="showSlideRef = !showSlideRef">
-          📐 {{ showSlideRef ? 'Hide' : 'Show' }} PDF Slide Figure
+          📐 {{ showSlideRef ? 'Hide' : 'Show' }} Reference Diagram
         </button>
       </div>
       <h3 class="sim-title">Elevator Shaft & Thrown Ball Intercept Lab</h3>
       <p class="sim-desc">
-        Interactive animation modeled directly on Dr. Sebin Devasia's elevator shaft worked problem (Mod 2 Part 2, Slide 15): track simultaneous motion <em>y<sub>B</sub>(t)</em> and <em>y<sub>E</sub>(t)</em> and relative impact velocity <em>v<sub>B/E</sub> = v<sub>B</sub> − v<sub>E</sub></em>.
+        Interactive animation of the elevator shaft worked problem: track simultaneous motion <em>y<sub>B</sub>(t)</em> and <em>y<sub>E</sub>(t)</em> and relative impact velocity <em>v<sub>B/E</sub> = v<sub>B</sub> − v<sub>E</sub></em>.
       </p>
     </div>
 
-    <!-- Collapsible Original PDF Figure Reference -->
+    <!-- Collapsible Reference Figure -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
-        <img :src="withBase('/images/physics/mod2/mod2_elevator_ball_shaft.svg')" alt="Lecture Slide 15 Elevator and Ball Shaft Diagram" />
+        <img :src="withBase('/images/physics/mod2/mod2_elevator_ball_shaft.svg')" alt="Elevator and Ball Shaft Diagram" />
       </div>
       <div class="slide-ref-info">
-        <span class="slide-ref-tag">Original PDF Reference · Mod 2 Part 2, Slide 15</span>
+        <span class="slide-ref-tag">Reference Diagram · Elevator &amp; Ball Shaft</span>
         <p>
           At <em>t</em> = 0, the ball is launched upward from <em>y</em><sub>0</sub> = 12 m at <em>v</em><sub>0</sub> = +18 m/s while the open-platform elevator passes <em>y</em><sub>E0</sub> = 5 m moving upward at constant speed <em>v</em><sub>E</sub> = +2 m/s. Setting <em>y</em><sub>B</sub>(<em>t</em>) = <em>y</em><sub>E</sub>(<em>t</em>) yields intercept at <strong>t = 3.65 s</strong>, <strong>y = 12.31 m</strong>, and <strong>v<sub>B/E</sub> = −19.83 m/s</strong>.
         </p>

@@ -25,7 +25,6 @@ A collision between two bodies $A$ and $B$ occurring in a very small time interv
   src="/images/physics/mod5/mod5_fig13_20_direct_vs_oblique.svg"
   alt="Central impacts: (a) direct head-on central impact and (b) oblique central impact along the Line of impact"
   caption="Fig. 13.20: Types of central impact: (a) Direct ('head-on') central impact where vA and vB are collinear with the Line of impact; (b) Oblique central impact where one or both velocities are inclined to the Line of impact."
-  slide="Sec. 13.4 · Fig. 13.20 (p. 883)"
   badge="📖 Textbook Figure"
   maxWidth="820px"
 />
@@ -54,7 +53,6 @@ Consider two particles $A$ and $B$ of masses $m_A$ and $m_B$ moving in the same 
   src="/images/physics/mod5/mod5_fig13_21_three_stages_impact.svg"
   alt="Three stages of direct central impact: before impact, at maximum deformation, and after impact"
   caption="Fig. 13.21: Three stages of a direct central impact: (a) Before impact (vA > vB); (b) At maximum deformation, both bodies move momentarily with common velocity u; (c) After impact, the bodies separate with final velocities v′A and v′B."
-  slide="Sec. 13.4A · Fig. 13.21 (p. 883)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />
@@ -70,7 +68,6 @@ $$m_A v_A - \int P\,dt = m_A u \quad \Longrightarrow \quad \int P\,dt = m_A(v_A 
   src="/images/physics/mod5/mod5_fig13_22_deformation_restitution.svg"
   alt="Impulse-momentum diagrams for particle A during the period of deformation and period of restitution"
   caption="Fig. 13.22: Free-particle impulse–momentum diagrams for body A during (a) the period of deformation (opposing impulse ∫ P dt reduces mA vA to mA u) and (b) the period of restitution (restoring impulse ∫ R dt further changes mA u to mA v′A)."
-  slide="Sec. 13.4A · Fig. 13.22 (p. 884)"
   badge="📖 Textbook Figure"
   maxWidth="820px"
 />
@@ -126,7 +123,6 @@ $$h_n = e^{2n} h_0$$
   src="/images/physics/mod5/mod5_photo13_5_tennis_ball_bounce.jpg"
   alt="Stroboscopic photograph of a bouncing tennis ball showing decreasing rebound height"
   caption="Photo 13.5: Stroboscopic photograph of a bouncing tennis ball. Because e < 1, mechanical energy is dissipated into internal heat and acoustic waves during each floor contact, causing successive peak heights hₙ = e²ⁿ h₀ to decrease geometrically."
-  slide="Sec. 13.4A · Photo 13.5 (p. 885)"
   badge="📖 Textbook Figure"
   maxWidth="640px"
 />
@@ -192,7 +188,6 @@ Now consider an **oblique central impact** (*Section 13.4B, p. 886*) in which th
   alt="Oblique central impact geometry showing n and t axes with velocity vectors before and after impact"
   alt2="High-speed flash-motion photograph of an oblique collision between pool balls"
   caption="(Left) Fig. 13.23: Coordinate axes for oblique central impact — the n-axis lies along the Line of impact and the t-axis lies along the common tangent. (Right) Photo 13.6: High-speed flash-motion photograph of colliding pool balls demonstrating 2D oblique momentum transfer."
-  slide="Sec. 13.4B · Fig. 13.23 & Photo 13.6 (p. 886)"
   badge="📖 Textbook Figure"
 />
 
@@ -202,7 +197,6 @@ Choosing coordinate axes **along the line of impact ($n$-axis)** and **along the
   src="/images/physics/mod5/mod5_fig13_24_oblique_impulse_diagram.svg"
   alt="Impulse-momentum diagram for an oblique central impact showing equal-and-opposite internal impulses along the n-axis"
   caption="Fig. 13.24: Two-body impulse–momentum diagram for an unconstrained oblique central impact. Because the smooth surfaces exert impulses ±F Δt strictly along the n-axis, tangential momentum is conserved for each sphere individually, while total normal momentum is conserved for the combined system."
-  slide="Sec. 13.4B · Fig. 13.24 (p. 886)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />
@@ -238,7 +232,6 @@ Consider the classic textbook problem (**Figs. 13.25 & 13.26**, pp. 887–888): 
   src="/images/physics/mod5/mod5_fig13_25_constrained_block_ball.svg"
   alt="Constrained oblique impact between block A moving on horizontal rollers and ball B moving in the vertical plane"
   caption="Fig. 13.25: Constrained oblique impact between wedge-block A (constrained to horizontal motion on smooth rollers) and unconstrained ball B moving freely in the vertical plane."
-  slide="Sec. 13.4B · Fig. 13.25 (p. 887)"
   badge="📖 Textbook Figure"
   maxWidth="680px"
 />
@@ -250,7 +243,6 @@ Consider the classic textbook problem (**Figs. 13.25 & 13.26**, pp. 887–888): 
   src="/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.svg"
   alt="System impulse-momentum diagram for constrained impact between block A and ball B showing vertical external floor impulse"
   caption="Fig. 13.26: System impulse–momentum diagram for constrained block A + ball B. The horizontal floor exerts a vertical external impulse Fext Δt on block A! Consequently, total momentum is conserved ONLY along the horizontal x-axis (perpendicular to Fext Δt) — NOT along the inclined normal n."
-  slide="Sec. 13.4B · Fig. 13.26 (p. 887)"
   badge="📖 Textbook Figure"
   maxWidth="860px"
 />
@@ -283,7 +275,6 @@ At first glance, one might wonder whether the external floor impulse $\mathbf{F}
   src="/images/physics/mod5/mod5_fig13_27_block_deformation_diagram.svg"
   alt="Impulse-momentum diagram for constrained block A during the period of deformation"
   caption="Fig. 13.27: Impulse–momentum diagram for constrained block A alone during the period of deformation. Projecting onto the horizontal x-axis eliminates the vertical floor impulse ∫ Pext dt entirely!"
-  slide="Sec. 13.4B · Fig. 13.27 (p. 888)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />
@@ -525,7 +516,6 @@ Consider the textbook's four-stage **Two-Pendulum Impact** benchmark (**Fig. 13.
   src="/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.svg"
   alt="Four-stage analysis (a)-(d) of an impact between two pendulum bobs combining Energy and Momentum"
   caption="Fig. 13.28: Multi-principle analysis of colliding pendulums: (a) Conservation of Energy gives bob A's pre-impact speed at A₂; (b–c) Momentum Conservation along x + Restitution gives post-impact speeds at A₃ and B₃ (while ΣFn = m v²/l gives peak cord tension); (d) Conservation of Energy gives bob B's maximum swing angle θ at B₄."
-  slide="Sec. 13.4C · Fig. 13.28 (p. 889)"
   badge="📖 Textbook Figure"
   maxWidth="860px"
 />
@@ -602,7 +592,6 @@ We now have at our disposal **three fundamental methods** for solving particle k
   src="/images/physics/mod5/mod5_fig13_29_smart_kinetics_summary.svg"
   alt="S-M-A-R-T Kinetics Problem-Solving Matrix comparing Newton's Second Law, Work-Energy, and Impulse-Momentum"
   caption="Fig. 13.29: S-M-A-R-T Kinetics Problem-Solving Matrix comparing the three fundamental methods of kinetic analysis — Newton's Second Law (ΣF = ma), Work–Energy (T₁ + V₁ + U₁→₂^(NC) = T₂ + V₂), and Impulse–Momentum (mv₁ + Imp₁→₂ = mv₂)."
-  slide="Sec. 13.4C · Fig. 13.29 (p. 890)"
   badge="📖 Textbook Figure"
   maxWidth="880px"
   :tall="true"

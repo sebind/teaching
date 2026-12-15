@@ -24,7 +24,6 @@ This chapter provides the official PSG IAS examination question bank for **Modul
   src="/images/physics/mod4/mod4_work_curved_path.svg"
   src2="/images/physics/mod4/mod4_work_area_incline.svg"
   caption="(Left) Differential work dU = F · dr along a curved path; (Right) Finite work U₁→₂ = ∫ Fₜ ds as the shaded area under the tangential force–displacement (Fₜ–s) curve."
-  slide="Mod 4 · Slides 3–4"
 />
 
 #### 1. Definition of Work Done by a Force
@@ -112,7 +111,6 @@ If $U_{1\to 2} > 0$, the particle speeds up ($T_2 > T_1$). If $U_{1\to 2} < 0$, 
 <LectureFigure
   src="/images/physics/mod4/mod4_conservative_paths.svg"
   caption="Path independence of conservative work between endpoints A₁ and A₂ and zero circulation around any closed loop (∮ F · dr = 0)."
-  slide="Mod 4 · Slide 11"
   maxWidth="800px"
 />
 
@@ -239,7 +237,6 @@ Mechanical efficiency is expressed either as a decimal fraction ($0 \le \eta < 1
 <LectureFigure
   src="/images/physics/mod4/mod4_auto_braking_incline.svg"
   caption="Official Problem (Q9): 4000 N automobile braking down a 5° incline from v₁ = 90 km/h (25 m/s) to rest (v₂ = 0) over stopping distance x."
-  slide="Mod 4 · Slide 7"
   maxWidth="780px"
 />
 
@@ -287,7 +284,6 @@ $$x = \frac{127{,}421}{1151.38} = 110.67\text{ m} \approx \mathbf{110.7\text{ m}
 <LectureFigure
   src="/images/physics/mod4/mod4_two_blocks_cable.svg"
   caption="Official Problem (Q10): Cable-connected blocks A (200 kg, μₖ = 0.25) and B (300 kg) moving 2 m from rest, with individual Free-Body Diagrams showing cord tension T (Fc) and kinetic friction Fₖ (Fa)."
-  slide="Mod 4 · Slide 8"
   maxWidth="820px"
 />
 
@@ -330,7 +326,6 @@ $$v = \sqrt{19.62} = 4.4294\text{ m/s} \approx 4.43\text{ m/s}$$
 <LectureFigure
   src="/images/physics/mod4/mod4_collar_spring_rod.svg"
   caption="Official Problem (Q11): 2 kg collar sliding 6 m down a smooth vertical rod from Position 1 to Position 2 while restrained by a spring (l₀ = 4 m, k = 3 N/m, 8 m horizontal span)."
-  slide="Mod 4 · Slide 14"
   maxWidth="640px"
 />
 
@@ -381,7 +376,6 @@ $$v_2 = \sqrt{87.72} = 9.366\text{ m/s} \approx \mathbf{9.37\text{ m/s}}$$
 <LectureFigure
   src="/images/physics/mod4/mod4_dumbwaiter_motor.svg"
   caption="Official Problem (Q12): Dumbwaiter D (600 N) and Counterweight C (800 N) hoisted by electric motor M, showing system schematic, kinematics & FBDs, and accelerated FBD = KD pairs."
-  slide="Mod 4 · Slide 17"
   maxWidth="840px"
 />
 

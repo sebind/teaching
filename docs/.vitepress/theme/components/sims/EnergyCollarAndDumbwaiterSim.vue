@@ -7,26 +7,26 @@
           <span class="sim-badge-secondary">ENERGY METHODS & POWER</span>
         </div>
         <button class="ref-toggle-btn" @click="showSlideRef = !showSlideRef">
-          📐 {{ showSlideRef ? 'Hide' : 'Show' }} PDF Slide Figure
+          📐 {{ showSlideRef ? 'Hide' : 'Show' }} Reference Diagram
         </button>
       </div>
       <h3 class="sim-title">Conservation of Energy Collar & Dumbwaiter Power Simulator</h3>
       <p class="sim-desc">
-        Modeled directly on Dr. Sebin Devasia's Module 4 lecture figures: explore work-energy conservation on the 8 m × 6 m spring-collar rod (Slide 14) and instantaneous motor power for the counterweighted dumbwaiter (Slide 17).
+        Explore work-energy conservation on the 8 m × 6 m spring-collar rod and instantaneous motor power for the counterweighted dumbwaiter.
       </p>
     </div>
 
-    <!-- Original PDF Slide Figure Reference -->
+    <!-- Reference Figure -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
           :src="withBase(activeTab === 'collar' ? '/images/physics/mod4/mod4_collar_spring_rod.svg' : '/images/physics/mod4/mod4_dumbwaiter_motor.svg')"
-          :alt="activeTab === 'collar' ? 'Module 4 Slide 14 Spring Collar Rod Figure' : 'Module 4 Slide 17 Dumbwaiter and Counterweight Figure'"
+          :alt="activeTab === 'collar' ? 'Spring Collar Rod Figure' : 'Dumbwaiter and Counterweight Figure'"
         />
       </div>
       <div class="slide-ref-info">
         <span class="slide-ref-tag">
-          {{ activeTab === 'collar' ? 'Original PDF Reference · Module 4, Slide 14' : 'Original PDF Reference · Module 4, Slide 17' }}
+          {{ activeTab === 'collar' ? 'Reference Diagram · Spring-Collar Rod' : 'Reference Diagram · Counterweighted Dumbwaiter' }}
         </span>
         <p v-if="activeTab === 'collar'">
           Fixed spring anchor on the left at 8 m span from the smooth vertical rod; the 2 kg collar drops 6 m from Position <strong>1</strong> (<em>x</em><sub>1</sub> = 4 m stretch) to Position <strong>2</strong> (<em>l</em><sub>2</sub> = 10 m, <em>x</em><sub>2</sub> = 6 m stretch), reaching <strong>v<sub>2</sub> = 9.37 m/s</strong>.
@@ -718,7 +718,7 @@ function drawDumbwaiter() {
     ctxDumb.fillStyle = '#f8fafc'
     ctxDumb.font = 'bold 12px sans-serif'
     ctxDumb.textAlign = 'left'
-    ctxDumb.fillText('FREE-BODY & KINETIC BALANCE (SLIDE 17)', fbdLeft + 14, 52)
+    ctxDumb.fillText('FREE-BODY & KINETIC BALANCE', fbdLeft + 14, 52)
 
     const cFbdX = fbdLeft + fbdW * 0.28
     const dFbdX = fbdLeft + fbdW * 0.72

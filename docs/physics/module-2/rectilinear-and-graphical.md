@@ -12,7 +12,6 @@ We now transition into **Dynamics**, where forces cause bodies to accelerate, de
 <LectureFigure
   src="/images/physics/mod2/mod2_kinematics_vs_kinetics.svg"
   caption="The two branches of Dynamics: Kinematics (geometry of motion: r, x, v, a, t) versus Kinetics (causes of motion: forces, mass, and energy)."
-  slide="Mod 2 Part 1 · Slide 4"
   maxWidth="840px"
 />
 
@@ -24,7 +23,6 @@ Throughout Module 2, moving bodies—whether an automobile on a highway, an asce
 <LectureFigure
   src="/images/physics/mod2/mod2_particle_idealization.svg"
   caption="The Particle Idealization in Dynamics: concentrating the mass of a car, rocket, or atom at a single trajectory point when rotational effects are secondary."
-  slide="Mod 2 Part 1 · Slide 6"
   maxWidth="840px"
 />
 
@@ -39,7 +37,6 @@ Consider a particle moving along a straight coordinate axis $x$ relative to a fi
 <LectureFigure
   src="/images/physics/mod2/mod2_rectilinear_axis.svg"
   caption="Rectilinear coordinate axis defining fixed origin O, instantaneous position x at P, displaced position at P′, and directed displacement Δx."
-  slide="Mod 2 Part 1 · Slide 9"
   maxWidth="680px"
 />
 
@@ -98,7 +95,6 @@ In engineering design, however, sensors or motor controllers specify acceleratio
 <LectureFigure
   src="/images/physics/mod2/mod2_integration_matrix.svg"
   caption="The Analytical Integration Matrix: selecting the exact differential relation for a = f(t), a = f(x), and a = f(v)."
-  slide="Mod 2 Part 1 · Slide 13"
   maxWidth="840px"
 />
 
@@ -145,14 +141,12 @@ When vehicle telemetry or experimental sensors record motion, acceleration is of
 <LectureFigure
   src="/images/physics/mod2/mod2_graphical_slopes.svg"
   caption="Graphical differentiation via tangent slopes: slope of x–t gives instantaneous velocity (dx/dt = v), and slope of v–t gives instantaneous acceleration (dv/dt = a)."
-  slide="Mod 2 Part 2 · Slide 9"
   maxWidth="840px"
 />
 
 <LectureFigure
   src="/images/physics/mod2/mod2_graphical_areas.svg"
   caption="Graphical integration via shaded areas: area under a–t equals velocity change (∫a dt = v₂ − v₁), and area under v–t equals displacement (∫v dt = x₂ − x₁)."
-  slide="Mod 2 Part 2 · Slide 10"
   maxWidth="840px"
 />
 
@@ -230,7 +224,6 @@ Determine:
 <LectureFigure
   src="/images/physics/mod2/mod2_cubic_track.svg"
   caption="Worked Problem 2: Rectilinear reversal path and synchronized motion curves for x(t) = t³ − 6t² − 15t + 40."
-  slide="Mod 2 Part 1 · Slide 16"
   maxWidth="800px"
 />
 
@@ -311,7 +304,6 @@ $$
 <LectureFigure
   src="/images/physics/mod2/mod2_poly_motion_curves.svg"
   caption="Worked Problem 3: Synchronized x–t, v–t, and a–t motion curves for x = 6t² − t³ highlighting peak velocity at t = 2 s and peak position at t = 4 s."
-  slide="Mod 2 Part 2 · Slide 8"
   maxWidth="840px"
 />
 
@@ -365,14 +357,12 @@ Construct the motion curves and calculate the total distance $d$ between station
 <LectureFigure
   src="/images/physics/mod2/mod2_subway_diagram.svg"
   caption="Worked Problem 4 (Physical Setup): Subway car traveling rectilinearly from Station A to Station B across total distance d."
-  slide="Mod 2 Part 2 · Slide 6"
   maxWidth="680px"
 />
 
 <LectureFigure
   src="/images/physics/mod2/mod2_subway_curves.svg"
   caption="Worked Problem 4 (Motion Curves): Piecewise a–t, v–t, and x–t profiles yielding total inter-station distance d = 1512 ft."
-  slide="Mod 2 Part 2 · Slide 6"
   maxWidth="840px"
 />
 
@@ -439,7 +429,6 @@ The distance between Station $A$ and Station $B$ is **$1512\text{ ft}$**.
 <LectureFigure
   src="/images/physics/mod2/mod2_vertical_ball_20m.svg"
   caption="Worked Problem 5 (Physical Setup): Ball thrown vertically upward at v₀ = +10 m/s from a window at y₀ = +20 m above street level."
-  slide="Mod 2 Part 2 · Slide 11"
   maxWidth="560px"
 />
 
@@ -493,7 +482,6 @@ $$
 <LectureFigure
   src="/images/physics/mod2/mod2_vertical_ball_curves.svg"
   caption="Worked Problem 5 (Motion Curves): Parabolic y–t trajectory and linear v–t velocity curve confirming peak elevation (1.02 s, 25.1 m) and ground impact (3.28 s, −22.2 m/s)."
-  slide="Mod 2 Part 2 · Slide 11"
   maxWidth="800px"
 />
 :::

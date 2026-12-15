@@ -26,7 +26,6 @@ $$
 <LectureFigure
   src="/images/physics/mod2/mod2_projectile_parabola.svg"
   caption="Parabolic projectile trajectory decomposed into uniform horizontal velocity (vₓ)₀ and uniformly accelerated vertical motion vᵧ under gravity."
-  slide="Mod 2 Part 2 · Slide 20"
   maxWidth="760px"
 />
 
@@ -104,7 +103,6 @@ Second derivative check evaluated at $\theta = 45^\circ$: $\left.\frac{d^2R}{d\t
 <LectureFigure
   src="/images/physics/mod2/mod2_cliff_projectile_150m.svg"
   caption="Worked Problem: Projectile launched at v₀ = 180 m/s and 30° from the edge of a 150 m cliff, decomposed into independent horizontal and vertical motions."
-  slide="Mod 2 Part 2 · Slide 23"
   maxWidth="760px"
 />
 
@@ -164,7 +162,6 @@ When tracking particles that swing about a pivot, travel down rotating spiral ch
 <LectureFigure
   src="/images/physics/mod2/mod2_polar_vectors.svg"
   caption="Polar coordinate frame (r, θ) showing orthogonal rotating unit vectors: radial eᵣ (outward) and transverse eθ (in the direction of increasing θ)."
-  slide="Mod 2 Part 2 · Slide 24"
   maxWidth="620px"
 />
 
@@ -266,7 +263,6 @@ $$
 <LectureFigure
   src="/images/physics/mod2/mod2_kite_problem.svg"
   caption="Worked Problem: Boy flying a kite at a constant altitude of 60 m with 75 m of cord paid out (v = 6 km/h horizontal), modeled in radial-transverse polar coordinates."
-  slide="Mod 2 Part 2 · Slide 30"
   maxWidth="820px"
 />
 

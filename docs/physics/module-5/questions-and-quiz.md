@@ -283,7 +283,6 @@ $$\text{Imp}_n = m(v'_n - v_n) = 0.5 [5.091 - (-8.485)] = +6.79\text{ N}\cdot\te
   src="/images/physics/mod5/mod5_fig13_26_constrained_impulse_diagram.svg"
   alt="System impulse-momentum diagram for constrained impact between block A and ball B showing vertical external floor impulse"
   caption="Fig. 13.26: System impulse–momentum diagram for constrained wedge-block A + ball B, showing the vertical external floor impulse Fext Δt."
-  slide="Sec. 13.4B · Fig. 13.26 (p. 887)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />
@@ -324,7 +323,6 @@ Combining this with unconstrained sphere $B$'s ratio $e = \frac{(v'_B)_n - u_n}{
   src="/images/physics/mod5/mod5_fig13_28_pendulum_impact_energy.svg"
   alt="Four-stage analysis (a)-(d) of an impact between two pendulum bobs combining Energy and Momentum"
   caption="Fig. 13.28: Partitioning a two-pendulum collision into smooth energy-conserving swings (a, d), an impulsive collision interval (b–c), and an instantaneous normal force balance for cord tension."
-  slide="Sec. 13.4C · Fig. 13.28 (p. 889)"
   badge="📖 Textbook Figure"
   maxWidth="840px"
 />

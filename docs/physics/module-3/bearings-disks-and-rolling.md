@@ -33,7 +33,6 @@ Consider an axle (or shaft) of radius $r$ carrying a transverse load $\mathbf{W}
 <LectureFigure
   src="/images/physics/mod3/mod3_journal_bearing.svg"
   caption="Journal bearing and axle friction under clockwise driving couple M: (a) shaft climbs the right-hand wall to contact point B with bearing reaction R tangent to the Circle of Friction (radius r sin φₖ ≈ r μₖ); (b) equivalent force–couple at center O."
-  slide="Mod 3 · Slide 31"
   maxWidth="840px"
 />
 
@@ -82,7 +81,6 @@ Where $R = W$ under pure transverse load.
 ---
 
 ### Step-by-Step Solution: Official Problem — Pulley on Shaft with Axle Friction
-*(From PSG IAS Lecture Slide 37)*
 
 A pulley of nominal diameter $4\text{ in.}$ (radius $R_p = 2\text{ in.}$) is mounted on a fixed shaft of diameter $2\text{ in.}$ (shaft radius $r = 1\text{ in.}$). The coefficient of static friction between the pulley bore and the shaft is $\mu_s = 0.20$. A load of $W = 500\text{ lb}$ hangs vertically from a rope on one side of the pulley.
 Determine:
@@ -92,7 +90,6 @@ Determine:
 <LectureFigure
   src="/images/physics/mod3/mod3_pulley_axle_problem.svg"
   caption="4-in. diameter pulley rotating on a 2-in. fixed shaft (μₛ = 0.20, friction circle radius 0.20 in.) supporting W = 500 lb: (a) raising the load shifts contact right to B (arms 2.20 in. and 1.80 in.); (b) holding the load shifts contact left to C (arms 1.80 in. and 2.20 in.)."
-  slide="Mod 3 · Slide 37"
   maxWidth="840px"
 />
 
@@ -211,7 +208,6 @@ Why, then, does every real vehicle coast to a halt unless engine power or pedali
 <LectureFigure
   src="/images/physics/mod3/mod3_rolling_resistance.svg"
   caption="Wheel rolling resistance caused by ground surface deformation: resultant reaction R acts at forward contact point B (offset b, angle α to vertical), requiring horizontal tractive pull P ≈ W b / r."
-  slide="Mod 3 · Slide 35"
   maxWidth="620px"
 />
 
@@ -252,7 +248,6 @@ Unlike the dimensionless Coulomb friction coefficients $\mu_s$ and $\mu_k$, the 
 <LectureFigure
   src="/images/physics/mod3/mod3_rotation_summary.svg"
   caption="Managing Rotation — Comparative overview of rotational friction mechanisms: Journal Bearings (M ≈ W r μₖ), Thrust Bearings & Disk Clutches, and Rolling Resistance (P = W b / r)."
-  slide="Mod 3 · Slide 36"
   maxWidth="860px"
 />
 

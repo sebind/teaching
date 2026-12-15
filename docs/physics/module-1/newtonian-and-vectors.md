@@ -86,7 +86,6 @@ Consider a stone of mass $m$ whirling in a horizontal circle of radius $r$ at co
 <LectureFigure
   src="/images/physics/mod1/mod1_circular_momentum.svg"
   caption="Newton's Second Law in circular motion: (a) perspective orbit with inward cord tension T = mv²/r and tangent velocity v; (b) top view showing centripetal acceleration aₙ and straight tangent fly-off when the cord snaps (T = 0)."
-  slide="Mod 1 Part 1 · Slide 9"
   maxWidth="780px"
 />
 
@@ -101,7 +100,6 @@ $$
 <LectureFigure
   src="/images/physics/mod1/mod1_spring_third_law.svg"
   caption="Newton's Third Law: equal and opposite action–reaction pairs (F and −F) in (a) a compressed coiled spring, (b) interlocked spring scales, and (c) Earth–Satellite mutual gravity."
-  slide="Mod 1 Part 1 · Slide 10"
   maxWidth="840px"
 />
 
@@ -262,7 +260,6 @@ In mechanics, vectors are classified according to how their point of application
 <LectureFigure
   src="/images/physics/mod1/mod1_vector_concurrent.svg"
   caption="Vector classification: (a) non-collinear vectors, (b–c) true collinear vectors sharing a single line of action in the same or opposite sense, and (d) concurrent forces intersecting at a common point O."
-  slide="Mod 1 Part 1 · Slide 15"
   maxWidth="820px"
 />
 
@@ -293,7 +290,6 @@ The **Triangle Rule** is the direct tip-to-tail equivalent: translate vector $\m
 <LectureFigure
   src="/images/physics/mod1/mod1_resultants_infographic.svg"
   caption="Finding the Net Effect (Resultants): visual comparison of the Parallelogram Law (tail-to-tail diagonal) and the Triangle Rule (tip-to-tail chaining P followed by Q)."
-  slide="Mod 1 Part 2 · Slide 3"
   maxWidth="840px"
 />
 
@@ -302,7 +298,6 @@ The **Triangle Rule** is the direct tip-to-tail equivalent: translate vector $\m
 <LectureFigure
   src="/images/physics/mod1/mod1_parallelogram_proof.svg"
   caption="Geometric derivation of the Law of Cosines on parallelogram OACB showing forces P and Q, resultant diagonal R, included angle θ, inclination α, and perpendicular drop CD."
-  slide="Mod 1 Part 1 · Slide 17"
   maxWidth="720px"
 />
 
@@ -386,7 +381,6 @@ When multiple tugboats act simultaneously on an ocean liner, vector mechanics re
 <LectureFigure
   src="/images/physics/mod1/mod1_tugboat_case_study.svg"
   caption="Case Study — Equivalent Tugboat Resultant: four concurrent tugboat forces P₁, P₂, P₃, and P₄ acting at bow O replaced by one equivalent resultant R = P₁ + P₂ + P₃ + P₄."
-  slide="Mod 1 Part 2 · Slide 7"
   maxWidth="840px"
 />
 
@@ -395,7 +389,6 @@ Conversely, any single force $\mathbf{F}$ inclined at angle $\theta$ can be deco
 <LectureFigure
   src="/images/physics/mod1/mod1_force_resolution.svg"
   caption="Preview of rectangular decomposition (expanded analytically in Chapter 1.2): resolving force F into orthogonal components Fₓ = F cos θ and Fᵧ = F sin θ."
-  slide="Mod 1 Part 1 · Slide 19"
   maxWidth="800px"
 />
 

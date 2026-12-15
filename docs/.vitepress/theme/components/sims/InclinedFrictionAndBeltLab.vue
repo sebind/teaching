@@ -7,26 +7,26 @@
           <span class="sim-badge-secondary">KINETICS & DRY FRICTION</span>
         </div>
         <button class="ref-toggle-btn" @click="showSlideRef = !showSlideRef">
-          📐 {{ showSlideRef ? 'Hide' : 'Show' }} PDF Slide Figure
+          📐 {{ showSlideRef ? 'Hide' : 'Show' }} Reference Diagram
         </button>
       </div>
       <h3 class="sim-title">Coulomb Incline (Slip vs Tip) & Capstan Belt Friction Lab</h3>
       <p class="sim-desc">
-        Modeled directly on Dr. Sebin Devasia's Module 3 friction figures: Inclined Plane Angle of Repose <em>φ<sub>s</sub></em> & Resultant Reaction <strong>R</strong> (Slide 23), and Capstan Bollard Wrap <em>T<sub>2</sub> = T<sub>1</sub> e<sup>μ<sub>s</sub>β</sup></em> (Slides 28 & 30).
+        Explore Inclined Plane Angle of Repose <em>φ<sub>s</sub></em> &amp; Resultant Reaction <strong>R</strong>, and Capstan Bollard Wrap <em>T<sub>2</sub> = T<sub>1</sub> e<sup>μ<sub>s</sub>β</sup></em>.
       </p>
     </div>
 
-    <!-- Original PDF Slide Figure Reference -->
+    <!-- Reference Figure -->
     <div v-if="showSlideRef" class="slide-ref-panel">
       <div class="slide-ref-img-wrap">
         <img
           :src="withBase(activeTab === 'incline' ? '/images/physics/mod3/mod3_incline_repose.svg' : '/images/physics/mod3/mod3_belt_drive_example.svg')"
-          :alt="activeTab === 'incline' ? 'Slide 23 Inclined Plane Angle of Repose' : 'Slide 28 Capstan Rope Wrap Figure'"
+          :alt="activeTab === 'incline' ? 'Inclined Plane Angle of Repose' : 'Capstan Rope Wrap Figure'"
         />
       </div>
       <div class="slide-ref-info">
         <span class="slide-ref-tag">
-          {{ activeTab === 'incline' ? 'Original PDF · Module 3, Slide 23' : 'Original PDF · Module 3, Slides 28 & 30' }}
+          {{ activeTab === 'incline' ? 'Reference Diagram · Inclined Plane Angle of Repose' : 'Reference Diagram · Capstan Belt Friction' }}
         </span>
         <p v-if="activeTab === 'incline'">
           As incline angle <em>θ</em> rises toward the Angle of Repose <strong>φ<sub>s</sub> = tan<sup>−1</sup>(μ<sub>s</sub>)</strong>, the resultant contact reaction <strong>R = N + F</strong> tilts to oppose gravity <strong>W</strong> until impending slip occurs at <em>θ = φ<sub>s</sub></em>.

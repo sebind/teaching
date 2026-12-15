@@ -112,7 +112,6 @@ This evaluation module consists of two comprehensive parts:
 <LectureFigure
   src="/images/physics/mod2/mod2_kinematics_vs_kinetics.svg"
   caption="Dynamics overview: Kinematics describes the geometry of motion (r, x, v, a, t) whereas Kinetics connects applied forces and mass to acceleration."
-  slide="Mod 2 Part 1 · Slide 4"
   maxWidth="820px"
 />
 
@@ -154,7 +153,6 @@ This bypasses time integration completely, directly yielding velocity as a funct
 <LectureFigure
   src="/images/physics/mod2/mod2_integration_matrix.svg"
   caption="Analytical Integration Matrix governing variable-acceleration rectilinear problems: a = f(t), a = f(x), and a = f(v)."
-  slide="Mod 2 Part 1 · Slide 13"
   maxWidth="820px"
 />
 
@@ -200,14 +198,12 @@ These three formulas are valid **strictly when acceleration is constant**. If ac
 <LectureFigure
   src="/images/physics/mod2/mod2_graphical_slopes.svg"
   caption="Graphical differentiation: tangent slopes yield instantaneous velocity v = dx/dt and acceleration a = dv/dt."
-  slide="Mod 2 Part 2 · Slide 9"
   maxWidth="840px"
 />
 
 <LectureFigure
   src="/images/physics/mod2/mod2_graphical_areas.svg"
   caption="Graphical integration: definite shaded areas yield velocity change Δv = ∫a dt and net displacement Δx = ∫v dt."
-  slide="Mod 2 Part 2 · Slide 10"
   maxWidth="840px"
 />
 
@@ -250,7 +246,6 @@ If a particle reverses direction, its $v\text{–}t$ curve crosses the time axis
 <LectureFigure
   src="/images/physics/mod2/mod2_pulley_dof.svg"
   caption="Inextensible cable-pulley constraint methodology for 1-DOF and 2-DOF block hoisting systems."
-  slide="Mod 2 Part 2 · Slide 14"
   maxWidth="800px"
 />
 
@@ -292,7 +287,6 @@ Specifying the motion of one block uniquely determines the motion of the other (
 <LectureFigure
   src="/images/physics/mod2/mod2_hodograph_vectors.svg"
   caption="Curvilinear velocity vectors mapped to the Hodograph locus, showing acceleration a = dv/dt tangent to the hodograph and directed inward on the trajectory."
-  slide="Mod 2 Part 2 · Slide 18"
   maxWidth="800px"
 />
 
@@ -427,7 +421,6 @@ $$
 <LectureFigure
   src="/images/physics/mod2/mod2_projectile_parabola.svg"
   caption="Level-ground parabolic projectile trajectory decomposed into uniform horizontal velocity (vₓ)₀ and uniformly accelerated vertical motion vᵧ."
-  slide="Mod 2 Part 2 · Slide 20"
   maxWidth="760px"
 />
 
@@ -470,7 +463,6 @@ At timestamp $t = 2.0\text{ s}$, calculate:
 <LectureFigure
   src="/images/physics/mod2/mod2_polar_vectors.svg"
   caption="Polar unit vectors eᵣ and eθ rotating with the telescoping arm to resolve radial, centripetal, and Coriolis kinematics."
-  slide="Mod 2 Part 2 · Slide 24"
   maxWidth="600px"
 />
 

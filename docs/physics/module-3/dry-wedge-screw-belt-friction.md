@@ -44,7 +44,6 @@ When two surfaces rest against each other:
 <LectureFigure
   src="/images/physics/mod3/mod3_coulomb_three_states.svg"
   caption="Rectilinear Dry Friction — The Coulomb Model across three physical states: State 1 Static (Self-Adjusting, Fₛ ≤ μₛN), State 2 Impending Slip (Limiting, Fₛ = μₛN), and State 3 Kinetic (Sliding, Fₖ ≈ μₖN), plus the Slipping vs. Tipping criterion."
-  slide="Mod 3 · Slide 18"
   maxWidth="860px"
 />
 
@@ -57,7 +56,6 @@ Consider a block of weight $W$ resting on a horizontal floor, subjected to a gra
 <LectureFigure
   src="/images/physics/mod3/mod3_friction_graph_fp.svg"
   caption="Friction force F plotted against applied horizontal force P: linear 45° static equilibrium (F = P), peak limiting static friction (Fₘ = μₛN) at impending motion, and abrupt drop to kinetic sliding friction (Fₖ = μₖN)."
-  slide="Mod 3 · Slide 16"
   maxWidth="840px"
 />
 
@@ -106,7 +104,6 @@ The friction force $F$ exhibits three distinct physical regimes:
 <LectureFigure
   src="/images/physics/mod3/mod3_four_friction_regimes.svg"
   caption="Four situations for a rigid body on a horizontal surface: (a) No friction (Pₓ = 0, N = P + W), (b) No motion (F = Pₓ < Fₘ, static equilibrium), (c) Motion impending (Fₘ = μₛN), and (d) Sliding motion (Fₖ = μₖN with Pₓ > Fₖ)."
-  slide="Mod 3 · Slide 20"
   maxWidth="840px"
 />
 
@@ -168,7 +165,6 @@ $$\mathbf{R} = \mathbf{N} + \mathbf{F}$$
 <LectureFigure
   src="/images/physics/mod3/mod3_angles_of_friction.svg"
   caption="Angles of static and kinetic friction (φₛ and φₖ) formed between the resultant surface reaction R and normal force N across (a) no friction, (b) no motion, (c) impending motion (tan φₛ = μₛ), and (d) sliding motion (tan φₖ = μₖ)."
-  slide="Mod 3 · Slide 21"
   maxWidth="840px"
 />
 
@@ -191,7 +187,6 @@ Consider a block of weight $W$ placed on an incline whose tilt angle $\theta$ is
 <LectureFigure
   src="/images/physics/mod3/mod3_incline_repose.svg"
   caption="Block of weight W on an inclined plane across increasing tilt angles: (a) flat surface (θ = 0°), (b) static rest (θ < φₛ), (c) impending downward slip at the Angle of Repose (θ = φₛ), and (d) accelerated sliding (θ > φₛ)."
-  slide="Mod 3 · Slide 23"
   maxWidth="840px"
 />
 
@@ -224,7 +219,6 @@ A **wedge** is a simple machine consisting of a small triangular prism used to l
 <LectureFigure
   src="/images/physics/mod3/mod3_wedge_concepts.svg"
   caption="Single-wedge friction mechanics: isolating the load block (A) against the vertical guide wall and the driving wedge (B) as separate free-body diagrams with normal and limiting friction forces (F = μₛN) opposing impending relative slip at every interface."
-  slide="Mod 3 · Slide 24"
   maxWidth="860px"
 />
 
@@ -241,14 +235,12 @@ A **wedge** is a simple machine consisting of a small triangular prism used to l
 ---
 
 ### Step-by-Step Solution: Official Problem 01 — $10^\circ$ Wedge Lifting $1500\text{ N}$ Load
-*(From PSG IAS Lecture Slide 25)*
 
 A $10^\circ$ wedge is driven horizontally to raise a vertical load of $W = 1500\text{ N}$. The coefficient of static friction is $\mu_s = 0.30$ at **all contact surfaces** (between vertical guide and load, load and wedge, and wedge and ground). Neglecting the weight of the wedge, determine the minimum horizontal force $P$ required to drive the wedge.
 
 <LectureFigure
   src="/images/physics/mod3/mod3_wedge_1500n.svg"
   caption="Official Problem 01 configuration and resultant-force FBDs: horizontal force P driving a 10° wedge leftward to raise a vertical load W (1500 N) against static friction μₛ = 0.30 at all three contact surfaces."
-  slide="Mod 3 · Slide 25"
   maxWidth="820px"
 />
 
@@ -325,14 +317,12 @@ Power screws (such as car jacks, C-clamps, and machine tool lead screws) convert
 <LectureFigure
   src="/images/physics/mod3/mod3_screw_jack.svg"
   caption="Cutaway schematic of a square-threaded power screw jack showing axial load W, handle radius a, applied effort P (M = P·a), mean thread radius r (rₘ), and thread pitch p / lead L."
-  slide="Mod 3 · Slide 26"
   maxWidth="580px"
 />
 
 <LectureFigure
   src="/images/physics/mod3/mod3_screw_unwrapped.svg"
   caption="Unwrapped square-thread inclined-plane model (base 2πr, rise L, lead angle θ, effective circumferential force Q = Pₑff = M/r): (a) impending upward motion (θ + φₛ), (b) self-locking lowering (φₛ > θ), and (c) overhauling / holding (φₛ < θ)."
-  slide="Mod 3 · Slide 27"
   maxWidth="860px"
 />
 
@@ -381,14 +371,12 @@ When a flexible belt, band, or rope passes around a curved drum, pulley, or mari
 <LectureFigure
   src="/images/physics/mod3/mod3_belt_drive_example.svg"
   caption="Capstan / bollard wrap over exact contact angle β showing slack-side tension T₁, tight-side tension T₂, exponentially growing inward normal pressure arrows, and the Euler–Eytelwein law T₂ / T₁ = e^(μₛβ)."
-  slide="Mod 3 · Slide 28"
   maxWidth="720px"
 />
 
 <LectureFigure
   src="/images/physics/mod3/mod3_belt_capstan_element.svg"
   caption="Differential belt element analysis: (a) belt wrapped over contact arc β from P₁ to P₂ with impending rightward slip; (b) Free-Body Diagram of differential element PP′ subtending Δθ used to derive T₂ = T₁ e^(μₛβ)."
-  slide="Mod 3 · Slide 28"
   maxWidth="860px"
 />
 
@@ -436,7 +424,6 @@ In the Capstan equation, the wrap angle $\beta$ **must strictly be in radians**,
 ---
 
 ### Step-by-Step Solution: Official Problem — Ship Hawser Wrapped on a Bollard
-*(From PSG IAS Lecture Slide 30)*
 
 A ship hawser is wrapped $2$ full turns around a dock bollard. A sailor exerts a pull of $T_1 = 150\text{ N}$ on the free end to restrain a ship pulling with a force of $T_2 = 7500\text{ N}$.
 1. Determine the coefficient of static friction $\mu_s$ between the hawser and the bollard.

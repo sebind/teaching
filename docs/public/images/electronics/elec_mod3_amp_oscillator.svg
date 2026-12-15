@@ -45,7 +45,7 @@
   <rect x="20" y="20" width="490" height="420" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
   <text x="38" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Class AB Push-Pull Output Stage</text>
   <rect x="353.6" y="31" width="140.4" height="22" rx="11" fill="#16a34a" fill-opacity="0.12"/>
-  <text x="423.8" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#16a34a">MOD 3 · POWER AMP</text>
+  <text x="423.8" y="46" text-anchor="middle" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#16a34a">POWER AMP</text>
   <line x1="36" y1="60" x2="494" y2="60" stroke="#e2e8f0" stroke-width="1"/>
   <rect x="530" y="20" width="490" height="420" rx="14" fill="#f8fafc" stroke="#e2e8f0" stroke-width="1.3"/>
   <text x="548" y="48" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#1e293b">Wien-Bridge Sine Oscillator</text>
