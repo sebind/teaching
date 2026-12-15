@@ -8,7 +8,7 @@ Interactive courseware portal built with **VitePress**, **Vue 3**, **HTML5 Canva
 
 ## Courses Included
 
-### 1. 23IM102 – Physics (Engineering Mechanics) · *Full Course*
+### 1. Physics (23IM/IA/IL102) · *Full Course*
 Five complete interactive lecture modules aligned with the PSG IAS syllabus, Dr. Sebin Devasia's lecture slides, and reference textbooks (Beer &amp; Johnston, Nelson, Hibbeler, Meriam &amp; Kraige), featuring derivations, **87 high-definition vector SVG diagrams &amp; enhanced scientific photographs** (with interactive zoom-and-pan lightbox inspection), a master formula quick-reference sheet, the **S-M-A-R&amp;T** problem-solving protocol, verified worked numericals, important question banks, interactive mastery quizzes, and **10 bespoke computational labs**:
 
 - **Module 1 — Statics of Particles**

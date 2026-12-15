@@ -6,7 +6,7 @@
     </div>
 
     <div class="course-list">
-      <!-- Course 1: Physics 23IM102 -->
+      <!-- Course 1: Physics (23IM/IA/IL102) -->
       <a 
         :href="physicsLink" 
         class="course-card" 
@@ -21,10 +21,10 @@
         </div>
         <div class="course-info">
           <div class="course-title-row">
-            <span class="course-code">23IM102</span>
+            <span class="course-code">23IM/IA/IL102</span>
             <span class="badge-active">Full Course</span>
           </div>
-          <div class="course-name">Physics & Mechanics</div>
+          <div class="course-name">Physics</div>
           <div class="course-meta">5 Modules · 10 Interactive Labs</div>
         </div>
         <div v-if="isPhysicsActive" class="active-indicator">

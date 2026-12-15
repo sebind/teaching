@@ -4,7 +4,7 @@ export default defineConfig({
   lang: 'en-US',
   base: '/teaching/',
   title: 'PSG IAS Courseware',
-  description: 'Interactive Engineering Mechanics & Electronics Courseware — Dr. Sebin Devasia',
+  description: 'Interactive Physics (23IM/IA/IL102) & Basics of Electronics (23IR202) Courseware — Dr. Sebin Devasia',
   lastUpdated: true,
   sitemap: {
     hostname: 'https://sebind.github.io/teaching/'
@@ -19,7 +19,7 @@ export default defineConfig({
       'meta',
       {
         property: 'og:description',
-        content: 'Interactive Engineering Mechanics (23IM102) & Basics of Electronics (23IR202) courseware by Dr. Sebin Devasia at PSG Institute of Advanced Studies.'
+        content: 'Interactive Physics (23IM/IA/IL102) & Basics of Electronics (23IR202) courseware by Dr. Sebin Devasia at PSG Institute of Advanced Studies.'
       }
     ],
     ['link', { rel: 'preconnect', href: 'https://fonts.googleapis.com' }],
@@ -71,7 +71,7 @@ export default defineConfig({
     },
     nav: [
       { text: 'Home', link: '/' },
-      { text: 'Physics — 23IM102', link: '/physics/', activeMatch: '^/physics/' },
+      { text: 'Physics (23IM/IA/IL102)', link: '/physics/', activeMatch: '^/physics/' },
       { text: 'Basics of Electronics — 23IR202', link: '/electronics/', activeMatch: '^/electronics/' }
     ],
     sidebar: {
@@ -151,12 +151,12 @@ export default defineConfig({
           text: 'Academic Portal',
           items: [
             { text: 'Portal Home', link: '/' },
-            { text: '23IM102: Physics (Full Course)', link: '/physics/' },
+            { text: 'Physics (23IM/IA/IL102)', link: '/physics/' },
             { text: '23IR202: Basics of Electronics', link: '/electronics/' }
           ]
         },
         {
-          text: 'Physics Quick Jump (23IM102)',
+          text: 'Physics Quick Jump (23IM/IA/IL102)',
           collapsed: false,
           items: [
             { text: 'Module 1: Statics of Particles', link: '/physics/module-1/newtonian-and-vectors' },

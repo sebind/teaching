@@ -5,7 +5,7 @@ description: Aristotle vs. Galileo, Newton's Three Laws of Motion, particle idea
 
 # 1.1 Newtonian Foundations & Vector Mechanics
 
-Welcome to **23IM102 – Physics**, instructed by **Dr. Sebin Devasia** (Department of Physics, PSG Institute of Advanced Studies). This course bridges classical physical principles with rigorous analytical mechanics, providing the engineering foundation necessary to analyze everything from micro-mechanisms to aerospace structures.
+Welcome to **Physics (23IM/IA/IL102)**, instructed by **Dr. Sebin Devasia** (Department of Physics, PSG Institute of Advanced Studies). This course bridges classical physical principles with rigorous analytical mechanics, providing the engineering foundation necessary to analyze everything from micro-mechanisms to aerospace structures.
 
 We begin our journey where modern engineering science was born: the transition from ancient intuition to Newtonian mechanics, formalized through the mathematical language of vector algebra.
 

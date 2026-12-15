@@ -1,9 +1,9 @@
 ---
-title: 23IM102 — Physics (Engineering Mechanics)
-description: Course overview, 5-module syllabus, master formula sheet, S-M-A-R&T protocol, and interactive labs directory for 23IM102 Physics at PSG IAS.
+title: Physics (23IM/IA/IL102)
+description: Course overview, 5-module syllabus, master formula sheet, S-M-A-R&T protocol, and interactive labs directory for Physics (23IM/IA/IL102) at PSG IAS.
 ---
 
-# 23IM102: Physics (Engineering Mechanics)
+# Physics (23IM/IA/IL102)
 ### Course Overview, Syllabus & Academic Roadmap
 
 <div class="instructor-profile-card">
@@ -15,7 +15,7 @@ description: Course overview, 5-module syllabus, master formula sheet, S-M-A-R&T
   </div>
 </div>
 
-Welcome to **23IM102 – Physics**, the foundational engineering mechanics curriculum at **PSG Institute of Advanced Studies**. This course bridges classical Newtonian physics with practical mechanical and aerospace engineering applications, emphasizing rigorous vector mathematics, free-body diagram isolation, energy conservation methods, impulse-momentum dynamics, and computational simulation.
+Welcome to **Physics (23IM/IA/IL102)**, the foundational engineering mechanics curriculum at **PSG Institute of Advanced Studies**. This course bridges classical Newtonian physics with practical mechanical and aerospace engineering applications, emphasizing rigorous vector mathematics, free-body diagram isolation, energy conservation methods, impulse-momentum dynamics, and computational simulation.
 
 ---
 
@@ -111,7 +111,7 @@ import { withBase } from 'vitepress'
 
 ## Master Formula Quick-Reference Sheet
 
-Use this condensed exam revision table to compare governing equations across all five modules of **23IM102**:
+Use this condensed exam revision table to compare governing equations across all five modules of **Physics (23IM/IA/IL102)**:
 
 ::: details Click to expand Complete 5-Module Formula Sheet
 

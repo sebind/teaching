@@ -1,6 +1,6 @@
 ---
 title: PSG IAS Engineering Courseware Portal
-description: Interactive Engineering Mechanics (23IM102) & Basics of Electronics (23IR202) courseware portal by Dr. Sebin Devasia at PSG Institute of Advanced Studies.
+description: Interactive Physics (23IM/IA/IL102) & Basics of Electronics (23IR202) courseware portal by Dr. Sebin Devasia at PSG Institute of Advanced Studies.
 ---
 
 <script setup>
@@ -52,9 +52,9 @@ import { withBase } from 'vitepress'
   <a :href="withBase('/physics/')" class="portal-card">
     <div class="portal-card-header">
       <span class="portal-card-badge physics">Active · Full Course</span>
-      <span class="portal-code-pill">23IM102</span>
+      <span class="portal-code-pill">23IM/IA/IL102</span>
     </div>
-    <h3 class="portal-card-title">Physics (Engineering Mechanics)</h3>
+    <h3 class="portal-card-title">Physics (23IM/IA/IL102)</h3>
     <p class="portal-card-desc">
       Comprehensive coverage of Newtonian statics, 2D/3D force systems, particle kinematics, Newton's 2nd law, Coulomb friction, work-energy principles, impulse-momentum, and impact mechanics. Features 87 crisp vector &amp; HD textbook figures, 10 interactive simulation labs, and complete S-M-A-R&amp;T numerical solutions.
     </p>
