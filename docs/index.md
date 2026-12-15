@@ -1,5 +1,5 @@
 ---
-title: PSG IAS Engineering Courseware Portal
+title: Engineering Courseware Portal
 description: Interactive Physics (23IM/IA/IL102) & Basics of Electronics (23IR202) courseware portal by Dr. Sebin Devasia at PSG Institute of Advanced Studies.
 ---
 
@@ -9,7 +9,7 @@ import { withBase } from 'vitepress'
 
 <div class="portal-hero">
   <div class="portal-hero-eyebrow">Department of Physics · PSG Institute of Advanced Studies</div>
-  <h1>PSG IAS Engineering Courseware Portal</h1>
+  <h1>Engineering Courseware Portal</h1>
   <p class="portal-hero-lead">
     Interactive university courseware developed by <strong>Dr. Sebin Devasia</strong>, uniting rigorous analytical derivations, resolution-independent vector engineering diagrams, 10 bespoke computational laboratories (Three.js, Canvas &amp; SVG), worked S-M-A-R&amp;T numericals, and instant mastery assessments.
   </p>

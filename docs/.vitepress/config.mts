@@ -3,7 +3,7 @@ import { defineConfig } from 'vitepress';
 export default defineConfig({
   lang: 'en-US',
   base: '/teaching/',
-  title: 'PSG IAS Courseware',
+  title: 'Courseware',
   description: 'Interactive Physics (23IM/IA/IL102) & Basics of Electronics (23IR202) Courseware — Dr. Sebin Devasia',
   lastUpdated: true,
   sitemap: {
@@ -13,8 +13,8 @@ export default defineConfig({
     ['link', { rel: 'icon', type: 'image/svg+xml', href: '/teaching/favicon.svg' }],
     ['meta', { name: 'theme-color', content: '#1a73e8' }],
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:site_name', content: 'PSG IAS Courseware' }],
-    ['meta', { property: 'og:title', content: 'PSG IAS Engineering Courseware Portal' }],
+    ['meta', { property: 'og:site_name', content: 'Courseware' }],
+    ['meta', { property: 'og:title', content: 'Engineering Courseware Portal' }],
     [
       'meta',
       {
@@ -57,7 +57,7 @@ export default defineConfig({
     math: true
   },
   themeConfig: {
-    siteTitle: 'PSG IAS Courseware',
+    siteTitle: 'Courseware',
     search: {
       provider: 'local'
     },
