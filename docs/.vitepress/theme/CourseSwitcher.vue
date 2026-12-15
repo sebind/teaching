@@ -2,7 +2,6 @@
   <div class="course-switcher">
     <div class="switcher-header">
       <span class="switcher-label">ACADEMIC PROGRAM</span>
-      <span class="institution-pill">PSG IAS</span>
     </div>
 
     <div class="course-list">
@@ -24,8 +23,7 @@
             <span class="course-code">23IM/IA/IL102</span>
             <span class="badge-active">Full Course</span>
           </div>
-          <div class="course-name">Physics</div>
-          <div class="course-meta">5 Modules · 10 Interactive Labs</div>
+          <div class="course-name">Physics</div>          
         </div>
         <div v-if="isPhysicsActive" class="active-indicator">
           <span class="dot"></span>
@@ -45,11 +43,9 @@
         </div>
         <div class="course-info">
           <div class="course-title-row">
-            <span class="course-code">23IR202</span>
-            <span class="badge-stage2">Stage 2</span>
+            <span class="course-code">23IR202</span>            
           </div>
-          <div class="course-name">Basics of Electronics</div>
-          <div class="course-meta">5 Modules · Schematics &amp; Quizzes</div>
+          <div class="course-name">Basics of Electronics</div>          
         </div>
         <div v-if="isElectronicsActive" class="active-indicator">
           <span class="dot"></span>
@@ -57,13 +53,7 @@
       </a>
     </div>
 
-    <div class="instructor-tag">
-      <svg class="inst-svg" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M22 10v6M2 10l10-5 10 5-10 5z"/>
-        <path d="M6 12v5c3 3 9 3 12 0v-5"/>
-      </svg>
-      <span class="inst-name">Dr. Sebin Devasia · Dept. of Physics</span>
-    </div>
+    
   </div>
 </template>
 
