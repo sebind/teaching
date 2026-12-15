@@ -162,7 +162,7 @@ const props = withDefaults(defineProps<{
   alt2: '',
   caption: '',
   slide: '',
-  badge: 'Lecture Figure',
+  badge: 'Figure',
   maxWidth: '820px',
   tall: false
 });
