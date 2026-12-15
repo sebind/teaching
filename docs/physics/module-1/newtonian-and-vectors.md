@@ -119,7 +119,7 @@ When drawing a Free-Body Diagram (FBD) of body $B$, only forces acting **on** $B
 
 ## 3. Introductory Lecture Problems
 
-The following four foundational problems from Dr. Sebin Devasia's lecture illustrate Newton's laws in concrete engineering contexts.
+The following four foundational problems illustrate Newton's laws in concrete engineering contexts.
 
 ::: details Problem 1: Bicycle Braking Deceleration & Retarding Force
 **Statement:** A cyclist and bicycle have a combined mass of $m = 63\text{ kg}$. While traveling along a horizontal straight track at an initial speed of $u = 8.5\text{ m/s}$, the rider applies the brakes, bringing the bicycle to a complete stop ($v = 0$) in a time duration of $\Delta t = 3.0\text{ s}$. Determine the average braking force exerted on the bicycle.

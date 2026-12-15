@@ -27,7 +27,7 @@ where $\mathbf{i}$ and $\mathbf{j}$ are dimensionless unit vectors directed alon
 />
 
 ### The "Invisible Teammates" Analogy
-To understand why orthogonal decomposition is so powerful, Dr. Sebin Devasia introduces the **Invisible Teammates** concept:
+To understand why orthogonal decomposition is so powerful, we introduce the **Invisible Teammates** concept:
 
 > **The Teammates Intuition:** Imagine pulling a heavy canal boat along a narrow channel using a single diagonal rope inclined at angle $\theta$. Physically, you are just one person pulling with force $F$. 
 > 
@@ -42,9 +42,9 @@ To understand why orthogonal decomposition is so powerful, Dr. Sebin Devasia int
 - **Electronics & Robotics (Multi-Axis Manipulator Arms):** A robotic gripper holding a delicate silicon wafer resolves external contact forces into normal clamping components and tangential shear friction components, controlled via independent PID feedback loops on orthogonal motor axes.
 
 ### The Standard Counter-Clockwise (CCW) Angle Pro-Tip
-While introductory physics courses often teach students to memorize separate sine and cosine rules based on visual right triangles, Dr. Sebin Devasia teaches the **Standard CCW Angle Rule**:
+**Standard CCW Angle Rule**:
 
-::: tip Dr. Sebin Devasia's CCW Angle Pro-Tip
+::: tip the CCW Angle Pro-Tip
 Always measure the angle $\theta$ **counter-clockwise (CCW) from the positive $x$-axis** ($0^\circ \le \theta < 360^\circ$).
 When $\theta$ is measured CCW from $+x$:
 $$
@@ -138,7 +138,7 @@ The harbor pilot knows that the net towing action delivers $10.52\text{ kN}$ dir
 
 ## 3. Equilibrium of a Particle: "The Art of Nothing Happening"
 
-In structural engineering, success is measured by immobility. A suspension bridge, a skyscraper floor, or a crane boom must not accelerate under load. Dr. Sebin Devasia defines Statics as:
+In structural engineering, success is measured by immobility. A suspension bridge, a skyscraper floor, or a crane boom must not accelerate under load. We define Statics as:
 
 > **"Statics is the rigorous engineering art of ensuring that absolutely nothing happens."**
 
@@ -198,7 +198,7 @@ A **Free-Body Diagram (FBD)** is a sketch of an isolated mechanical body or part
   maxWidth="840px"
 />
 
-### Dr. Sebin Devasia's Boundary Tracing Protocol
+### The Boundary Tracing Protocol
 To construct an unassailable FBD every single time without missing or inventing forces, execute the **Boundary Tracing Protocol**:
 1. **Isolate:** Draw the particle as a single bold dot, completely detached from all cables, pulleys, and walls by tracing an imaginary closed boundary around it.
 2. **Establish Coordinate Axes:** Draw orthogonal $(x, y)$ axes with explicit positive sign conventions.
@@ -214,7 +214,7 @@ To construct an unassailable FBD every single time without missing or inventing 
 
 ## 5. The S-M-A-R&T Problem-Solving Framework
 
-To develop professional engineering discipline, approach every problem using Dr. Sebin Devasia's **S-M-A-R&T Framework**:
+To develop professional engineering discipline, approach every problem using **S-M-A-R&T Framework**:
 
 <LectureFigure
   src="/images/physics/mod1/mod1_smart_methodology.svg"
@@ -251,7 +251,7 @@ To develop professional engineering discipline, approach every problem using Dr.
 
 ## 7. Worked Numerical Problems
 
-The following five problems represent classic engineering benchmark cases from Ferdinand Beer and Dr. Sebin Devasia's PSG IAS lecture modules.
+The following five problems represent classic engineering benchmark cases.
 
 ### Problem Q1: Rectangular Resolution of Bolt Force
 **Statement:** A mechanical anchor bolt is embedded into a foundation wall. A cable pulls on the bolt head with a force of magnitude $F = 800\text{ N}$ oriented at an angle of $35^\circ$ above the negative $x$-axis (measured clockwise from $-x$). Determine the rectangular components $F_x$ and $F_y$, and express $\mathbf{F}$ in Cartesian vector form.
@@ -267,7 +267,7 @@ The following five problems represent classic engineering benchmark cases from F
 #### 1. Strategy & Angle Determination:
 The force vector lies in **Quadrant II** (pointing left and up).
 - Rotating clockwise by $35^\circ$ from the negative $x$-axis ($180^\circ$) places the force above the $-x$ axis.
-- Using Dr. Sebin Devasia's CCW angle pro-tip:
+- Using the CCW angle pro-tip:
   $$
   \theta_{\text{CCW}} = 180^\circ - 35^\circ = 145^\circ
   $$

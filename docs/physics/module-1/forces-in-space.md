@@ -163,7 +163,7 @@ If a 3D joint connects four or more cables, the system is **statically indetermi
 
 ## 4. Worked Problem Q6 (3D): 200-kg Cylinder Suspended in Space
 
-This problem represents the benchmark spatial equilibrium calculation from Beer & Johnston and Dr. Sebin Devasia's PSG IAS mechanics syllabus.
+This problem represents the benchmark spatial equilibrium calculation.
 
 ### Problem Statement
 A heavy industrial cylinder of mass $m = 200\text{ kg}$ is suspended at joint $A$ by two steel cables $AB$ and $AC$, which anchor to the top of a vertical building wall. Joint $A$ is held in spatial equilibrium by a horizontal force $\mathbf{P} = P\mathbf{i}$ directed parallel to the positive $x$-axis.

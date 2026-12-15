@@ -50,7 +50,7 @@ $$
 In many mechanical hoisting systems, cranes, and elevator mechanisms, the position of one body depends strictly upon the position of another because they are interconnected by inextensible cables wrapped over pulleys. This is called **Dependent Motion**.
 
 ### The 4-Step Cable Constraint Protocol
-To solve any block-and-pulley dependent motion problem without guessing signs, follow Dr. Sebin Devasia's **4-Step Cable Constraint Protocol**:
+To solve any block-and-pulley dependent motion problem without guessing signs, follow the **4-Step Cable Constraint Protocol**:
 
 | Step | Protocol Action | Mathematical Formulation & Purpose |
 | :--- | :--- | :--- |
