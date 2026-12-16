@@ -82,7 +82,7 @@ export default defineConfig({
         },
         {
           text: 'Module 1: Statics of Particles',
-          collapsed: false,
+          collapsed: true,
           items: [
             { text: '1.1 Newtonian Foundations & Vectors', link: '/physics/module-1/newtonian-and-vectors' },
             { text: '1.2 Force Resolution & 2D Equilibrium', link: '/physics/module-1/force-resolution-and-equilibrium' },
@@ -92,7 +92,7 @@ export default defineConfig({
         },
         {
           text: 'Module 2: Kinematics of Particles',
-          collapsed: false,
+          collapsed: true,
           items: [
             { text: '2.1 Rectilinear Motion & Curves', link: '/physics/module-2/rectilinear-and-graphical' },
             { text: '2.2 Multi-Particle & Curvilinear Motion', link: '/physics/module-2/multi-particle-and-curvilinear' },
@@ -102,7 +102,7 @@ export default defineConfig({
         },
         {
           text: 'Module 3: Kinetics – Newton\'s Law & Friction',
-          collapsed: false,
+          collapsed: true,
           items: [
             { text: '3.1 Newton\'s 2nd Law & D\'Alembert', link: '/physics/module-3/newtons-law-and-dalembert' },
             { text: '3.2 Dry, Wedge, Screw & Belt Friction', link: '/physics/module-3/dry-wedge-screw-belt-friction' },
@@ -112,7 +112,7 @@ export default defineConfig({
         },
         {
           text: 'Module 4: Kinetics – Energy Methods',
-          collapsed: false,
+          collapsed: true,
           items: [
             { text: '4.1 Work & Kinetic Energy', link: '/physics/module-4/work-and-kinetic-energy' },
             { text: '4.2 Conservation, Power & Efficiency', link: '/physics/module-4/conservation-power-efficiency' },
@@ -121,7 +121,7 @@ export default defineConfig({
         },
         {
           text: 'Module 5: Kinetics – Momentum Methods',
-          collapsed: false,
+          collapsed: true,
           items: [
             { text: '5.1 Impulse & Momentum Conservation', link: '/physics/module-5/impulse-and-momentum' },
             { text: '5.2 Impact & Coefficient of Restitution', link: '/physics/module-5/impact-and-restitution' },
